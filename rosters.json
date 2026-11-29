@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 18:41",
+ "updated": "2026-11-30 02:07",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -188,7 +188,7 @@
     "id": 6275,
     "nba": "DAL",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "D",
     "draft": "FA"
    },
    {
@@ -365,7 +365,7 @@
     "id": 5843,
     "nba": "NYK",
     "pos": "SG,SF",
-    "status": "Q",
+    "status": "O",
     "draft": 16
    },
    {
@@ -464,7 +464,6 @@
     "id": 6408,
     "nba": "MEM",
     "pos": "PF,C",
-    "status": "Q",
     "draft": 1
    }
   ],
@@ -475,7 +474,7 @@
     "id": 6218,
     "nba": "ORL",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": 5
    },
    {
@@ -524,7 +523,7 @@
     "id": 5471,
     "nba": "MIL",
     "pos": "C",
-    "status": "Q",
+    "status": "O",
     "draft": 5
    },
    {
@@ -533,7 +532,7 @@
     "id": 10287,
     "nba": "MEM",
     "pos": "C",
-    "status": "D",
+    "status": "O",
     "draft": 15
    },
    {
@@ -615,12 +614,12 @@
     "draft": 41
    },
    {
-    "name": "K. Caldwell-Pope",
+    "name": "Brandin Podziemski",
     "slot": "SG",
-    "id": 5159,
-    "nba": "PHI",
-    "pos": "SG,SF",
-    "draft": "FA"
+    "id": 10115,
+    "nba": "GSW",
+    "pos": "PG,SG",
+    "draft": 4
    },
    {
     "name": "Ayo Dosunmu",
@@ -631,12 +630,12 @@
     "draft": 5
    },
    {
-    "name": "Kelly Oubre Jr.",
+    "name": "Brice Sensabaugh",
     "slot": "SF",
-    "id": 5475,
-    "nba": "IND",
-    "pos": "SF,PF",
-    "draft": 1
+    "id": 10122,
+    "nba": "UTA",
+    "pos": "SG,SF,PF",
+    "draft": "FA"
    },
    {
     "name": "Tristan da Silva",
@@ -663,13 +662,12 @@
     "draft": 4
    },
    {
-    "name": "Collin Murray-Boyles",
+    "name": "Domantas Sabonis",
     "slot": "C",
-    "id": 10443,
-    "nba": "TOR",
+    "id": 5642,
+    "nba": "SAC",
     "pos": "PF,C",
-    "status": "Q",
-    "draft": 6
+    "draft": 34
    },
    {
     "name": "Brandon Ingram",
@@ -688,28 +686,28 @@
     "draft": 3
    },
    {
-    "name": "Brandin Podziemski",
+    "name": "Collin Murray-Boyles",
     "slot": "BN",
-    "id": 10115,
-    "nba": "GSW",
-    "pos": "PG,SG",
-    "draft": 4
+    "id": 10443,
+    "nba": "TOR",
+    "pos": "PF,C",
+    "draft": 6
    },
    {
-    "name": "Brice Sensabaugh",
+    "name": "K. Caldwell-Pope",
     "slot": "BN",
-    "id": 10122,
-    "nba": "UTA",
-    "pos": "SG,SF,PF",
+    "id": 5159,
+    "nba": "PHI",
+    "pos": "SG,SF",
     "draft": "FA"
    },
    {
-    "name": "Domantas Sabonis",
+    "name": "Kelly Oubre Jr.",
     "slot": "BN",
-    "id": 5642,
-    "nba": "SAC",
-    "pos": "PF,C",
-    "draft": 34
+    "id": 5475,
+    "nba": "IND",
+    "pos": "SF,PF",
+    "draft": 1
    },
    {
     "name": "Jaime Jaquez Jr.",
@@ -717,7 +715,6 @@
     "id": 10092,
     "nba": "MIL",
     "pos": "SG,SF,PF",
-    "status": "Q",
     "draft": 5
    },
    {
@@ -778,7 +775,6 @@
     "id": 6217,
     "nba": "SAS",
     "pos": "SF,PF",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -919,6 +915,7 @@
     "id": 6163,
     "nba": "NOP",
     "pos": "PF,C",
+    "status": "O",
     "draft": 17
    },
    {
@@ -993,7 +990,6 @@
     "id": 5840,
     "nba": "MIL",
     "pos": "SF,PF",
-    "status": "Q",
     "draft": 1
    }
   ],
@@ -1028,7 +1024,7 @@
     "id": 6058,
     "nba": "UTA",
     "pos": "SG,SF",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1085,7 +1081,6 @@
     "id": 6733,
     "nba": "CHA",
     "pos": "C",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -1158,13 +1153,12 @@
     "draft": 37
    },
    {
-    "name": "Zach LaVine",
+    "name": "Sam Hauser",
     "slot": "SF",
-    "id": 5324,
-    "nba": "SAC",
-    "pos": "PG,SG,SF",
-    "status": "Q",
-    "draft": 9
+    "id": 6619,
+    "nba": "BOS",
+    "pos": "SF,PF",
+    "draft": "FA"
    },
    {
     "name": "Gui Santos",
@@ -1184,14 +1178,6 @@
     "draft": 24
    },
    {
-    "name": "Alperen Şengün",
-    "slot": "C",
-    "id": 6558,
-    "nba": "HOU",
-    "pos": "PF,C",
-    "draft": 45
-   },
-   {
     "name": "Onyeka Okongwu",
     "slot": "C",
     "id": 6398,
@@ -1200,20 +1186,28 @@
     "draft": 28
    },
    {
+    "name": "Wendell Carter Jr.",
+    "slot": "C",
+    "id": 6018,
+    "nba": "ORL",
+    "pos": "C",
+    "draft": 3
+   },
+   {
+    "name": "Alperen Şengün",
+    "slot": "Util",
+    "id": 6558,
+    "nba": "HOU",
+    "pos": "PF,C",
+    "draft": 45
+   },
+   {
     "name": "Matas Buzelis",
     "slot": "Util",
     "id": 10265,
     "nba": "CHI",
     "pos": "SF,PF",
     "draft": 23
-   },
-   {
-    "name": "Wendell Carter Jr.",
-    "slot": "Util",
-    "id": 6018,
-    "nba": "ORL",
-    "pos": "C",
-    "draft": 3
    },
    {
     "name": "Zaccharie Risacher",
@@ -1238,6 +1232,15 @@
     "nba": "WAS",
     "pos": "C",
     "draft": 19
+   },
+   {
+    "name": "Zach LaVine",
+    "slot": "IL",
+    "id": 5324,
+    "nba": "SAC",
+    "pos": "PG,SG,SF",
+    "status": "O",
+    "draft": 9
    },
    {
     "name": "Mark Williams",
@@ -1329,7 +1332,6 @@
     "id": 6017,
     "nba": "UTA",
     "pos": "C",
-    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1555,6 +1557,7 @@
     "id": 6038,
     "nba": "POR",
     "pos": "C",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1666,7 +1669,6 @@
     "id": 10095,
     "nba": "ORL",
     "pos": "PG,SG,SF",
-    "status": "Q",
     "draft": 2
    },
    {
@@ -1707,7 +1709,6 @@
     "id": 10278,
     "nba": "TOR",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1760,7 +1761,6 @@
     "id": 6164,
     "nba": "POR",
     "pos": "PG",
-    "status": "O",
     "draft": 12
    },
    {
@@ -1865,7 +1865,6 @@
     "id": 6175,
     "nba": "MIL",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": 17
    }
   ],
@@ -1884,7 +1883,6 @@
     "id": 6417,
     "nba": "TOR",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": 8
    },
    {
@@ -1949,7 +1947,6 @@
     "id": 5836,
     "nba": "NYK",
     "pos": "SF,PF",
-    "status": "O",
     "draft": 20
    },
    {
@@ -1982,7 +1979,6 @@
     "id": 5007,
     "nba": "WAS",
     "pos": "PF,C",
-    "status": "Q",
     "draft": 30
    },
    {
@@ -1991,7 +1987,7 @@
     "id": 4840,
     "nba": "DAL",
     "pos": "PG,SG",
-    "status": "O",
+    "status": "P",
     "draft": 28
    },
    {
