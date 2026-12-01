@@ -1,12 +1,8 @@
 Uyari: / HTTP 302 yonlendirme dongusu; 30 sn sonra tekrar denenecek.
 Guncel hafta: 7
-Hafta 7 yazildi: Hafta 7 (30 Kasım-13 Aralık) | 1 Aralık 2026, 23:24 (30 Kasım maçları dahil)
+Hafta 7 yazildi: Hafta 7 (30 Kasım-13 Aralık) | 1 Aralık 2026, 23:32 (30 Kasım maçları dahil)
 Puan durumu: 16 takim hesaplandi.
-Islemler: 4 yeni kayit eklendi.
-  + {"time": "2026-12-01 23:16", "team": "Kassablancas", "type": "drop", "add": [], "drop": ["A. Graves"], "pos": "PF"}
-  + {"time": "2026-12-01 14:52", "team": "Kreuzberg Boys", "type": "add/drop", "add": ["S. Merrill"], "drop": ["W. Clayton Jr."], "pos": "SG,SF / PG,SG", "source": "FA"}
-  + {"time": "2026-12-01 13:54", "team": "EAH Seniors", "type": "add/drop", "add": ["I. Jackson"], "drop": ["O. Toppin"], "pos": "C / SF,PF", "source": "FA"}
-  + {"time": "2026-12-01 11:27", "team": "Splash Brothers", "type": "add/drop", "add": ["T. Lyles"], "drop": ["C. Anderson"], "pos": "PF / PG", "source": "FA"}
+Islemler: 0 yeni kayit eklendi.
 Kadrolar: 16 takim bulundu: {15: 'tarkus maurelius', 5: 'HobaKumpo', 1: 'Pickle Men', 2: 'Bomonti Sınırsız', 3: 'BÇ', 14: 'Suhayy31', 4: 'EAH Seniors', 13: 'Splash Brothers', 6: 'Kalidou Koulibaly', 11: 'M. Sucks', 7: 'Kassablancas', 12: 'Normal MAFIA', 8: 'Kreuzberg Boys', 16: 'Yukatel Metin Akdülger', 9: 'Kyojins on Rumbling', 10: 'Los Gerseii'}
 Draft: 208 secim (kayitli dosyadan, tekrar cekilmedi).
 Kadro Pickle Men: 16 oyuncu, IL: ['Norman Powell', 'Evan Mobley', 'Caleb Wilson']
@@ -46,6 +42,9 @@ Oyuncular uc_sezon_once_ort: guncel (haftalik), atlandi.
 Oyuncular son14_ort: 446 oyuncu (246 kadrolu) yazildi.
 Oyuncular son7_ort: 446 oyuncu (246 kadrolu) yazildi.
 Oyuncular projeksiyon_kalan: 446 oyuncu (246 kadrolu) yazildi.
-NBA takvimi guncel, yeniden cekilmedi.
+NBA takvimi (tum sezon) guncel, yeniden cekilmedi.
+ESPN aralik sorgusu olmadi (HTTP Error 400: Bad Request), gun gun cekiliyor
+NBA takvimi: yakin 3 hafta ESPN'den tazelendi (140 mac).
+NBA takvimi: 163 gun yazildi (tum sezon: True).
 Gamelog: 42 gun, 503 oyuncu.
 Sakatliklar: 114 kayit.
