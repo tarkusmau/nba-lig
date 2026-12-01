@@ -595,29 +595,51 @@ def schedule_from_fixturedownload():
             return days
     return None
 
+def _espn_days(start, end):
+    days = {}
+    for ev in espn_events(start, end):
+        comp = ev["competitions"][0]
+        t = {c["homeAway"]: ESPN_TO_YAHOO.get(c["team"]["abbreviation"], c["team"]["abbreviation"]) for c in comp["competitors"]}
+        dt = datetime.datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).astimezone(ET).date().isoformat()
+        days.setdefault(dt, []).append({"id": ev["id"], "away": t.get("away"), "home": t.get("home"),
+                                        "done": bool(comp["status"]["type"].get("completed"))})
+    return days
+
 def scrape_nba_schedule():
     fn = "nba_schedule.json"
+    days, full, full_upd = None, False, None
     if os.path.exists(fn):
         try:
             old = json.load(open(fn, encoding="utf-8"))
-            age = NOW - datetime.datetime.strptime(old["updated"], "%Y-%m-%d %H:%M").replace(tzinfo=NOW.tzinfo)
+            fu = old.get("full_updated") or old["updated"]
+            age = NOW - datetime.datetime.strptime(fu, "%Y-%m-%d %H:%M").replace(tzinfo=NOW.tzinfo)
             if old.get("full_season") and age.days < 7:
-                log("NBA takvimi guncel, yeniden cekilmedi.")
-                return old["days"]
+                days, full, full_upd = dict(old["days"]), True, fu
+                log("NBA takvimi (tum sezon) guncel, yeniden cekilmedi.")
         except Exception:
             pass
-    days = schedule_from_fixturedownload()
-    full = days is not None
+    if days is None:
+        days = schedule_from_fixturedownload()
+        full = days is not None
+        full_upd = NOW.strftime("%Y-%m-%d %H:%M") if full else None
+    today = NOW.date()
     if not days:
-        today = NOW.date();days = {}
-        for ev in espn_events(today - datetime.timedelta(days=7), today + datetime.timedelta(days=35)):
-            comp = ev["competitions"][0]
-            t = {c["homeAway"]: ESPN_TO_YAHOO.get(c["team"]["abbreviation"], c["team"]["abbreviation"]) for c in comp["competitors"]}
-            dt = datetime.datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).astimezone(ET).date().isoformat()
-            days.setdefault(dt, []).append({"id": ev["id"], "away": t.get("away"), "home": t.get("home"),
-                                            "done": bool(comp["status"]["type"].get("completed"))})
+        days = _espn_days(today - datetime.timedelta(days=7), today + datetime.timedelta(days=35))
+    else:
+        # Yakin 3 haftayi her calismada ESPN'den tazele: NBA Cup gibi sonradan acilanan maclar tum-sezon dosyasinda yok
+        try:
+            lo, hi = today - datetime.timedelta(days=1), today + datetime.timedelta(days=21)
+            fresh = _espn_days(lo, hi)
+            if fresh:
+                for d in [d for d in days if lo.isoformat() <= d <= hi.isoformat()]:
+                    del days[d]
+                days.update(fresh)
+                log(f"NBA takvimi: yakin 3 hafta ESPN'den tazelendi ({sum(len(v) for v in fresh.values())} mac).")
+        except Exception as ex:
+            log(f"UYARI ESPN takvim tazeleme: {ex}")
     days = dict(sorted(days.items()))
-    json.dump({"updated": NOW.strftime("%Y-%m-%d %H:%M"), "full_season": full, "note": "ABD (ET) tarihi, Yahoo kisaltmalari",
+    json.dump({"updated": NOW.strftime("%Y-%m-%d %H:%M"), "full_updated": full_upd,
+               "full_season": full, "note": "ABD (ET) tarihi, Yahoo kisaltmalari",
                "days": days}, open(fn, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     log(f"NBA takvimi: {len(days)} gun yazildi (tum sezon: {full}).")
     return days
