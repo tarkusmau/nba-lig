@@ -113,9 +113,27 @@ function includedDate(upd, ref) {
   let y = +ref.slice(0, 4); const rm = +ref.slice(5, 7); if (mo - rm > 6) y--; else if (rm - mo > 6) y++;
   return y + "-" + String(mo).padStart(2, "0") + "-" + String(+m[1]).padStart(2, "0");
 }
+function weekRange() {
+  // Fantezi haftasinin baslangic/bitisi etiketten: "Hafta 7 (30 Kasım-13 Aralık)" veya "Hafta 3 (2-8 Kasım)". Iki haftalik haftalar dahil.
+  const ks = weekKeys(), W = DATA && DATA.weeks[ks[ks.length - 1]];
+  const m = String((W && W.label) || "").match(/\((\d{1,2})(?:\s+([^\s-]+))?-(\d{1,2})\s+([^\s)]+)\)/);
+  if (!m) return null;
+  const mo2 = TRM[m[4].toLocaleLowerCase("tr")], mo1 = m[2] ? TRM[m[2].toLocaleLowerCase("tr")] : mo2;
+  if (!mo1 || !mo2) return null;
+  const ref = SR ? Object.keys(SR.days).sort()[0] : new Date().toISOString().slice(0, 10);
+  let ye = +ref.slice(0, 4); const rm = +ref.slice(5, 7); if (mo2 - rm > 6) ye--; else if (rm - mo2 > 6) ye++;
+  const ys = mo1 > mo2 ? ye - 1 : ye, iso = (y, mo, d) => y + "-" + String(mo).padStart(2, "0") + "-" + String(+d).padStart(2, "0");
+  return [iso(ys, mo1, m[1]), iso(ye, mo2, m[3])];
+}
 function dayPlayers(team, d, extra) {
-  const rows = ((SR.days[d] || {})[team]) || [];
   const roster = L.rost[team] || [];
+  if (!(SR.days[d] || {})[team]) {
+    // Yahoo gunluk kadrosu olmayan ileri gunler (iki haftalik haftanin ikinci yarisi): mevcut kadro, o gun maci olanlar, sakat donusu sonrasi
+    const ps = roster.filter(p => GD[p.nba] && GD[p.nba].has(d) && !(p.ret && d < p.ret) && !(/^(O|INJ)$/.test(p.status || "") && !p.ret));
+    (extra || []).forEach(x => { if (GD[x.nba] && GD[x.nba].has(d) && !(x.ret && d < x.ret)) ps.push(x); });
+    return ps.sort((a, b) => b.gv - a.gv).slice(0, 10);
+  }
+  const rows = ((SR.days[d] || {})[team]) || [];
   const ps = rows.filter(r => r.game && !/^IL/.test(r.slot || "") && !/^(O|INJ|D)$/.test(r.status || "")).map(r => {
     const n = E.normName(r.name); return roster.find(p => E.normName(p.name) === n);
   }).filter(p => p && !(p.ret && d < p.ret));
@@ -124,9 +142,12 @@ function dayPlayers(team, d, extra) {
 }
 function weekDays() {
   // Kalan gunler: Yahoo gunluk kadro verisinin ilk gunu (ABD'de "bugun", maclari henuz oynanmamis) ile o haftanin Pazar'i arasi
-  const all = Object.keys(SR.days).sort(); const first = all[0];
-  let end = first; while (new Date(end + "T12:00:00Z").getUTCDay() !== 0) end = E.isoAdd(end, 1);
-  return all.filter(d => d <= end);
+  // Bitis: fantezi haftasinin son gunu (iki haftalik haftalarda ikinci Pazar); etiket okunamazsa ilk Pazar
+  const all = Object.keys(SR.days).sort(); const first = all[0], R = weekRange();
+  let end = first;
+  if (R && R[1] >= first) end = R[1]; else while (new Date(end + "T12:00:00Z").getUTCDay() !== 0) end = E.isoAdd(end, 1);
+  const out = []; for (let d = first; d <= end; d = E.isoAdd(d, 1)) out.push(d);
+  return out;
 }
 function thisWeek(team, opp, extra) {
   const ks = weekKeys(), W = DATA.weeks[ks[ks.length - 1]];
@@ -364,8 +385,9 @@ function buildOpp() {
   RAW.box.forEach(({ d, b }) => Object.values(b.games || {}).forEach(g => (g.players || []).forEach(q => {
     if (!("min" in q)) return; const n = E.normName(q.n); (box[n] = box[n] || []).push({ d, st5: !!q.st, s: boxStats(q) }); })));
   const inj = {}; ((RAW.injuries || {}).injuries || []).forEach(x => inj[E.normName(x.name)] = x);
-  const wk = weekDays(); let mon = wk[0]; while (new Date(mon + "T12:00:00Z").getUTCDay() !== 1) mon = E.isoAdd(mon, -1);
-  const allWeek = [0, 1, 2, 3, 4, 5, 6].map(i => E.isoAdd(mon, i));
+  const wk = weekDays(), WR = weekRange(); let allWeek = [];
+  if (WR && WR[0] <= wk[0]) { for (let d = WR[0]; d <= WR[1]; d = E.isoAdd(d, 1)) allWeek.push(d); }
+  else { let mon = wk[0]; while (new Date(mon + "T12:00:00Z").getUTCDay() !== 1) mon = E.isoAdd(mon, -1); allWeek = [0, 1, 2, 3, 4, 5, 6].map(i => E.isoAdd(mon, i)); }
   const list = Object.values(src.bu).map(r => {
     const n = E.normName(r.name), own = r["Roster Status"] || "FA", fa = own === "FA" || /^W/.test(own);
     const per = {}; Object.keys(src).forEach(k => per[k] = rowStats(src[k][r.id], k === "proj"));
@@ -383,7 +405,7 @@ function buildOpp() {
 const short = n => { const w = String(n).split(" "); return w.length > 1 ? w[0][0] + ". " + w.slice(1).join(" ") : n; };
 function wkStrip(p, light) {
   return `<div class="fwk">${OPP.allWeek.map((d, i) => { const g = p.days[i], past = !OPP.wk.includes(d);
-    return `<span class="${g ? (light && light.has(d) && !past ? "gl" : "g") : ""}${past ? " past" : ""}">${GUNK[i]}</span>`; }).join("")}</div>`;
+    return `<span class="${g ? (light && light.has(d) && !past ? "gl" : "g") : ""}${past ? " past" : ""}">${GUN[new Date(d + "T12:00:00Z").getUTCDay()]}</span>`; }).join("")}</div>`;
 }
 function statRow(s) {
   const v = (k) => !s ? "–" : (k === "fgp" || k === "ftp") ? f3(s[k]) : f1(s[k]);
