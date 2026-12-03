@@ -311,11 +311,25 @@ def fresh(fn, days):
     except Exception:
         return False
 
+def _since_cutoff(fn):
+    """Gunluk istatistikler gece maclarindan sonra (TR 07:30) bir kez yeterli: dosya son kesimden sonra yazildiysa True."""
+    try:
+        u = json.load(open(fn, encoding="utf-8")).get("updated", "")
+        t = datetime.datetime.strptime(u[:16], "%Y-%m-%d %H:%M")
+    except Exception:
+        return False
+    now = NOW.replace(tzinfo=None); cut = now.replace(hour=7, minute=30, second=0, microsecond=0)
+    if now < cut: cut -= datetime.timedelta(days=1)
+    return t >= cut
+
 def scrape_players():
     os.makedirs("players", exist_ok=True)
     for key, stat in PLAYER_SETS:
         if key in STATIC_SETS and fresh(f"players/{key}.json", 7):
             log(f"Oyuncular {key}: guncel (haftalik), atlandi.")
+            continue
+        if key not in STATIC_SETS and os.environ.get("FORCE_PLAYERS") != "1" and _since_cutoff(f"players/{key}.json"):
+            log(f"Oyuncular {key}: bugunku maclardan sonra zaten cekildi, atlandi.")
             continue
         allp, heads, seen = [], [], set()
         for status, maxp in PLAYER_PASSES:
@@ -837,7 +851,7 @@ def scrape_league_pages(ids):
         log(f"HATA Yahoo sakatliklar: {ex}")
     names = set(ids.values()); days = {}
     start = NOW.astimezone(ET).date()
-    for i in range(8):
+    for i in range(4):
         ds = (start + datetime.timedelta(days=i)).isoformat()
         try:
             html = fetch(f"/startingrosters?date={ds}")
