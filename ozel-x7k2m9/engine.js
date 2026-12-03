@@ -121,6 +121,9 @@ function pWin(a, b, k) {
 function League(players, rosters, standings, draft, ctx) {
   this.P = players;
   this.calendar(ctx || {});
+  // sahiplik: kadro dosyasi (her tam guncellemede taze) oyuncu listesindeki "Roster Status"tan onceliklidir
+  const own = {}; Object.entries(rosters.teams).forEach(([t, l]) => l.forEach(r => own[r.id] = t));
+  Object.values(players).forEach(p => { if (own[p.id]) p.owner = own[p.id]; else if (p.owner && p.owner !== "FA" && !/^W/.test(p.owner)) p.owner = "FA"; });
   this.price = {};
   (draft || []).forEach(d => { this.price[d.id] = d.cost; });
   // guncel deger ($): deger modeli (degerler.json); listede olmayan = 0 (waiver seviyesi)
