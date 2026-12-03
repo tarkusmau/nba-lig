@@ -15,6 +15,7 @@ const FILL_RATE = 0.95;            // bos aktif yere bostan alinan oyuncunun oyn
 const STREAM_GAMES = 4.5;         // acik kadro yeri: haftalik 4 add ile stream
 const CV = { tpm: .16, pts: .09, reb: .09, ast: .11, st: .17, blk: .2, to: .12 };
 const OVERRIDE_AVAIL = { "Anthony Davis": 0.85 };
+const RETIRED = new Set(["kristaps porzingis"]);
 
 const STRAT = {
   "tarkus maurelius": { punt: { ast: -0.1 }, label: "AST punt" },
@@ -71,7 +72,7 @@ function weights(gpS, hasS, hasL, hasP, hasR) {
 }
 
 function buildPlayers(src) {
-  const byId = {}, idx = {};
+  const byId = {}, idx = {}; const MODEL = (src.model && src.model.players) || {};
   ["bu", "gecen", "proj", "son14"].forEach(k => { idx[k] = {}; (src[k].players || []).forEach(p => { idx[k][p.id] = p; byId[p.id] = byId[p.id] || p; }); });
   // NBA takimlarinin kalan maci: 82 - o takimdan en cok mac oynayan oyuncunun GP'si
   const teamGP = {};
@@ -84,13 +85,16 @@ function buildPlayers(src) {
     if (!w) return;
     const pg = {};
     COUNT.forEach(k => { pg[k] = (S ? w.s * S[k] : 0) + (L ? w.l * L[k] : 0) + (P ? w.p * P[k] : 0) + (R ? w.r * R[k] : 0); });
+    // deger modelinin projeksiyonu varsa onu kullan (kariyer onbilgisi, buyume, kanitlanmis oyuncu yastigi, yildiz donusu)
+    const mm = MODEL[id]; let fromModel = false;
+    if (mm && mm.pg && COUNT.every(k => isFinite(mm.pg[k]))) { COUNT.forEach(k => pg[k] = mm.pg[k]); fromModel = true; }
     const remTeam = Math.max(1, 82 - (teamGP[base.nba] || 0));
     let avail = P ? Math.min(1, P.gp / remTeam) : 0.9;
     if (OVERRIDE_AVAIL[base.name] != null) avail = OVERRIDE_AVAIL[base.name];
     const owner = (idx.bu[id] || base)["Roster Status"] || "";
     const season = S ? { gp: S.gp, mpg: (idx.bu[id] || {})["MPG"] || "", fgp: S.fga ? S.fgm / S.fga : NaN, ftp: S.fta ? S.ftm / S.fta : NaN,
       tpm: S.tpm, pts: S.pts, reb: S.reb, ast: S.ast, st: S.st, blk: S.blk, to: S.to } : null;
-    out[id] = { id: +id, name: base.name, nba: base.nba, pos: base.pos, owner, pg, avail, w, pgp: P ? P.gp : null, season,
+    out[id] = { id: +id, name: base.name, nba: base.nba, pos: base.pos, owner, pg, avail, w, fromModel, pgp: P ? P.gp : null, season,
                 gpS: S ? S.gp : 0 };
   });
   return out;
@@ -119,12 +123,16 @@ function League(players, rosters, standings, draft, ctx) {
   this.calendar(ctx || {});
   this.price = {};
   (draft || []).forEach(d => { this.price[d.id] = d.cost; });
+  // guncel deger ($): deger modeli (degerler.json); listede olmayan = 0 (waiver seviyesi)
+  this.val = {}; this.hasVal = !!(ctx && ctx.deg && ctx.deg.players);
+  if (this.hasVal) ctx.deg.players.forEach(d => { this.val[d.id] = d.v; });
   this.rost = {};
   Object.entries(rosters.teams).forEach(([team, list]) => {
     this.rost[team] = list.map(r => {
       const p = players[r.id]; if (!p) return null;
       const price = typeof r.draft === "number" ? r.draft : 1;
-      return { ...p, slot: r.slot, status: r.status || "", price, wk: weekly(p) };
+      const val = this.hasVal ? (this.val[r.id] || 0) : price;
+      return { ...p, slot: r.slot, status: r.status || "", price, val, wk: weekly(p) };
     }).filter(Boolean);
   });
   this.teams = Object.keys(this.rost);
@@ -170,14 +178,22 @@ League.prototype.calendar = function (ctx) {
   this.weeks = weeks; this.days = weeks.reduce((a, w) => a + w.n, 0) || 7;
   this.inj = {};
   const list = (ctx.injuries && (ctx.injuries.injuries || ctx.injuries)) || [];
-  (Array.isArray(list) ? list : []).forEach(x => { this.inj[normName(x.name)] = { status: x.status || "", ret: x.return || null, type: x.type || "" }; });
+  (Array.isArray(list) ? list : []).forEach(x => { this.inj[normName(x.name)] = { status: x.status || "", ret: x.return ? String(x.return).slice(0, 10) : null, type: x.type || "", note: x.note || "" }; });
 };
 // Oyuncunun kalan sezondaki haftalik beklenen mac sayilari (donus tarihinden once 0)
 League.prototype.prep = function (p) {
   const inj = this.inj[normName(p.name)];
-  let ret = null;
-  if (inj && /^out/i.test(inj.status)) ret = inj.ret && inj.ret > this.start ? inj.ret : isoAdd(this.start, OUT_DEFAULT_DAYS);
+  let ret = null, unc = 1;
+  if (inj && /^out/i.test(inj.status)) {
+    if (/out for (the )?season/i.test(inj.status + " " + inj.note)) ret = "2099-01-01";
+    else if (inj.ret && inj.ret > this.start) {
+      ret = inj.ret;
+      // sadece cok uzun (>=80 gun) sakatliklarda donus belirsiz: +14 gun ve %50 olasilik
+      if ((Date.parse(ret) - Date.parse(this.start)) / 864e5 >= 80) { ret = isoAdd(ret, 14); unc = 0.5; }
+    } else ret = isoAdd(this.start, OUT_DEFAULT_DAYS);
+  }
   else if (/^(O|INJ)$/.test(p.status || "")) ret = isoAdd(this.start, OUT_DEFAULT_DAYS);
+  if (RETIRED.has(normName(p.name))) ret = "2099-01-01";
   // oynama orani: Yahoo'nun kalan mac projeksiyonu / takimin (donusten sonraki) kalan maci.
   // Yahoo sakatligi zaten dusmusse cift sayilmaz; dusmemisse oran 1'de kesilir.
   let health;
@@ -185,7 +201,8 @@ League.prototype.prep = function (p) {
   if (OVERRIDE_AVAIL[p.name] != null) health = OVERRIDE_AVAIL[p.name];
   else if (p.pgp != null && rem > 0) health = Math.min(1, p.pgp / rem);
   else health = ret ? HEALTHY : p.avail;
-  p.ret = ret; p.health = health; p.injType = inj ? inj.type : "";
+  health *= unc;
+  p.ret = ret; p.unc = unc < 1; p.health = health; p.injType = inj ? inj.type : "";
   p.gw = this.weeks.map(w => health * (w.tg[p.nba] || []).filter(d => !ret || d >= ret).length);
   p.seasonG = p.gw.reduce((a, b) => a + b, 0);
 };
@@ -249,10 +266,19 @@ const score = (p, w) => CATS.reduce((a, k) => a + w[k] * p[k], 0);
 
 // ---------- takas aramasi ----------
 // Olcu: ilk 4 rakibe karsi haftada beklenen kategori sayisi (punt haric), sezonun kalani icin.
-// Partnerin kabulu: oyuncularin saglikli haldeki degeri (fv) ve draft $ dengesi.
+// Partnerin kabulu: guncel deger $ dengesi (draft $ ile ortalamasi da kabul), saglikli haldeki z degeri (fv).
 const MIN_GAIN = 0.15;      // haftada en az +0,15 kategori
 const PART_TOL = 1.0;       // partner en fazla bu kadar deger (z) kaybedebilir
 const SHAPES = [[1, 1], [1, 2], [2, 1], [2, 2], [2, 3], [3, 2]];
+// Denge: guncel $ yakinsa ya da (guncel+draft)/2 ortalamasi yakinsa gecer; sadece draft $ dengesizligi engel degil (uyari).
+const tolOf = (a, b) => Math.max(6, 0.2 * Math.max(a, b));
+function balance(give, get) {
+  const s = (l, f) => l.reduce((a, x) => a + f(x), 0);
+  const gV = s(give, x => x.val), rV = s(get, x => x.val), gD = s(give, x => x.price), rD = s(get, x => x.price);
+  const gA = (gV + gD) / 2, rA = (rV + rD) / 2;
+  const okV = Math.abs(gV - rV) <= tolOf(gV, rV), okA = Math.abs(gA - rA) <= tolOf(gA, rA), okD = Math.abs(gD - rD) <= tolOf(gD, rD);
+  return { gV, rV, gD, rD, gA, rA, ok: okV || okA, okV, okD };
+}
 function combos(arr, n) {
   const out = [];
   const rec = (st, acc) => { if (acc.length === n) { out.push(acc.slice()); return; } for (let i = st; i < arr.length; i++) { acc.push(arr[i]); rec(i + 1, acc); acc.pop(); } };
@@ -298,7 +324,9 @@ League.prototype.evalTrade = function (team, partner, give, get, baseObj, baseAl
   const gPrice = give.reduce((a, x) => a + x.price, 0), rPrice = get.reduce((a, x) => a + x.price, 0);
   const fvOut = give.reduce((a, x) => a + x.fv, 0), fvIn = get.reduce((a, x) => a + x.fv, 0);
   const warn = [];
-  if (Math.abs(gPrice - rPrice) > Math.max(6, 0.2 * Math.max(gPrice, rPrice))) warn.push({ hard: true, t: "Draft $ dengesi açık: " + gPrice + " ↔ " + rPrice });
+  const bal = balance(give, get);
+  if (!bal.ok) warn.push({ hard: true, t: "Güncel değer dengesi açık: $" + bal.gV + " ↔ $" + bal.rV + " (draft ile ortalama " + Math.round(bal.gA) + " ↔ " + Math.round(bal.rA) + ")" });
+  else if (!bal.okD) warn.push({ hard: false, t: "Draft $ dengesiz (" + gPrice + " ↔ " + rPrice + ") ama güncel değer yakın" });
   if (fvOut - fvIn < -PART_TOL) warn.push({ hard: true, t: partner + " değer kaybediyor (" + (fvOut - fvIn).toFixed(1) + "): kabul etmesi zor" });
   for (const k of CATS) {
     if (k in punt) continue;
@@ -316,7 +344,7 @@ League.prototype.evalTrade = function (team, partner, give, get, baseObj, baseAl
   const pAllB = this.plain(partner, this.base[partner]), pAllA = this.plain(partner, uc, mov);
   const sumD = (a, b) => CATS.reduce((t, k) => t + (k in pp ? 0 : a[k] - b[k]), 0);
   const wPB = ww(partner, this.base[partner]), wPA = ww(partner, uc, mov);
-  return { partner, give, get, myDrop, theirDrop, gain: obj.v - baseObj.v, lgGain, gPrice, rPrice, fvOut, fvIn,
+  return { partner, give, get, myDrop, theirDrop, gain: obj.v - baseObj.v, lgGain, gPrice, rPrice, gVal: bal.gV, rVal: bal.rV, fvOut, fvIn,
            before: baseAll, after: all, top: obj.p, topBefore: baseObj.p, warn, win: { b: wMeB, a: wMeA },
            p: { punt: pp, topBefore: pTopB, top: pTopA, gain: sumD(pTopA, pTopB), lgGain: sumD(pAllA, pAllB), win: { b: wPB, a: wPA } } };
 };
@@ -336,10 +364,9 @@ League.prototype.searchTrades = function (team, opts) {
     for (const [ng, nr] of SHAPES) {
       if (!theirs[nr]) theirs[nr] = combos(thPool, nr);
       for (const give of mine[ng]) {
-        const gPrice = give.reduce((a, x) => a + x.price, 0), gFv = give.reduce((a, x) => a + x.fv, 0);
+        const gFv = give.reduce((a, x) => a + x.fv, 0);
         for (const get of theirs[nr]) {
-          const rPrice = get.reduce((a, x) => a + x.price, 0);
-          if (Math.abs(gPrice - rPrice) > Math.max(6, 0.2 * Math.max(gPrice, rPrice))) continue;
+          if (!balance(give, get).ok) continue;
           const rFv = get.reduce((a, x) => a + x.fv, 0);
           if (gFv - rFv < -PART_TOL) continue;           // partner fazla deger kaybetmesin
           // hizli on eleme (dogrusal yaklasim): umut yoksa tam hesaba girme

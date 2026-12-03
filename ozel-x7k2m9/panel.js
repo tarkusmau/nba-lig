@@ -65,6 +65,7 @@ function chipRow(box, items, active, onPick) {
 function teamOpts(id, val, list) { return `<select id="${id}">${list.map(t => `<option${t === val ? " selected" : ""}>${esc(t)}</option>`).join("")}</select>`; }
 
 // ---------- durum ----------
+let NEWS = null;
 let L = null, DATA = null, NOTES = null, SR = null, RAW = null, GD = {}, bwOpp = Q.get("o") || null;
 let cur = Q.get("t") === "mafia" ? "Normal MAFIA" : "tarkus maurelius";
 let view = ["win", "tr", "ro", "fo", "st", "lg"].includes(Q.get("v")) ? Q.get("v") : "win";
@@ -188,7 +189,38 @@ function renderThisWeek() {
   $("win-kpi").innerHTML = `<div class="kpi"><span>Beklenen kategori</span><b>${r.ex.toFixed(1)} – ${(9 - r.ex).toFixed(1)}</b></div><div class="kpi"><span>Haftayı alma</span><b>${pc(r.wp)}</b></div>`;
   const s = $("bwo"); if (s) s.onchange = () => { bwOpp = s.value; setQ({ o: bwOpp }); renderWin(); };
 }
+// ---------- bayat veri uyarisi ----------
+function staleCheck(u) {
+  const m = String(u || "").match(/(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d)/); if (!m) return;
+  const t = Date.UTC(+m[1], m[2] - 1, +m[3], m[4] - 3, +m[5]); const h = (Date.now() - t) / 36e5;
+  const old = document.getElementById("stale"); if (old) old.remove();
+  if (h < 18) return;
+  document.querySelector("header .wrap").insertAdjacentHTML("beforeend", `<div id="stale" style="margin-top:6px;padding:6px 10px;border-radius:8px;background:#7f1d1d;color:#fff;font-size:12px">⚠ Veri ${Math.round(h)} saattir güncellenmedi. Yahoo çerezi (YAHOO_COOKIE) bitmiş olabilir; panel eski veriyle çalışıyor.</div>`);
+}
+// ---------- sicak haber ----------
+function renderNews() {
+  const box = $("news"); if (!box) return;
+  if (!NEWS || !L || view !== "win") { box.innerHTML = ""; return; }
+  const mine = new Set((L.rost[cur] || []).map(p => E.normName(p.name)));
+  const rostered = new Set(Object.values(L.rost).flat().map(p => E.normName(p.name)));
+  const tr = d => { const x = new Date(d); return isNaN(x) ? "" : x.toLocaleString("tr-TR", { timeZone: "Europe/Istanbul", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); };
+  const cut = (t, n) => { t = String(t || ""); return t.length > n ? t.slice(0, n - 1) + "…" : t; };
+  const inj = NEWS.inj || [];
+  const my = inj.filter(x => mine.has(E.normName(x.name)));
+  const opp = inj.filter(x => !rostered.has(E.normName(x.name)) || !mine.has(E.normName(x.name))).filter(x => /out|doubt/i.test(x.status)).slice(0, 12);
+  const mnp = []; const starts = new Set();
+  Object.entries(NEWS.lineups || {}).forEach(([tm, l]) => { (l.start || []).forEach(p => starts.add(E.normName(p.n)));
+    (l.mnp || []).forEach(p => { if (mine.has(E.normName(p.n))) mnp.push(p.n + " (" + tm + (p.s ? ", " + p.s : "") + ")"); }); });
+  const lnHas = Object.keys(NEWS.lineups || {}).length > 0;
+  const row = x => `<li><b>${esc(x.name)}</b> <span class="sm">${esc(x.team.split(" ").slice(-1)[0])} · ${esc(x.status)} · ${tr(x.date)}${x.return ? " · dönüş " + esc(String(x.return).slice(5, 10)) : ""}</span><br><span class="sm">${esc(cut(x.note, 170))}</span></li>`;
+  box.innerHTML = `<div class="card" style="margin-top:10px"><div class="secl">Sıcak haber · ${esc(NEWS.updated || "")}</div>
+${my.length ? `<div class="sm" style="margin:4px 0">Kadronda (son 48 saat)</div><ul class="tcx">${my.map(row).join("")}</ul>` : `<p class="sm">Kadronda son 48 saatte yeni sakatlık notu yok.</p>`}
+${lnHas && mnp.length ? `<p class="warnl">⚠ RotoWire "oynamayabilir": ${esc(mnp.join(", "))}</p>` : ""}
+${opp.length ? `<div class="sm" style="margin:8px 0 4px">Ligde yeni Out/Doubtful (fırsat olabilir)</div><ul class="tcx">${opp.map(row).join("")}</ul>` : ""}
+${lnHas ? "" : `<p class="sm">İlk 5 bilgisi (RotoWire) alınamadı.</p>`}</div>`;
+}
 function renderWin() {
+  setTimeout(renderNews, 0);
   const items = [["p", "Sezon tahmini"]].concat(DATA && SR ? [["bw", "Bu hafta"]] : []).concat(DATA ? weekItems() : []);
   if (DATA && !items.some(i => i[0] === winWk)) winWk = "p";
   if (!DATA && winWk !== "p") { $("win-desc").textContent = "Haftalık veriler yükleniyor…"; return; }
@@ -231,7 +263,7 @@ function renderTrades() {
   if (!r.list.length) { tb.innerHTML = ""; box.innerHTML = ""; $("tstat").textContent = "Anlamlı takas yok: " + r.evaluated + " aday hesaplandı, hiçbiri ilk 4'e karşı haftada +0,15 kategori kazandırmıyor (veya bir kuralı bozuyor)."; return; }
   tb.innerHTML = r.list.map((x, i) => "<tr><td>T" + (i + 1) + "</td>" + CATS.map(k => { const d = x.top[k] - x.topBefore[k];
     return `<td class="ba${d > .005 ? " up" : d < -.005 ? " dn" : ""}"><span class="o">${pc(x.topBefore[k])}</span><span class="n">${pc(x.top[k])}</span></td>`; }).join("") + `<td>+${x.gain.toFixed(2)}</td></tr>`).join("");
-  const nm = p => esc(p.name) + " ($" + p.price + (p.status ? ", " + esc(p.status) : "") + ")";
+  const nm = p => esc(p.name) + " ($" + p.val + " · d$" + p.price + (p.status ? ", " + esc(p.status) : "") + ")";
   box.innerHTML = r.list.map((x, i) => {
     const ch = CATS.map(k => [k, Math.round((x.top[k] - x.topBefore[k]) * 100)]).filter(([, d]) => d !== 0).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]))
       .map(([k, d]) => `<span class="dch ${d > 0 ? "up" : "dn"}">${LBL[k]} ${d > 0 ? "+" : "−"}${Math.abs(d)}</span>`).join("");
@@ -240,7 +272,7 @@ function renderTrades() {
     if (x.give.length > x.get.length) ex.push("Açılan yer stream için kullanılır (bostaki en iyi 20'nin ortalaması)");
     if (x.theirDrop) ex.push(esc(x.partner) + " bırakır: " + esc(x.theirDrop.name));
     ex.push("İlk 4'e karşı haftada +" + x.gain.toFixed(2) + " kategori (sezonun kalanı, sakatlar dönüş tarihinden sonra)");
-    ex.push("Draft $ " + x.gPrice + " ↔ " + x.rPrice);
+    ex.push("Güncel $ " + x.gVal + " ↔ " + x.rVal + " · Draft $ " + x.gPrice + " ↔ " + x.rPrice);
     ex.push("Oyuncu değeri (sağlıklı hal): verdiğin " + x.fvOut.toFixed(1) + " · aldığın " + x.fvIn.toFixed(1) + " → " + esc(x.partner) + " için " + (x.fvOut - x.fvIn >= 0 ? "+" : "") + (x.fvOut - x.fvIn).toFixed(1));
     ex.push("Lig geneli kazanma: " + CATS.map(k => LBL[k] + " " + pc(x.before[k]) + "→" + pc(x.after[k])).join(", "));
     return `<details class="tc"><summary><div class="tch"><span>T${i + 1} · ${esc(x.partner)}</span><span class="car">▾</span></div>
@@ -257,7 +289,7 @@ const dcls = (d, punt) => punt ? "cm" : d > .005 ? "cu" : d < -.005 ? "cd" : "";
 function selRow(p, set, side) {
   const rt = p.ret ? " · " + esc(p.status || "O") + " " + (+p.ret.slice(8)) + "." + (+p.ret.slice(5, 7)) : (p.status ? " · " + esc(p.status) : "");
   return `<label class="sp"><input type="checkbox" data-s="${side}" data-id="${p.id}"${set.has(p.id) ? " checked" : ""}>
-<span><span>${esc(shortName(p.name))}</span><span class="sm${p.ret ? " cd" : ""}">$${p.price} · ${p.fv.toFixed(1)}${rt}</span></span></label>`;
+<span><span>${esc(shortName(p.name))}</span><span class="sm${p.ret ? " cd" : ""}">$${p.val} · d$${p.price} · ${p.fv.toFixed(1)}${rt}</span></span></label>`;
 }
 function catBox(title, before, after, punt) {
   const head = CATS.map(k => `<span class="k">${LBL[k]}</span>`).join("");
@@ -276,7 +308,7 @@ function pCards(list, other, kind) {
     return `<span><span class="sk">${LBL[k]}</span><span class="sv${w ? " w" : ""}">${!isFinite(v) ? "–" : pct ? f3(v) : f1(v)}</span></span>`; };
   return list.map(p => { const s = p.season, mp = s && s.mpg ? " · " + parseInt(s.mpg, 10) + " dk" : "";
     return `<div class="pcard ${kind}"><span class="plb ${kind === "g" ? "cd" : "cu"}">${kind === "g" ? "Veriyorsun" : "Alıyorsun"}</span>
-<div class="nm">${esc(shortName(p.name))}</div><div class="sm">$${p.price} · ${esc(p.pos || "")}${s ? " · " + s.gp + " maç" + mp : " · bu sezon maç yok"}${p.ret ? " · dönüş " + (+p.ret.slice(8)) + "." + (+p.ret.slice(5, 7)) : ""}</div>
+<div class="nm">${esc(shortName(p.name))}</div><div class="sm">$${p.val} (d$${p.price}) · ${esc(p.pos || "")}${s ? " · " + s.gp + " maç" + mp : " · bu sezon maç yok"}${p.ret ? " · dönüş " + (+p.ret.slice(8)) + "." + (+p.ret.slice(5, 7)) : ""}</div>
 <div class="sg5">${["fgp", "ftp", "tpm", "pts", "reb"].map(k => cell(p, k)).join("")}</div>
 <div class="sg4">${["ast", "st", "blk", "to"].map(k => cell(p, k)).join("")}</div></div>`; }).join("");
 }
@@ -303,12 +335,12 @@ ${catBox("Kategori etkisi · ilk 4'e karşı kazanma %", x.topBefore, x.top, pun
 <div class="hrl"></div>
 <div class="secl">Oyuncular · bu sezon maç başı</div>
 <div class="pcs"><div>${pCards(x.give, x.get, "g")}</div><div>${pCards(x.get, x.give, "r")}</div></div>
-<div class="rfoot"><span>Draft $ ${x.gPrice} ↔ ${x.rPrice}</span><span>Değer: sen ${val >= 0 ? "+" : "−"}${Math.abs(val).toFixed(1)} · ${esc(x.partner)} ${-val >= 0 ? "+" : "−"}${Math.abs(val).toFixed(1)}</span></div>
+<div class="rfoot"><span>Güncel $ ${x.gVal} ↔ ${x.rVal} · Draft $ ${x.gPrice} ↔ ${x.rPrice}</span><span>Değer: sen ${val >= 0 ? "+" : "−"}${Math.abs(val).toFixed(1)} · ${esc(x.partner)} ${-val >= 0 ? "+" : "−"}${Math.abs(val).toFixed(1)}</span></div>
 ${drops.length ? `<div class="sm" style="margin-top:4px">${drops.join(" · ")}</div>` : ""}
 <div class="psep">Karşı taraf</div>
 <div class="rhd"><span class="rttl">${esc(x.partner)} tarafı</span></div>
 ${winHero(pg.win, "neu", pg.gain, pg.lgGain)}
-<div class="sm" style="margin-top:6px">Değer: ${-val >= 0 ? "+" : "−"}${Math.abs(val).toFixed(1)} · Draft $ ${x.rPrice} ↔ ${x.gPrice}</div>
+<div class="sm" style="margin-top:6px">Değer: ${-val >= 0 ? "+" : "−"}${Math.abs(val).toFixed(1)} · Güncel $ ${x.rVal} ↔ ${x.gVal} · Draft $ ${x.rPrice} ↔ ${x.gPrice}</div>
 ${catBox("Kategori etkisi · " + esc(x.partner) + " için ilk 4'e karşı kazanma %", pg.topBefore, pg.top, pg.punt)}
 <button class="btns" id="sim-new" style="width:100%;margin-top:14px">↑ Yeni takas dene</button></div>`;
 }
@@ -743,16 +775,20 @@ function init() {
   get("data.json").then(d => { DATA = d; addSeason(d); if (!L && view === "win") $("win-desc").textContent = "Oyuncu verileri yükleniyor…"; render(); }).catch(() => { $("lg-out").innerHTML = "<p class='err'>Lig verisi yüklenemedi. Sayfayı yenile.</p>"; });
   Promise.all([get("players/bu_sezon_ort.json"), get("players/gecen_sezon_ort.json"), get("players/projeksiyon_kalan.json"),
                get("players/son14_ort.json"), get("rosters.json"), get("standings.json"), get("draft.json"),
-               get("nba_schedule.json"), get("injuries.json").catch(() => null), get("startingrosters.json").catch(() => null)])
-    .then(([bu, gecen, proj, son14, rosters, standings, draft, schedule, injuries, sr]) => {
+               get("nba_schedule.json"), get("injuries.json").catch(() => null), get("startingrosters.json").catch(() => null),
+               fetch("model.json" + v).then(r => r.ok ? r.json() : null).catch(() => null),
+               fetch("degerler.json" + v).then(r => r.ok ? r.json() : null).catch(() => null)])
+    .then(([bu, gecen, proj, son14, rosters, standings, draft, schedule, injuries, sr, model, deg]) => {
+      if (deg && !DEG) DEG = deg;
       SR = sr && sr.days ? sr : null;
       RAW = { bu, gecen, proj, son14, injuries, schedule, son7: null, box: [] };
       Object.entries((schedule && schedule.days) || {}).forEach(([d, gs]) => gs.forEach(g => [g.away, g.home].forEach(t => (GD[t] = GD[t] || new Set()).add(d))));
       const start = SR ? Object.keys(SR.days).sort()[0] : undefined;
-      L = new E.League(E.buildPlayers({ bu, gecen, proj, son14 }), rosters, standings, draft, { schedule, injuries, start });
-      $("pupd").textContent = "Veri: " + (rosters.updated || ""); render();
+      L = new E.League(E.buildPlayers({ bu, gecen, proj, son14, model }), rosters, standings, draft, { schedule, injuries, start, deg });
+      $("pupd").textContent = "Veri: " + (rosters.updated || ""); staleCheck(rosters.updated); render();
       loadOpp(get, start);
     }).catch(e => { $("win-desc").innerHTML = "<span class='err'>Veriler yüklenemedi: " + esc(e.message) + "</span>"; $("tstat").textContent = "Veriler yüklenemedi."; });
+  get("haber.json").then(h => { NEWS = h; if (view === "win") renderNews(); }).catch(() => {});
   fetch("notes.json" + v).then(r => r.ok ? r.json() : null).then(n => { NOTES = n; if (view === "st") renderStrat(); }).catch(() => {});
 }
 init();
