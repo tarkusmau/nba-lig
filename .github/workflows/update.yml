@@ -17,12 +17,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install beautifulsoup4
+      - run: pip install beautifulsoup4 numpy scipy openpyxl
       - name: Yahoo'dan veriyi çek
         env:
           YAHOO_COOKIE: ${{ secrets.YAHOO_COOKIE }}
           LEAGUE_ID: "71722"
         run: python scripts/scrape.py
+      - name: Sıcak haber
+        continue-on-error: true
+        run: python scripts/haber.py | tee haber.log
+      - name: Oyuncu değerlerini hesapla
+        continue-on-error: true
+        run: python scripts/model/run_model.py 2>&1 | tail -3 | tee -a run.log
       - name: Kaydet
         if: always()
         run: |

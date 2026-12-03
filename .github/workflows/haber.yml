@@ -1,0 +1,27 @@
+name: Sıcak haber
+on:
+  schedule:
+    - cron: "47 20 * * *"   # 23:47 TR
+    - cron: "47 22 * * *"   # 01:47 TR
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: lig-update
+  cancel-in-progress: false
+jobs:
+  haber:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install beautifulsoup4
+      - run: python scripts/haber.py | tee haber.log
+      - name: Kaydet
+        run: |
+          git config user.name "lig-bot"
+          git config user.email "lig-bot@users.noreply.github.com"
+          git add haber.json haber.log injuries.json
+          git diff --cached --quiet || (git commit -m "Haber ($(TZ=Europe/Istanbul date '+%d.%m.%Y %H:%M'))" && git pull --rebase && git push)
