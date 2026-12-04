@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 13:29",
+ "updated": "2026-12-04 08:49",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -123,7 +123,7 @@
     "id": 6275,
     "nba": "DAL",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "D",
     "draft": "FA"
    },
    {
@@ -226,7 +226,6 @@
     "id": 4563,
     "nba": "CLE",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": 37
    },
    {
@@ -366,6 +365,7 @@
     "id": 10312,
     "nba": "MIA",
     "pos": "SG,SF",
+    "status": "Q",
     "draft": 1
    },
    {
@@ -579,7 +579,6 @@
     "id": 3704,
     "nba": "PHI",
     "pos": "SF,PF",
-    "status": "Q",
     "draft": 27
    },
    {
@@ -811,7 +810,7 @@
    },
    {
     "name": "Jabari Smith Jr.",
-    "slot": "BN",
+    "slot": "Util",
     "id": 6693,
     "nba": "HOU",
     "pos": "PF,C",
@@ -935,6 +934,14 @@
     "draft": 3
    },
    {
+    "name": "Victor Wembanyama",
+    "slot": "Util",
+    "id": 10094,
+    "nba": "SAS",
+    "pos": "C",
+    "draft": 90
+   },
+   {
     "name": "VJ Edgecombe",
     "slot": "BN",
     "id": 10454,
@@ -957,14 +964,6 @@
     "nba": "GSW",
     "pos": "PF,C",
     "draft": 1
-   },
-   {
-    "name": "Victor Wembanyama",
-    "slot": "BN",
-    "id": 10094,
-    "nba": "SAS",
-    "pos": "C",
-    "draft": 90
    },
    {
     "name": "Kon Knueppel",
@@ -1008,7 +1007,6 @@
     "id": 10290,
     "nba": "SAS",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": 14
    },
    {
@@ -1544,21 +1542,20 @@
     "draft": 11
    },
    {
-    "name": "Robert Williams III",
-    "slot": "C",
-    "id": 6038,
-    "nba": "POR",
-    "pos": "C",
-    "status": "Q",
-    "draft": "FA"
-   },
-   {
-    "name": "Bobby Portis",
+    "name": "Bobby Portis Jr.",
     "slot": "C",
     "id": 5482,
     "nba": "MIA",
     "pos": "PF,C",
     "draft": 1
+   },
+   {
+    "name": "Joel Embiid",
+    "slot": "C",
+    "id": 5294,
+    "nba": "PHI",
+    "pos": "C",
+    "draft": 20
    },
    {
     "name": "Kris Dunn",
@@ -1577,21 +1574,21 @@
     "draft": 1
    },
    {
+    "name": "Robert Williams III",
+    "slot": "BN",
+    "id": 6038,
+    "nba": "POR",
+    "pos": "C",
+    "status": "O",
+    "draft": "FA"
+   },
+   {
     "name": "Goga Bitadze",
     "slot": "BN",
     "id": 6206,
     "nba": "ORL",
     "pos": "C",
     "draft": "FA"
-   },
-   {
-    "name": "Joel Embiid",
-    "slot": "BN",
-    "id": 5294,
-    "nba": "PHI",
-    "pos": "C",
-    "status": "Q",
-    "draft": 20
    },
    {
     "name": "Precious Achiuwa",
@@ -1981,7 +1978,6 @@
     "id": 6791,
     "nba": "PHI",
     "pos": "PF,C",
-    "status": "Q",
     "draft": "FA"
    }
   ],
