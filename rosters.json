@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 20:01",
+ "updated": "2026-12-07 01:00",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -173,15 +173,6 @@
     "draft": "FA"
    },
    {
-    "name": "Caleb Martin",
-    "slot": "BN",
-    "id": 6275,
-    "nba": "DAL",
-    "pos": "SF,PF",
-    "status": "O",
-    "draft": "FA"
-   },
-   {
     "name": "Paul Reed",
     "slot": "BN",
     "id": 6450,
@@ -192,12 +183,21 @@
    },
    {
     "name": "Norman Powell",
-    "slot": "IL",
+    "slot": "BN",
     "id": 5506,
     "nba": "CHI",
     "pos": "SG,SF",
     "status": "O",
     "draft": 10
+   },
+   {
+    "name": "Caleb Martin",
+    "slot": "IL",
+    "id": 6275,
+    "nba": "DAL",
+    "pos": "SF,PF",
+    "status": "O",
+    "draft": "FA"
    },
    {
     "name": "Evan Mobley",
@@ -359,20 +359,19 @@
     "draft": "FA"
    },
    {
-    "name": "Pelle Larsson",
+    "name": "Josh Hart",
     "slot": "SF",
-    "id": 10312,
-    "nba": "MIA",
+    "id": 5843,
+    "nba": "NYK",
     "pos": "SG,SF",
-    "status": "Q",
-    "draft": 1
+    "draft": 16
    },
    {
-    "name": "Jake LaRavia",
+    "name": "Isaiah Stewart",
     "slot": "PF",
-    "id": 6709,
-    "nba": "LAL",
-    "pos": "SF,PF",
+    "id": 6408,
+    "nba": "MEM",
+    "pos": "PF,C",
     "draft": 1
    },
    {
@@ -416,19 +415,20 @@
     "draft": 16
    },
    {
+    "name": "Pelle Larsson",
+    "slot": "BN",
+    "id": 10312,
+    "nba": "MIA",
+    "pos": "SG,SF",
+    "status": "Q",
+    "draft": 1
+   },
+   {
     "name": "Mikel Brown Jr.",
     "slot": "BN",
     "id": 10588,
     "nba": "BKN",
     "pos": "PG",
-    "draft": 1
-   },
-   {
-    "name": "Isaiah Stewart",
-    "slot": "BN",
-    "id": 6408,
-    "nba": "MEM",
-    "pos": "PF,C",
     "draft": 1
    },
    {
@@ -456,14 +456,6 @@
     "pos": "PF,C",
     "status": "O",
     "draft": 30
-   },
-   {
-    "name": "Josh Hart",
-    "slot": "IL",
-    "id": 5843,
-    "nba": "NYK",
-    "pos": "SG,SF",
-    "draft": 16
    }
   ],
   "EAH Seniors": [
@@ -514,6 +506,7 @@
     "id": 6420,
     "nba": "MIN",
     "pos": "SF",
+    "status": "Q",
     "draft": 8
    },
    {
@@ -525,8 +518,16 @@
     "draft": 1
    },
    {
-    "name": "Zach Edey",
+    "name": "Oso Ighodaro",
     "slot": "C",
+    "id": 10313,
+    "nba": "PHX",
+    "pos": "C",
+    "draft": 1
+   },
+   {
+    "name": "Zach Edey",
+    "slot": "Util",
     "id": 10287,
     "nba": "MEM",
     "pos": "C",
@@ -539,14 +540,6 @@
     "nba": "PHI",
     "pos": "SF,PF",
     "draft": 27
-   },
-   {
-    "name": "Oso Ighodaro",
-    "slot": "Util",
-    "id": 10313,
-    "nba": "PHX",
-    "pos": "C",
-    "draft": 1
    },
    {
     "name": "Toumani Camara",
@@ -1012,7 +1005,6 @@
     "id": 6513,
     "nba": "NOP",
     "pos": "SG,SF",
-    "status": "P",
     "draft": 5
    },
    {
@@ -1094,6 +1086,7 @@
     "id": 5185,
     "nba": "MIA",
     "pos": "PF,C",
+    "status": "Q",
     "draft": 63
    },
    {
@@ -1387,6 +1380,7 @@
     "id": 10445,
     "nba": "BKN",
     "pos": "PG,SG",
+    "status": "P",
     "draft": 3
    },
    {
@@ -1548,20 +1542,20 @@
     "draft": 11
    },
    {
-    "name": "Bobby Portis",
+    "name": "Goga Bitadze",
     "slot": "C",
-    "id": 5482,
-    "nba": "MIA",
-    "pos": "PF,C",
-    "draft": 1
+    "id": 6206,
+    "nba": "ORL",
+    "pos": "C",
+    "draft": "FA"
    },
    {
-    "name": "Joel Embiid",
+    "name": "Precious Achiuwa",
     "slot": "C",
-    "id": 5294,
-    "nba": "PHI",
-    "pos": "C",
-    "draft": 20
+    "id": 6412,
+    "nba": "SAC",
+    "pos": "PF,C",
+    "draft": "FA"
    },
    {
     "name": "Kris Dunn",
@@ -1580,20 +1574,20 @@
     "draft": 1
    },
    {
-    "name": "Goga Bitadze",
+    "name": "Bobby Portis Jr.",
     "slot": "BN",
-    "id": 6206,
-    "nba": "ORL",
-    "pos": "C",
-    "draft": "FA"
+    "id": 5482,
+    "nba": "MIA",
+    "pos": "PF,C",
+    "draft": 1
    },
    {
-    "name": "Precious Achiuwa",
+    "name": "Joel Embiid",
     "slot": "BN",
-    "id": 6412,
-    "nba": "SAC",
-    "pos": "PF,C",
-    "draft": "FA"
+    "id": 5294,
+    "nba": "PHI",
+    "pos": "C",
+    "draft": 20
    },
    {
     "name": "Allen Graves",
@@ -1867,7 +1861,6 @@
     "id": 6707,
     "nba": "HOU",
     "pos": "SG,SF,PF",
-    "status": "Q",
     "draft": 2
    },
    {
@@ -1876,6 +1869,7 @@
     "id": 10617,
     "nba": "CLE",
     "pos": "SG",
+    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1920,21 +1914,20 @@
     "draft": 21
    },
    {
-    "name": "OG Anunoby",
-    "slot": "Util",
-    "id": 5836,
-    "nba": "NYK",
-    "pos": "SF,PF",
-    "status": "Q",
-    "draft": 20
-   },
-   {
     "name": "Dominick Barlow",
     "slot": "Util",
     "id": 6791,
     "nba": "PHI",
     "pos": "PF,C",
     "draft": "FA"
+   },
+   {
+    "name": "Immanuel Quickley",
+    "slot": "Util",
+    "id": 6417,
+    "nba": "TOR",
+    "pos": "PG,SG",
+    "draft": 8
    },
    {
     "name": "Kyrie Irving",
@@ -1961,12 +1954,13 @@
     "draft": 2
    },
    {
-    "name": "Immanuel Quickley",
+    "name": "OG Anunoby",
     "slot": "IL",
-    "id": 6417,
-    "nba": "TOR",
-    "pos": "PG,SG",
-    "draft": 8
+    "id": 5836,
+    "nba": "NYK",
+    "pos": "SF,PF",
+    "status": "O",
+    "draft": 20
    }
   ],
   "Yukatel Metin Akdülger": [
