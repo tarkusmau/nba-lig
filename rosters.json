@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 20:01",
+ "updated": "2026-12-08 01:00",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -876,12 +876,12 @@
     "draft": 1
    },
    {
-    "name": "Anfernee Simons",
+    "name": "Tyrese Haliburton",
     "slot": "G",
-    "id": 6035,
-    "nba": "PHI",
+    "id": 6404,
+    "nba": "IND",
     "pos": "PG,SG",
-    "draft": 1
+    "draft": 51
    },
    {
     "name": "Ace Bailey",
@@ -971,14 +971,6 @@
     "pos": "SG,SF",
     "status": "O",
     "draft": 19
-   },
-   {
-    "name": "Tyrese Haliburton",
-    "slot": "IL",
-    "id": 6404,
-    "nba": "IND",
-    "pos": "PG,SG",
-    "draft": 51
    }
   ],
   "Kreuzberg Boys": [
@@ -1379,7 +1371,6 @@
     "id": 10445,
     "nba": "BKN",
     "pos": "PG,SG",
-    "status": "P",
     "draft": 3
    },
    {
@@ -1444,6 +1435,7 @@
     "id": 5638,
     "nba": "DEN",
     "pos": "PG",
+    "status": "Q",
     "draft": 47
    },
    {
@@ -1500,20 +1492,19 @@
     "draft": 73
    },
    {
-    "name": "Luguentz Dort",
+    "name": "Brayden Burries",
     "slot": "SG",
-    "id": 6254,
-    "nba": "ATL",
-    "pos": "SG,SF",
-    "status": "O",
+    "id": 10576,
+    "nba": "MIL",
+    "pos": "PG,SG",
     "draft": 1
    },
    {
-    "name": "Daniss Jenkins",
+    "name": "T.J. McConnell",
     "slot": "G",
-    "id": 10316,
-    "nba": "DET",
-    "pos": "PG,SG",
+    "id": 5582,
+    "nba": "IND",
+    "pos": "PG",
     "draft": "FA"
    },
    {
@@ -1549,7 +1540,7 @@
     "draft": "FA"
    },
    {
-    "name": "Bobby Portis",
+    "name": "Bobby Portis Jr.",
     "slot": "C",
     "id": 5482,
     "nba": "MIA",
@@ -1565,12 +1556,20 @@
     "draft": "FA"
    },
    {
-    "name": "Brayden Burries",
+    "name": "Joel Embiid",
     "slot": "Util",
-    "id": 10576,
-    "nba": "MIL",
+    "id": 5294,
+    "nba": "PHI",
+    "pos": "C",
+    "draft": 20
+   },
+   {
+    "name": "Daniss Jenkins",
+    "slot": "BN",
+    "id": 10316,
+    "nba": "DET",
     "pos": "PG,SG",
-    "draft": 1
+    "draft": "FA"
    },
    {
     "name": "Goga Bitadze",
@@ -1587,14 +1586,6 @@
     "nba": "WAS",
     "pos": "SF",
     "draft": 11
-   },
-   {
-    "name": "Joel Embiid",
-    "slot": "BN",
-    "id": 5294,
-    "nba": "PHI",
-    "pos": "C",
-    "draft": 20
    },
    {
     "name": "CJ McCollum",

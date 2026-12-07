@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 20:01",
+ "updated": "2026-12-08 01:00",
  "note": "Yahoo tarihleri (ABD saati)",
  "days": {
   "2026-12-07": {
@@ -631,9 +631,10 @@
     },
     {
      "slot": "G",
-     "name": "Anfernee Simons",
-     "nba": "PHI",
-     "pos": "PG,SG"
+     "name": "Tyrese Haliburton",
+     "nba": "IND",
+     "pos": "PG,SG",
+     "game": "vs MIA 7:00 pm"
     },
     {
      "slot": "SF",
@@ -706,13 +707,6 @@
      "pos": "SG,SF",
      "game": "@ TOR 7:30 pm",
      "status": "O"
-    },
-    {
-     "slot": "IL",
-     "name": "Tyrese Haliburton",
-     "nba": "IND",
-     "pos": "PG,SG",
-     "game": "vs MIA 7:00 pm"
     }
    ],
    "Kreuzberg Boys": [
@@ -1031,8 +1025,7 @@
      "name": "Egor Dëmin",
      "nba": "BKN",
      "pos": "PG,SG",
-     "game": "@ CHI 8:00 pm",
-     "status": "P"
+     "game": "@ CHI 8:00 pm"
     },
     {
      "slot": "SF",
@@ -1082,7 +1075,8 @@
      "slot": "BN",
      "name": "Jamal Murray",
      "nba": "DEN",
-     "pos": "PG"
+     "pos": "PG",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -1128,16 +1122,16 @@
     },
     {
      "slot": "SG",
-     "name": "Luguentz Dort",
-     "nba": "ATL",
-     "pos": "SG,SF",
-     "status": "O"
+     "name": "Brayden Burries",
+     "nba": "MIL",
+     "pos": "PG,SG"
     },
     {
      "slot": "G",
-     "name": "Daniss Jenkins",
-     "nba": "DET",
-     "pos": "PG,SG"
+     "name": "T.J. McConnell",
+     "nba": "IND",
+     "pos": "PG",
+     "game": "vs MIA 7:00 pm"
     },
     {
      "slot": "SF",
@@ -1166,7 +1160,7 @@
     },
     {
      "slot": "C",
-     "name": "Bobby Portis",
+     "name": "Bobby Portis Jr.",
      "nba": "MIA",
      "pos": "PF,C",
      "game": "@ IND 7:00 pm"
@@ -1179,8 +1173,14 @@
     },
     {
      "slot": "Util",
-     "name": "Brayden Burries",
-     "nba": "MIL",
+     "name": "Joel Embiid",
+     "nba": "PHI",
+     "pos": "C"
+    },
+    {
+     "slot": "BN",
+     "name": "Daniss Jenkins",
+     "nba": "DET",
      "pos": "PG,SG"
     },
     {
@@ -1194,12 +1194,6 @@
      "name": "AJ Dybantsa",
      "nba": "WAS",
      "pos": "SF"
-    },
-    {
-     "slot": "BN",
-     "name": "Joel Embiid",
-     "nba": "PHI",
-     "pos": "C"
     },
     {
      "slot": "IL",
@@ -2217,8 +2211,8 @@
     },
     {
      "slot": "G",
-     "name": "Anfernee Simons",
-     "nba": "PHI",
+     "name": "Tyrese Haliburton",
+     "nba": "IND",
      "pos": "PG,SG"
     },
     {
@@ -2288,12 +2282,6 @@
      "nba": "CHA",
      "pos": "SG,SF",
      "status": "O"
-    },
-    {
-     "slot": "IL",
-     "name": "Tyrese Haliburton",
-     "nba": "IND",
-     "pos": "PG,SG"
     }
    ],
    "Kreuzberg Boys": [
@@ -2604,8 +2592,7 @@
      "slot": "G",
      "name": "Egor Dëmin",
      "nba": "BKN",
-     "pos": "PG,SG",
-     "status": "P"
+     "pos": "PG,SG"
     },
     {
      "slot": "SF",
@@ -2655,7 +2642,8 @@
      "slot": "BN",
      "name": "Jamal Murray",
      "nba": "DEN",
-     "pos": "PG"
+     "pos": "PG",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -2702,17 +2690,15 @@
     },
     {
      "slot": "SG",
-     "name": "Luguentz Dort",
-     "nba": "ATL",
-     "pos": "SG,SF",
-     "game": "vs BOS 7:00 pm",
-     "status": "O"
+     "name": "Brayden Burries",
+     "nba": "MIL",
+     "pos": "PG,SG"
     },
     {
      "slot": "G",
-     "name": "Daniss Jenkins",
-     "nba": "DET",
-     "pos": "PG,SG"
+     "name": "T.J. McConnell",
+     "nba": "IND",
+     "pos": "PG"
     },
     {
      "slot": "SF",
@@ -2741,7 +2727,7 @@
     },
     {
      "slot": "C",
-     "name": "Bobby Portis",
+     "name": "Bobby Portis Jr.",
      "nba": "MIA",
      "pos": "PF,C"
     },
@@ -2753,8 +2739,14 @@
     },
     {
      "slot": "Util",
-     "name": "Brayden Burries",
-     "nba": "MIL",
+     "name": "Joel Embiid",
+     "nba": "PHI",
+     "pos": "C"
+    },
+    {
+     "slot": "BN",
+     "name": "Daniss Jenkins",
+     "nba": "DET",
      "pos": "PG,SG"
     },
     {
@@ -2768,12 +2760,6 @@
      "name": "AJ Dybantsa",
      "nba": "WAS",
      "pos": "SF"
-    },
-    {
-     "slot": "BN",
-     "name": "Joel Embiid",
-     "nba": "PHI",
-     "pos": "C"
     },
     {
      "slot": "IL",
@@ -3772,8 +3758,8 @@
     },
     {
      "slot": "G",
-     "name": "Anfernee Simons",
-     "nba": "PHI",
+     "name": "Tyrese Haliburton",
+     "nba": "IND",
      "pos": "PG,SG"
     },
     {
@@ -3842,12 +3828,6 @@
      "nba": "CHA",
      "pos": "SG,SF",
      "status": "O"
-    },
-    {
-     "slot": "IL",
-     "name": "Tyrese Haliburton",
-     "nba": "IND",
-     "pos": "PG,SG"
     }
    ],
    "Kreuzberg Boys": [
@@ -4152,8 +4132,7 @@
      "slot": "G",
      "name": "Egor Dëmin",
      "nba": "BKN",
-     "pos": "PG,SG",
-     "status": "P"
+     "pos": "PG,SG"
     },
     {
      "slot": "SF",
@@ -4201,7 +4180,8 @@
      "slot": "BN",
      "name": "Jamal Murray",
      "nba": "DEN",
-     "pos": "PG"
+     "pos": "PG",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -4246,16 +4226,15 @@
     },
     {
      "slot": "SG",
-     "name": "Luguentz Dort",
-     "nba": "ATL",
-     "pos": "SG,SF",
-     "status": "O"
+     "name": "Brayden Burries",
+     "nba": "MIL",
+     "pos": "PG,SG"
     },
     {
      "slot": "G",
-     "name": "Daniss Jenkins",
-     "nba": "DET",
-     "pos": "PG,SG"
+     "name": "T.J. McConnell",
+     "nba": "IND",
+     "pos": "PG"
     },
     {
      "slot": "SF",
@@ -4283,7 +4262,7 @@
     },
     {
      "slot": "C",
-     "name": "Bobby Portis",
+     "name": "Bobby Portis Jr.",
      "nba": "MIA",
      "pos": "PF,C"
     },
@@ -4295,8 +4274,14 @@
     },
     {
      "slot": "Util",
-     "name": "Brayden Burries",
-     "nba": "MIL",
+     "name": "Joel Embiid",
+     "nba": "PHI",
+     "pos": "C"
+    },
+    {
+     "slot": "BN",
+     "name": "Daniss Jenkins",
+     "nba": "DET",
      "pos": "PG,SG"
     },
     {
@@ -4310,12 +4295,6 @@
      "name": "AJ Dybantsa",
      "nba": "WAS",
      "pos": "SF"
-    },
-    {
-     "slot": "BN",
-     "name": "Joel Embiid",
-     "nba": "PHI",
-     "pos": "C"
     },
     {
      "slot": "IL",
@@ -5390,10 +5369,10 @@
     },
     {
      "slot": "G",
-     "name": "Alex Caruso",
-     "nba": "OKC",
-     "pos": "SG,SF",
-     "game": "@ PHX 9:00 pm"
+     "name": "Tyrese Haliburton",
+     "nba": "IND",
+     "pos": "PG,SG",
+     "game": "@ WAS 7:00 pm"
     },
     {
      "slot": "SF",
@@ -5411,10 +5390,10 @@
     },
     {
      "slot": "F",
-     "name": "Max Strus",
-     "nba": "LAC",
-     "pos": "SF,PF",
-     "game": "vs HOU 10:30 pm"
+     "name": "Alex Caruso",
+     "nba": "OKC",
+     "pos": "SG,SF",
+     "game": "@ PHX 9:00 pm"
     },
     {
      "slot": "C",
@@ -5439,20 +5418,6 @@
     },
     {
      "slot": "Util",
-     "name": "Kyle Kuzma",
-     "nba": "MIL",
-     "pos": "SF,PF",
-     "game": "vs TOR 8:00 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Anfernee Simons",
-     "nba": "PHI",
-     "pos": "PG,SG",
-     "game": "vs DET 7:00 pm"
-    },
-    {
-     "slot": "BN",
      "name": "VJ Edgecombe",
      "nba": "PHI",
      "pos": "PG,SG",
@@ -5465,19 +5430,26 @@
      "pos": "C"
     },
     {
+     "slot": "BN",
+     "name": "Max Strus",
+     "nba": "LAC",
+     "pos": "SF,PF",
+     "game": "vs HOU 10:30 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Kyle Kuzma",
+     "nba": "MIL",
+     "pos": "SF,PF",
+     "game": "vs TOR 8:00 pm"
+    },
+    {
      "slot": "IL",
      "name": "Kon Knueppel",
      "nba": "CHA",
      "pos": "SG,SF",
      "game": "vs NYK 7:00 pm",
      "status": "O"
-    },
-    {
-     "slot": "IL",
-     "name": "Tyrese Haliburton",
-     "nba": "IND",
-     "pos": "PG,SG",
-     "game": "@ WAS 7:00 pm"
     }
    ],
    "Kreuzberg Boys": [
@@ -5824,8 +5796,7 @@
      "name": "Egor Dëmin",
      "nba": "BKN",
      "pos": "PG,SG",
-     "game": "vs NOP 7:30 pm",
-     "status": "P"
+     "game": "vs NOP 7:30 pm"
     },
     {
      "slot": "SF",
@@ -5873,7 +5844,8 @@
      "name": "Jamal Murray",
      "nba": "DEN",
      "pos": "PG",
-     "game": "@ GSW 10:00 pm"
+     "game": "@ GSW 10:00 pm",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -5928,17 +5900,17 @@
     },
     {
      "slot": "SG",
-     "name": "Luguentz Dort",
-     "nba": "ATL",
-     "pos": "SG,SF",
-     "status": "O"
+     "name": "Brayden Burries",
+     "nba": "MIL",
+     "pos": "PG,SG",
+     "game": "vs TOR 8:00 pm"
     },
     {
      "slot": "G",
-     "name": "Daniss Jenkins",
-     "nba": "DET",
-     "pos": "PG,SG",
-     "game": "@ PHI 7:00 pm"
+     "name": "T.J. McConnell",
+     "nba": "IND",
+     "pos": "PG",
+     "game": "@ WAS 7:00 pm"
     },
     {
      "slot": "SF",
@@ -5969,7 +5941,7 @@
     },
     {
      "slot": "C",
-     "name": "Bobby Portis",
+     "name": "Bobby Portis Jr.",
      "nba": "MIA",
      "pos": "PF,C",
      "game": "vs CLE 7:30 pm"
@@ -5983,10 +5955,17 @@
     },
     {
      "slot": "Util",
-     "name": "Brayden Burries",
-     "nba": "MIL",
+     "name": "Joel Embiid",
+     "nba": "PHI",
+     "pos": "C",
+     "game": "vs DET 7:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Daniss Jenkins",
+     "nba": "DET",
      "pos": "PG,SG",
-     "game": "vs TOR 8:00 pm"
+     "game": "@ PHI 7:00 pm"
     },
     {
      "slot": "BN",
@@ -6001,13 +5980,6 @@
      "nba": "WAS",
      "pos": "SF",
      "game": "vs IND 7:00 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Joel Embiid",
-     "nba": "PHI",
-     "pos": "C",
-     "game": "vs DET 7:00 pm"
     },
     {
      "slot": "IL",

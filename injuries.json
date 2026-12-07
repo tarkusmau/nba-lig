@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07 20:01",
+"updated": "2026-12-08 01:00",
 "source": "ESPN",
 "injuries": [
 {
@@ -48,15 +48,6 @@
 "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
 },
 {
-"name": "Egor Demin",
-"team": "Brooklyn Nets",
-"status": "Day-To-Day",
-"date": "2026-12-06T20:41Z",
-"return": "2026-12-07",
-"type": "Back",
-"note": "Demin (back) is listed as probable for Monday's game against the Bulls."
-},
-{
 "name": "Moritz Wagner",
 "team": "Brooklyn Nets",
 "status": "Out",
@@ -96,10 +87,10 @@
 "name": "Norman Powell",
 "team": "Chicago Bulls",
 "status": "Out",
-"date": "2026-12-06T19:08Z",
-"return": "2026-12-07",
+"date": "2026-12-07T17:36Z",
+"return": "2026-12-10",
 "type": "Hamstring",
-"note": "Powell (hamstring) is listed as doubtful for Monday's game against the Nets."
+"note": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn."
 },
 {
 "name": "Caleb Wilson",
@@ -190,6 +181,15 @@
 "return": "2026-12-14",
 "type": "Knee",
 "note": "De Larrea (knee) is out for Friday's game against the Suns."
+},
+{
+"name": "Jamal Murray",
+"team": "Denver Nuggets",
+"status": "Day-To-Day",
+"date": "2026-12-07T19:30Z",
+"return": "2026-12-10",
+"type": "Ankle",
+"note": "Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings."
 },
 {
 "name": "Spencer Jones",
@@ -349,7 +349,7 @@
 "team": "Memphis Grizzlies",
 "status": "Out",
 "date": "2026-11-24T23:04Z",
-"return": "2026-12-08",
+"return": "2026-12-12",
 "type": "Back",
 "note": "Pippen (back) is out for Wednesday's game against the Clippers."
 },
@@ -367,7 +367,7 @@
 "team": "Memphis Grizzlies",
 "status": "Out",
 "date": "2026-11-23T04:04Z",
-"return": "2026-12-08",
+"return": "2026-12-12",
 "type": "Calf",
 "note": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks."
 },
@@ -417,6 +417,24 @@
 "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks."
 },
 {
+"name": "Donte DiVincenzo",
+"team": "Minnesota Timberwolves",
+"status": "Out",
+"date": "2026-12-07T20:00Z",
+"return": "2027-01-03",
+"type": "Achilles",
+"note": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday."
+},
+{
+"name": "Jaylen Clark",
+"team": "Minnesota Timberwolves",
+"status": "Out",
+"date": "2026-12-07T19:55Z",
+"return": "2026-12-10",
+"type": "Hamstring",
+"note": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday."
+},
+{
 "name": "Jaden McDaniels",
 "team": "Minnesota Timberwolves",
 "status": "Day-To-Day",
@@ -435,24 +453,6 @@
 "note": "Ball (ankle) has been ruled out for Sunday's game against the Clippers."
 },
 {
-"name": "Jaylen Clark",
-"team": "Minnesota Timberwolves",
-"status": "Out",
-"date": "2026-11-29T19:07Z",
-"return": "2026-12-10",
-"type": "Hamstring",
-"note": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days."
-},
-{
-"name": "Donte DiVincenzo",
-"team": "Minnesota Timberwolves",
-"status": "Out",
-"date": "2026-11-24T17:10Z",
-"return": "2027-01-03",
-"type": "Achilles",
-"note": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports."
-},
-{
 "name": "Anthony Edwards",
 "team": "Minnesota Timberwolves",
 "status": "Out",
@@ -462,22 +462,22 @@
 "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced."
 },
 {
-"name": "Bennedict Mathurin",
-"team": "New Orleans Pelicans",
-"status": "Day-To-Day",
-"date": "2026-12-06T21:29Z",
-"return": "2026-12-07",
-"type": "Foot",
-"note": "Mathurin (foot) is questionable to play in Monday's game against the Warriors."
-},
-{
 "name": "Karlo Matkovic",
 "team": "New Orleans Pelicans",
-"status": "Day-To-Day",
-"date": "2026-12-06T21:27Z",
-"return": "2026-12-07",
+"status": "Out",
+"date": "2026-12-07T17:38Z",
+"return": "2026-12-10",
 "type": "Achilles",
-"note": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors."
+"note": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State."
+},
+{
+"name": "Bennedict Mathurin",
+"team": "New Orleans Pelicans",
+"status": "Out",
+"date": "2026-12-07T17:38Z",
+"return": "2026-12-10",
+"type": "Foot",
+"note": "Mathurin (foot) has been ruled out for Monday's game against the Warriors."
 },
 {
 "name": "Julian Reese",
@@ -514,15 +514,6 @@
 "return": "2026-12-10",
 "type": "Foot",
 "note": "Clarkson (foot) has been ruled out for Sunday's game against Washington."
-},
-{
-"name": "Jaden Akins",
-"team": "New York Knicks",
-"status": "Day-To-Day",
-"date": "2026-12-05T16:09Z",
-"return": "2026-12-06",
-"type": "Ankle",
-"note": null
 },
 {
 "name": "Jaylin Williams",
@@ -609,19 +600,19 @@
 "name": "Dean Wade",
 "team": "Philadelphia 76ers",
 "status": "Out",
-"date": "2026-12-03T22:07Z",
+"date": "2026-12-07T17:57Z",
 "return": "2026-12-10",
-"type": "Hamstring",
-"note": "Wade (hamstring) has been ruled out for Friday's game against Atlanta."
+"type": "Illness",
+"note": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com"
 },
 {
 "name": "Jaylen Brown",
 "team": "Philadelphia 76ers",
 "status": "Out",
-"date": "2026-12-03T22:04Z",
+"date": "2026-12-07T17:56Z",
 "return": "2026-12-10",
 "type": "Hamstring",
-"note": "Brown (hamstring) is out for Friday's game against Atlanta."
+"note": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports."
 },
 {
 "name": "Ariel Hukporti",
