@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 01:00",
+ "updated": "2026-12-07 08:00",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -506,7 +506,7 @@
     "id": 6420,
     "nba": "MIN",
     "pos": "SF",
-    "status": "Q",
+    "status": "O",
     "draft": 8
    },
    {
@@ -978,7 +978,6 @@
     "id": 6404,
     "nba": "IND",
     "pos": "PG,SG",
-    "status": "O",
     "draft": 51
    }
   ],
@@ -1119,12 +1118,12 @@
   ],
   "Kyojins on Rumbling": [
    {
-    "name": "Coby White",
+    "name": "Payton Pritchard",
     "slot": "PG",
-    "id": 6169,
-    "nba": "CHA",
-    "pos": "PG,SG",
-    "draft": 8
+    "id": 6418,
+    "nba": "BOS",
+    "pos": "PG",
+    "draft": 12
    },
    {
     "name": "Cam Thomas",
@@ -1199,12 +1198,13 @@
     "draft": "FA"
    },
    {
-    "name": "Payton Pritchard",
+    "name": "Coby White",
     "slot": "BN",
-    "id": 6418,
-    "nba": "BOS",
-    "pos": "PG",
-    "draft": 12
+    "id": 6169,
+    "nba": "CHA",
+    "pos": "PG,SG",
+    "status": "Q",
+    "draft": 8
    },
    {
     "name": "Matas Buzelis",
@@ -1353,7 +1353,6 @@
     "id": 5187,
     "nba": "CHA",
     "pos": "PG,SG",
-    "status": "O",
     "draft": "FA"
    }
   ],
@@ -1864,15 +1863,6 @@
     "draft": 2
    },
    {
-    "name": "Meleek Thomas",
-    "slot": "G",
-    "id": 10617,
-    "nba": "CLE",
-    "pos": "SG",
-    "status": "Q",
-    "draft": "FA"
-   },
-   {
     "name": "Matisse Thybulle",
     "slot": "SF",
     "id": 6208,
@@ -1910,16 +1900,7 @@
     "id": 5835,
     "nba": "CLE",
     "pos": "C",
-    "status": "Q",
     "draft": 21
-   },
-   {
-    "name": "Dominick Barlow",
-    "slot": "Util",
-    "id": 6791,
-    "nba": "PHI",
-    "pos": "PF,C",
-    "draft": "FA"
    },
    {
     "name": "Immanuel Quickley",
@@ -1928,6 +1909,22 @@
     "nba": "TOR",
     "pos": "PG,SG",
     "draft": 8
+   },
+   {
+    "name": "Mohamed Diawara",
+    "slot": "Util",
+    "id": 10471,
+    "nba": "NYK",
+    "pos": "PF",
+    "draft": "FA"
+   },
+   {
+    "name": "Dominick Barlow",
+    "slot": "BN",
+    "id": 6791,
+    "nba": "PHI",
+    "pos": "PF,C",
+    "draft": "FA"
    },
    {
     "name": "Kyrie Irving",
@@ -1952,6 +1949,15 @@
     "nba": "CHA",
     "pos": "SG,SF",
     "draft": 2
+   },
+   {
+    "name": "Meleek Thomas",
+    "slot": "IL",
+    "id": 10617,
+    "nba": "CLE",
+    "pos": "SG",
+    "status": "O",
+    "draft": "FA"
    },
    {
     "name": "OG Anunoby",
