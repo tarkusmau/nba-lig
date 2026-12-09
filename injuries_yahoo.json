@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 10:01",
+ "updated": "2026-12-09 20:01",
  "injuries": [
   {
    "name": "Deandre Ayton",
@@ -9,18 +9,25 @@
    "pos": "C"
   },
   {
-   "name": "Dalton Knecht",
-   "note": "Knee",
+   "name": "Karlo Matković",
+   "note": "Achilles",
    "status": "Q",
-   "nba": "NYK",
+   "nba": "NOP",
+   "pos": "PF,C"
+  },
+  {
+   "name": "Bennedict Mathurin",
+   "note": "Foot",
+   "status": "Q",
+   "nba": "NOP",
    "pos": "SG,SF"
   },
   {
-   "name": "Marcus Sasser",
-   "note": "Leg",
+   "name": "Luke Kornet",
+   "note": "Personal",
    "status": "Q",
-   "nba": "DAL",
-   "pos": "PG"
+   "nba": "SAS",
+   "pos": "C"
   },
   {
    "name": "Luka Dončić",
@@ -44,6 +51,13 @@
    "pos": "C"
   },
   {
+   "name": "Ty Jerome",
+   "note": "Hamstring",
+   "status": "Q",
+   "nba": "MEM",
+   "pos": "PG,SG"
+  },
+  {
    "name": "Jrue Holiday",
    "note": "Shoulder",
    "status": "Q",
@@ -65,11 +79,18 @@
    "pos": "SF,PF"
   },
   {
-   "name": "Karlo Matković",
-   "note": "Achilles",
+   "name": "Dalton Knecht",
+   "note": "Knee",
    "status": "Q",
-   "nba": "NOP",
-   "pos": "PF,C"
+   "nba": "NYK",
+   "pos": "SG,SF"
+  },
+  {
+   "name": "Marcus Sasser",
+   "note": "Leg",
+   "status": "Q",
+   "nba": "DAL",
+   "pos": "PG"
   },
   {
    "name": "Josh Giddey",
@@ -77,13 +98,6 @@
    "status": "Q",
    "nba": "CHI",
    "pos": "PG,SG"
-  },
-  {
-   "name": "Bennedict Mathurin",
-   "note": "Foot",
-   "status": "Q",
-   "nba": "NOP",
-   "pos": "SG,SF"
   },
   {
    "name": "Giannis Antetokounmpo",
@@ -156,13 +170,6 @@
    "pos": "PG"
   },
   {
-   "name": "Ariel Hukporti",
-   "note": "Achilles",
-   "status": "OFS",
-   "nba": "PHI",
-   "pos": "C"
-  },
-  {
    "name": "Henri Veesaar",
    "note": "Knee",
    "status": "OFS",
@@ -170,17 +177,24 @@
    "pos": "C"
   },
   {
-   "name": "Luke Kornet",
-   "note": "Personal",
-   "status": "O",
-   "nba": "SAS",
+   "name": "Ariel Hukporti",
+   "note": "Achilles",
+   "status": "OFS",
+   "nba": "PHI",
    "pos": "C"
   },
   {
-   "name": "Lauri Markkanen",
-   "note": "Hand",
+   "name": "Sergio De Larrea",
+   "note": "Knee",
    "status": "O",
-   "nba": "UTA",
+   "nba": "DAL",
+   "pos": "PG"
+  },
+  {
+   "name": "Dean Wade",
+   "note": "Hamstring",
+   "status": "O",
+   "nba": "PHI",
    "pos": "SF,PF"
   },
   {
@@ -233,20 +247,6 @@
    "pos": "PF,C"
   },
   {
-   "name": "Dean Wade",
-   "note": "Hamstring",
-   "status": "O",
-   "nba": "PHI",
-   "pos": "SF,PF"
-  },
-  {
-   "name": "Caleb Wilson",
-   "note": "Hand",
-   "status": "O",
-   "nba": "CHI",
-   "pos": "PF"
-  },
-  {
    "name": "Luguentz Dort",
    "note": "Shoulder",
    "status": "O",
@@ -254,18 +254,25 @@
    "pos": "SG,SF"
   },
   {
-   "name": "Sergio De Larrea",
-   "note": "Knee",
+   "name": "Lauri Markkanen",
+   "note": "Hand",
    "status": "O",
-   "nba": "DAL",
-   "pos": "PG"
+   "nba": "UTA",
+   "pos": "SF,PF"
   },
   {
-   "name": "Ty Jerome",
-   "note": "Hamstring",
+   "name": "Jaren Jackson Jr.",
+   "note": "Knee",
    "status": "O",
-   "nba": "MEM",
-   "pos": "PG,SG"
+   "nba": "UTA",
+   "pos": "PF,C"
+  },
+  {
+   "name": "Caleb Wilson",
+   "note": "Hand",
+   "status": "O",
+   "nba": "CHI",
+   "pos": "PF"
   },
   {
    "name": "Norchad Omier",
@@ -296,6 +303,13 @@
    "pos": "PF"
   },
   {
+   "name": "Cameron Boozer",
+   "note": "Ankle",
+   "status": "O",
+   "nba": "MEM",
+   "pos": "PF,C"
+  },
+  {
    "name": "Moritz Wagner",
    "note": "Knee",
    "status": "O",
@@ -308,20 +322,6 @@
    "status": "O",
    "nba": "MIN",
    "pos": "SG,SF"
-  },
-  {
-   "name": "Jaren Jackson Jr.",
-   "note": "Knee",
-   "status": "O",
-   "nba": "UTA",
-   "pos": "PF,C"
-  },
-  {
-   "name": "Cameron Boozer",
-   "note": "Ankle",
-   "status": "O",
-   "nba": "MEM",
-   "pos": "PF,C"
   },
   {
    "name": "LaMelo Ball",
@@ -646,18 +646,18 @@
    "pos": "SG"
   },
   {
-   "name": "Rafael Castro",
-   "note": "",
-   "status": "O",
-   "nba": "ATL",
-   "pos": "C"
-  },
-  {
    "name": "Kawhi Leonard",
    "note": "Knee",
    "status": "O",
    "nba": "TOR",
    "pos": "SG,SF,PF"
+  },
+  {
+   "name": "Norman Powell",
+   "note": "Hamstring",
+   "status": "O",
+   "nba": "CHI",
+   "pos": "SG,SF"
   },
   {
    "name": "CJ McCollum",
@@ -672,13 +672,6 @@
    "status": "O",
    "nba": "MEM",
    "pos": "SF,PF"
-  },
-  {
-   "name": "Norman Powell",
-   "note": "Hamstring",
-   "status": "O",
-   "nba": "CHI",
-   "pos": "SG,SF"
   }
  ]
 }

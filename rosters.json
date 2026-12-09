@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 10:01",
+ "updated": "2026-12-09 20:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -90,7 +90,7 @@
     "id": 6212,
     "nba": "MEM",
     "pos": "PG,SG",
-    "status": "O",
+    "status": "Q",
     "draft": 7
    },
    {
@@ -526,14 +526,6 @@
     "nba": "MEM",
     "pos": "C",
     "draft": 15
-   },
-   {
-    "name": "Oso Ighodaro",
-    "slot": "Util",
-    "id": 10313,
-    "nba": "PHX",
-    "pos": "C",
-    "draft": 1
    },
    {
     "name": "LeBron James",
@@ -1113,12 +1105,12 @@
   ],
   "Kyojins on Rumbling": [
    {
-    "name": "Payton Pritchard",
+    "name": "Coby White",
     "slot": "PG",
-    "id": 6418,
-    "nba": "BOS",
-    "pos": "PG",
-    "draft": 12
+    "id": 6169,
+    "nba": "CHA",
+    "pos": "PG,SG",
+    "draft": 8
    },
    {
     "name": "Cam Thomas",
@@ -1161,20 +1153,20 @@
     "draft": "FA"
    },
    {
+    "name": "Alex Sarr",
+    "slot": "C",
+    "id": 10294,
+    "nba": "WAS",
+    "pos": "C",
+    "draft": 19
+   },
+   {
     "name": "Wendell Carter Jr.",
     "slot": "C",
     "id": 6018,
     "nba": "ORL",
     "pos": "C",
     "draft": 3
-   },
-   {
-    "name": "Onyeka Okongwu",
-    "slot": "C",
-    "id": 6398,
-    "nba": "ATL",
-    "pos": "C",
-    "draft": 28
    },
    {
     "name": "Alperen Şengün",
@@ -1193,20 +1185,12 @@
     "draft": 1
    },
    {
-    "name": "Coby White",
+    "name": "Payton Pritchard",
     "slot": "BN",
-    "id": 6169,
-    "nba": "CHA",
-    "pos": "PG,SG",
-    "draft": 8
-   },
-   {
-    "name": "Alex Sarr",
-    "slot": "BN",
-    "id": 10294,
-    "nba": "WAS",
-    "pos": "C",
-    "draft": 19
+    "id": 6418,
+    "nba": "BOS",
+    "pos": "PG",
+    "draft": 12
    },
    {
     "name": "Franz Wagner",
@@ -1215,6 +1199,14 @@
     "nba": "ORL",
     "pos": "SF,PF",
     "draft": 24
+   },
+   {
+    "name": "Onyeka Okongwu",
+    "slot": "BN",
+    "id": 6398,
+    "nba": "ATL",
+    "pos": "C",
+    "draft": 28
    },
    {
     "name": "Zach LaVine",
@@ -1425,16 +1417,8 @@
     "draft": "FA"
    },
    {
-    "name": "Paul George",
-    "slot": "Util",
-    "id": 4725,
-    "nba": "BOS",
-    "pos": "SF,PF",
-    "draft": 19
-   },
-   {
     "name": "Jeremiah Fears",
-    "slot": "BN",
+    "slot": "Util",
     "id": 10440,
     "nba": "NOP",
     "pos": "PG,SG",
@@ -1456,6 +1440,14 @@
     "nba": "LAC",
     "pos": "SG",
     "draft": 1
+   },
+   {
+    "name": "Paul George",
+    "slot": "BN",
+    "id": 4725,
+    "nba": "BOS",
+    "pos": "SF,PF",
+    "draft": 19
    },
    {
     "name": "Jerami Grant",
