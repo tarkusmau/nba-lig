@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 20:01",
+ "updated": "2026-12-11 01:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -101,12 +101,12 @@
     "draft": 27
    },
    {
-    "name": "Norman Powell",
+    "name": "Kevin Durant",
     "slot": "G",
-    "id": 5506,
-    "nba": "CHI",
-    "pos": "SG,SF",
-    "draft": 10
+    "id": 4244,
+    "nba": "HOU",
+    "pos": "SG,SF,PF",
+    "draft": 48
    },
    {
     "name": "Caleb Martin",
@@ -117,12 +117,12 @@
     "draft": "FA"
    },
    {
-    "name": "Kevin Durant",
+    "name": "Rui Hachimura",
     "slot": "PF",
-    "id": 4244,
-    "nba": "HOU",
-    "pos": "SG,SF,PF",
-    "draft": 48
+    "id": 6171,
+    "nba": "LAC",
+    "pos": "SF,PF",
+    "draft": 4
    },
    {
     "name": "Miles Bridges",
@@ -157,12 +157,21 @@
     "draft": 29
    },
    {
-    "name": "Rui Hachimura",
+    "name": "Evan Mobley",
     "slot": "Util",
-    "id": 6171,
-    "nba": "LAC",
-    "pos": "SF,PF",
-    "draft": 4
+    "id": 6514,
+    "nba": "CLE",
+    "pos": "PF,C",
+    "status": "O",
+    "draft": 35
+   },
+   {
+    "name": "Norman Powell",
+    "slot": "BN",
+    "id": 5506,
+    "nba": "CHI",
+    "pos": "SG,SF",
+    "draft": 10
    },
    {
     "name": "Herbert Jones",
@@ -182,21 +191,12 @@
    },
    {
     "name": "Ty Jerome",
-    "slot": "BN",
+    "slot": "IL",
     "id": 6212,
     "nba": "MEM",
     "pos": "PG,SG",
-    "status": "Q",
-    "draft": 7
-   },
-   {
-    "name": "Evan Mobley",
-    "slot": "IL",
-    "id": 6514,
-    "nba": "CLE",
-    "pos": "PF,C",
     "status": "O",
-    "draft": 35
+    "draft": 7
    },
    {
     "name": "Caleb Wilson",
@@ -248,7 +248,6 @@
     "id": 4892,
     "nba": "MIA",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -638,7 +637,7 @@
     "id": 10460,
     "nba": "MIN",
     "pos": "PF,C",
-    "status": "Q",
+    "status": "O",
     "draft": 2
    },
    {
@@ -953,6 +952,7 @@
     "id": 10094,
     "nba": "SAS",
     "pos": "C",
+    "status": "Q",
     "draft": 90
    },
    {
@@ -1354,7 +1354,6 @@
     "id": 6548,
     "nba": "CHI",
     "pos": "PG,SG",
-    "status": "P",
     "draft": 42
    },
    {
@@ -1512,6 +1511,7 @@
     "id": 10599,
     "nba": "WAS",
     "pos": "SF",
+    "status": "Q",
     "draft": 11
    },
    {
@@ -1825,7 +1825,6 @@
     "id": 10280,
     "nba": "MIN",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1948,7 +1947,7 @@
     "id": 10617,
     "nba": "CLE",
     "pos": "SG",
-    "status": "Q",
+    "status": "D",
     "draft": "FA"
    },
    {
@@ -1957,7 +1956,7 @@
     "id": 5836,
     "nba": "NYK",
     "pos": "SF,PF",
-    "status": "D",
+    "status": "O",
     "draft": 20
    }
   ],

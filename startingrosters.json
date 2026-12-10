@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 20:01",
+ "updated": "2026-12-11 01:01",
  "note": "Yahoo tarihleri (ABD saati)",
  "days": {
   "2026-12-10": {
@@ -20,10 +20,10 @@
     },
     {
      "slot": "G",
-     "name": "Norman Powell",
-     "nba": "CHI",
-     "pos": "SG,SF",
-     "game": "@ ORL 7:00 pm"
+     "name": "Kevin Durant",
+     "nba": "HOU",
+     "pos": "SG,SF,PF",
+     "game": "@ LAC 10:30 pm"
     },
     {
      "slot": "SF",
@@ -34,10 +34,10 @@
     },
     {
      "slot": "PF",
-     "name": "Kevin Durant",
-     "nba": "HOU",
-     "pos": "SG,SF,PF",
-     "game": "@ LAC 10:30 pm"
+     "name": "Rui Hachimura",
+     "nba": "LAC",
+     "pos": "SF,PF",
+     "game": "vs HOU 10:30 pm"
     },
     {
      "slot": "F",
@@ -69,10 +69,18 @@
     },
     {
      "slot": "Util",
-     "name": "Rui Hachimura",
-     "nba": "LAC",
-     "pos": "SF,PF",
-     "game": "vs HOU 10:30 pm"
+     "name": "Evan Mobley",
+     "nba": "CLE",
+     "pos": "PF,C",
+     "game": "@ MIA 7:30 pm",
+     "status": "O"
+    },
+    {
+     "slot": "BN",
+     "name": "Norman Powell",
+     "nba": "CHI",
+     "pos": "SG,SF",
+     "game": "@ ORL 7:00 pm"
     },
     {
      "slot": "BN",
@@ -89,18 +97,10 @@
      "game": "@ ORL 7:00 pm"
     },
     {
-     "slot": "BN",
+     "slot": "IL",
      "name": "Ty Jerome",
      "nba": "MEM",
      "pos": "PG,SG",
-     "status": "Q"
-    },
-    {
-     "slot": "IL",
-     "name": "Evan Mobley",
-     "nba": "CLE",
-     "pos": "PF,C",
-     "game": "@ MIA 7:30 pm",
      "status": "O"
     },
     {
@@ -147,8 +147,7 @@
      "name": "Klay Thompson",
      "nba": "MIA",
      "pos": "SG,SF",
-     "game": "vs CLE 7:30 pm",
-     "status": "Q"
+     "game": "vs CLE 7:30 pm"
     },
     {
      "slot": "PF",
@@ -485,7 +484,7 @@
      "nba": "MIN",
      "pos": "PF,C",
      "game": "@ SAC 10:00 pm",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "C",
@@ -756,7 +755,8 @@
      "slot": "BN",
      "name": "Victor Wembanyama",
      "nba": "SAS",
-     "pos": "C"
+     "pos": "C",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -1103,8 +1103,7 @@
      "name": "Josh Giddey",
      "nba": "CHI",
      "pos": "PG,SG",
-     "game": "@ ORL 7:00 pm",
-     "status": "P"
+     "game": "@ ORL 7:00 pm"
     },
     {
      "slot": "SG",
@@ -1238,7 +1237,8 @@
      "name": "AJ Dybantsa",
      "nba": "WAS",
      "pos": "SF",
-     "game": "vs IND 7:00 pm"
+     "game": "vs IND 7:00 pm",
+     "status": "Q"
     },
     {
      "slot": "PF",
@@ -1508,8 +1508,7 @@
      "name": "Terrence Shannon Jr.",
      "nba": "MIN",
      "pos": "SG,SF",
-     "game": "@ SAC 10:00 pm",
-     "status": "Q"
+     "game": "@ SAC 10:00 pm"
     },
     {
      "slot": "BN",
@@ -1616,7 +1615,7 @@
      "nba": "CLE",
      "pos": "SG",
      "game": "@ MIA 7:30 pm",
-     "status": "Q"
+     "status": "D"
     },
     {
      "slot": "IL",
@@ -1624,7 +1623,7 @@
      "nba": "NYK",
      "pos": "SF,PF",
      "game": "@ CHA 7:00 pm",
-     "status": "D"
+     "status": "O"
     }
    ],
    "Yukatel Metin Akdülger": [
@@ -1804,13 +1803,6 @@
     },
     {
      "slot": "BN",
-     "name": "Ty Jerome",
-     "nba": "MEM",
-     "pos": "PG,SG",
-     "status": "Q"
-    },
-    {
-     "slot": "BN",
      "name": "Rui Hachimura",
      "nba": "LAC",
      "pos": "SF,PF"
@@ -1822,7 +1814,7 @@
      "pos": "SF,PF"
     },
     {
-     "slot": "IL",
+     "slot": "BN",
      "name": "Evan Mobley",
      "nba": "CLE",
      "pos": "PF,C",
@@ -1840,6 +1832,13 @@
      "name": "Paul Reed",
      "nba": "DET",
      "pos": "PF,C",
+     "status": "O"
+    },
+    {
+     "slot": "IL",
+     "name": "Ty Jerome",
+     "nba": "MEM",
+     "pos": "PG,SG",
      "status": "O"
     }
    ],
@@ -1866,8 +1865,7 @@
      "slot": "SF",
      "name": "Klay Thompson",
      "nba": "MIA",
-     "pos": "SG,SF",
-     "status": "Q"
+     "pos": "SG,SF"
     },
     {
      "slot": "PF",
@@ -2163,7 +2161,7 @@
      "name": "Joan Beringer",
      "nba": "MIN",
      "pos": "PF,C",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "C",
@@ -2395,7 +2393,8 @@
      "slot": "BN",
      "name": "Victor Wembanyama",
      "nba": "SAS",
-     "pos": "C"
+     "pos": "C",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -2706,8 +2705,7 @@
      "slot": "PG",
      "name": "Josh Giddey",
      "nba": "CHI",
-     "pos": "PG,SG",
-     "status": "P"
+     "pos": "PG,SG"
     },
     {
      "slot": "SG",
@@ -2826,7 +2824,8 @@
      "slot": "SF",
      "name": "AJ Dybantsa",
      "nba": "WAS",
-     "pos": "SF"
+     "pos": "SF",
+     "status": "Q"
     },
     {
      "slot": "PF",
@@ -3063,8 +3062,7 @@
      "slot": "BN",
      "name": "Terrence Shannon Jr.",
      "nba": "MIN",
-     "pos": "SG,SF",
-     "status": "Q"
+     "pos": "SG,SF"
     },
     {
      "slot": "BN",
@@ -3157,14 +3155,14 @@
      "name": "Meleek Thomas",
      "nba": "CLE",
      "pos": "SG",
-     "status": "Q"
+     "status": "D"
     },
     {
      "slot": "IL",
      "name": "OG Anunoby",
      "nba": "NYK",
      "pos": "SF,PF",
-     "status": "D"
+     "status": "O"
     }
    ],
    "Yukatel Metin Akdülger": [
@@ -3279,11 +3277,9 @@
     },
     {
      "slot": "SG",
-     "name": "Ty Jerome",
-     "nba": "MEM",
-     "pos": "PG,SG",
-     "game": "vs MIL 5:00 pm",
-     "status": "Q"
+     "name": "Isaac Okoro",
+     "nba": "CHI",
+     "pos": "SG,SF"
     },
     {
      "slot": "G",
@@ -3299,9 +3295,11 @@
     },
     {
      "slot": "PF",
-     "name": "Kevin Durant",
-     "nba": "HOU",
-     "pos": "SG,SF,PF"
+     "name": "Evan Mobley",
+     "nba": "CLE",
+     "pos": "PF,C",
+     "game": "vs GSW 8:00 pm",
+     "status": "O"
     },
     {
      "slot": "F",
@@ -3338,9 +3336,9 @@
     },
     {
      "slot": "BN",
-     "name": "Isaac Okoro",
-     "nba": "CHI",
-     "pos": "SG,SF"
+     "name": "Kevin Durant",
+     "nba": "HOU",
+     "pos": "SG,SF,PF"
     },
     {
      "slot": "BN",
@@ -3356,14 +3354,6 @@
     },
     {
      "slot": "IL",
-     "name": "Evan Mobley",
-     "nba": "CLE",
-     "pos": "PF,C",
-     "game": "vs GSW 8:00 pm",
-     "status": "O"
-    },
-    {
-     "slot": "IL",
      "name": "Caleb Wilson",
      "nba": "CHI",
      "pos": "PF",
@@ -3374,6 +3364,14 @@
      "name": "Paul Reed",
      "nba": "DET",
      "pos": "PF,C",
+     "status": "O"
+    },
+    {
+     "slot": "IL",
+     "name": "Ty Jerome",
+     "nba": "MEM",
+     "pos": "PG,SG",
+     "game": "vs MIL 5:00 pm",
      "status": "O"
     }
    ],
@@ -3404,8 +3402,7 @@
      "name": "Klay Thompson",
      "nba": "MIA",
      "pos": "SG,SF",
-     "game": "vs NYK 8:30 pm",
-     "status": "Q"
+     "game": "vs NYK 8:30 pm"
     },
     {
      "slot": "PF",
@@ -3733,7 +3730,7 @@
      "nba": "MIN",
      "pos": "PF,C",
      "game": "@ PHX 9:00 pm",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "C",
@@ -3984,7 +3981,8 @@
      "slot": "BN",
      "name": "Victor Wembanyama",
      "nba": "SAS",
-     "pos": "C"
+     "pos": "C",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -4384,8 +4382,7 @@
      "slot": "BN",
      "name": "Josh Giddey",
      "nba": "CHI",
-     "pos": "PG,SG",
-     "status": "P"
+     "pos": "PG,SG"
     },
     {
      "slot": "BN",
@@ -4448,7 +4445,8 @@
      "name": "AJ Dybantsa",
      "nba": "WAS",
      "pos": "SF",
-     "game": "vs CHA 7:00 pm"
+     "game": "vs CHA 7:00 pm",
+     "status": "Q"
     },
     {
      "slot": "PF",
@@ -4702,8 +4700,7 @@
      "name": "Terrence Shannon Jr.",
      "nba": "MIN",
      "pos": "SG,SF",
-     "game": "@ PHX 9:00 pm",
-     "status": "Q"
+     "game": "@ PHX 9:00 pm"
     },
     {
      "slot": "BN",
@@ -4804,7 +4801,7 @@
      "nba": "CLE",
      "pos": "SG",
      "game": "vs GSW 8:00 pm",
-     "status": "Q"
+     "status": "D"
     },
     {
      "slot": "IL",
@@ -4812,7 +4809,7 @@
      "nba": "NYK",
      "pos": "SF,PF",
      "game": "@ MIA 8:30 pm",
-     "status": "D"
+     "status": "O"
     }
    ],
    "Yukatel Metin Akdülger": [
@@ -4995,13 +4992,6 @@
     },
     {
      "slot": "BN",
-     "name": "Ty Jerome",
-     "nba": "MEM",
-     "pos": "PG,SG",
-     "status": "Q"
-    },
-    {
-     "slot": "BN",
      "name": "Miles Bridges",
      "nba": "PHX",
      "pos": "PF"
@@ -5013,7 +5003,7 @@
      "pos": "SF,PF"
     },
     {
-     "slot": "IL",
+     "slot": "BN",
      "name": "Evan Mobley",
      "nba": "CLE",
      "pos": "PF,C",
@@ -5033,6 +5023,13 @@
      "nba": "DET",
      "pos": "PF,C",
      "game": "@ IND 5:00 pm",
+     "status": "O"
+    },
+    {
+     "slot": "IL",
+     "name": "Ty Jerome",
+     "nba": "MEM",
+     "pos": "PG,SG",
      "status": "O"
     }
    ],
@@ -5060,8 +5057,7 @@
      "slot": "SF",
      "name": "Klay Thompson",
      "nba": "MIA",
-     "pos": "SG,SF",
-     "status": "Q"
+     "pos": "SG,SF"
     },
     {
      "slot": "PF",
@@ -5370,7 +5366,7 @@
      "name": "Joan Beringer",
      "nba": "MIN",
      "pos": "PF,C",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "C",
@@ -5617,7 +5613,8 @@
      "name": "Victor Wembanyama",
      "nba": "SAS",
      "pos": "C",
-     "game": "vs LAC 7:00 pm"
+     "game": "vs LAC 7:00 pm",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -5949,8 +5946,7 @@
      "name": "Josh Giddey",
      "nba": "CHI",
      "pos": "PG,SG",
-     "game": "vs HOU 6:00 pm",
-     "status": "P"
+     "game": "vs HOU 6:00 pm"
     },
     {
      "slot": "SG",
@@ -6078,7 +6074,8 @@
      "slot": "SF",
      "name": "AJ Dybantsa",
      "nba": "WAS",
-     "pos": "SF"
+     "pos": "SF",
+     "status": "Q"
     },
     {
      "slot": "PF",
@@ -6333,8 +6330,7 @@
      "slot": "BN",
      "name": "Terrence Shannon Jr.",
      "nba": "MIN",
-     "pos": "SG,SF",
-     "status": "Q"
+     "pos": "SG,SF"
     },
     {
      "slot": "BN",
@@ -6431,14 +6427,14 @@
      "name": "Meleek Thomas",
      "nba": "CLE",
      "pos": "SG",
-     "status": "Q"
+     "status": "D"
     },
     {
      "slot": "IL",
      "name": "OG Anunoby",
      "nba": "NYK",
      "pos": "SF,PF",
-     "status": "D"
+     "status": "O"
     }
    ],
    "Yukatel Metin Akdülger": [
