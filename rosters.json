@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 01:00",
+ "updated": "2026-12-10 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -182,12 +182,20 @@
     "draft": 4
    },
    {
-    "name": "Paul Reed",
+    "name": "Caleb Martin",
     "slot": "BN",
+    "id": 6275,
+    "nba": "DAL",
+    "pos": "SF,PF",
+    "draft": "FA"
+   },
+   {
+    "name": "Paul Reed",
+    "slot": "IL",
     "id": 6450,
     "nba": "DET",
     "pos": "PF,C",
-    "status": "Q",
+    "status": "O",
     "draft": 1
    },
    {
@@ -207,15 +215,6 @@
     "pos": "PF",
     "status": "O",
     "draft": 8
-   },
-   {
-    "name": "Caleb Martin",
-    "slot": "IL",
-    "id": 6275,
-    "nba": "DAL",
-    "pos": "SF,PF",
-    "status": "O",
-    "draft": "FA"
    }
   ],
   "Bomonti Sınırsız": [
@@ -301,15 +300,6 @@
     "draft": "FA"
    },
    {
-    "name": "Luka Dončić",
-    "slot": "BN",
-    "id": 6014,
-    "nba": "LAL",
-    "pos": "PG,SG",
-    "status": "Q",
-    "draft": 73
-   },
-   {
     "name": "Morez Johnson Jr.",
     "slot": "BN",
     "id": 10572,
@@ -327,11 +317,20 @@
    },
    {
     "name": "Dejounte Murray",
-    "slot": "IL",
+    "slot": "BN",
     "id": 5660,
     "nba": "PHX",
     "pos": "PG,SG",
     "draft": 20
+   },
+   {
+    "name": "Luka Dončić",
+    "slot": "IL",
+    "id": 6014,
+    "nba": "LAL",
+    "pos": "PG,SG",
+    "status": "O",
+    "draft": 73
    }
   ],
   "BÇ": [
@@ -506,7 +505,6 @@
     "id": 6420,
     "nba": "MIN",
     "pos": "SF",
-    "status": "Q",
     "draft": 8
    },
    {
@@ -539,7 +537,7 @@
     "id": 4622,
     "nba": "POR",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": 2
    },
    {
@@ -632,6 +630,7 @@
     "id": 10460,
     "nba": "MIN",
     "pos": "PF,C",
+    "status": "Q",
     "draft": 2
    },
    {
@@ -829,7 +828,7 @@
     "id": 6269,
     "nba": "DET",
     "pos": "SG,SF",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1428,7 +1427,6 @@
     "id": 5638,
     "nba": "DEN",
     "pos": "PG",
-    "status": "Q",
     "draft": 47
    },
    {
@@ -1778,6 +1776,7 @@
     "id": 6174,
     "nba": "DAL",
     "pos": "PF,C",
+    "status": "Q",
     "draft": 1
    },
    {
@@ -1810,6 +1809,7 @@
     "id": 10280,
     "nba": "MIN",
     "pos": "SG,SF",
+    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1818,7 +1818,6 @@
     "id": 6606,
     "nba": "LAL",
     "pos": "PG,SG,SF",
-    "status": "Q",
     "draft": 39
    },
    {
