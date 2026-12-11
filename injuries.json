@@ -1,7 +1,16 @@
 {
-"updated": "2026-12-11 20:01",
+"updated": "2026-12-12 01:01",
 "source": "ESPN",
 "injuries": [
+{
+"name": "Mouhamed Gueye",
+"team": "Atlanta Hawks",
+"status": "Out",
+"date": "2026-12-11T20:12Z",
+"return": "2027-01-07",
+"type": "Foot",
+"note": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports."
+},
 {
 "name": "Luguentz Dort",
 "team": "Atlanta Hawks",
@@ -28,15 +37,6 @@
 "return": "2026-12-19",
 "type": "Calf",
 "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network."
-},
-{
-"name": "Mouhamed Gueye",
-"team": "Atlanta Hawks",
-"status": "Out",
-"date": "2026-11-13T00:06Z",
-"return": "2026-12-19",
-"type": "Foot",
-"note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports."
 },
 {
 "name": "Henri Veesaar",
@@ -93,22 +93,22 @@
 "note": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports."
 },
 {
-"name": "Meleek Thomas",
-"team": "Cleveland Cavaliers",
-"status": "Day-To-Day",
-"date": "2026-12-11T04:14Z",
-"return": "2026-12-12",
-"type": "Illness",
-"note": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports."
-},
-{
 "name": "Craig Porter Jr.",
 "team": "Cleveland Cavaliers",
 "status": "Day-To-Day",
-"date": "2026-12-11T04:14Z",
+"date": "2026-12-11T19:49Z",
 "return": "2026-12-12",
 "type": "Illness",
-"note": "Porter has been ruled out for Thursday's game in Miami due to an illness."
+"note": "Porter (illness) is questionable for Saturday's game against the Warriors."
+},
+{
+"name": "Meleek Thomas",
+"team": "Cleveland Cavaliers",
+"status": "Day-To-Day",
+"date": "2026-12-11T19:47Z",
+"return": "2026-12-12",
+"type": "Illness",
+"note": "Thomas (illness) is questionable for Saturday's game against the Warriors."
 },
 {
 "name": "Norchad Omier",
@@ -165,6 +165,15 @@
 "note": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports."
 },
 {
+"name": "Jalen Duren",
+"team": "Detroit Pistons",
+"status": "Out",
+"date": "2026-12-11T20:19Z",
+"return": "2026-12-13",
+"type": "Ankle",
+"note": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports."
+},
+{
 "name": "Paul Reed",
 "team": "Detroit Pistons",
 "status": "Day-To-Day",
@@ -192,15 +201,6 @@
 "note": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
 },
 {
-"name": "Jalen Duren",
-"team": "Detroit Pistons",
-"status": "Out",
-"date": "2026-12-09T22:35Z",
-"return": "2026-12-16",
-"type": "Ankle",
-"note": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports."
-},
-{
 "name": "Taurean Prince",
 "team": "Detroit Pistons",
 "status": "Out",
@@ -213,19 +213,28 @@
 "name": "De'Anthony Melton",
 "team": "Golden State Warriors",
 "status": "Day-To-Day",
-"date": "2026-12-11T05:54Z",
+"date": "2026-12-11T18:39Z",
 "return": "2026-12-12",
 "type": "Back",
-"note": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports."
+"note": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness."
+},
+{
+"name": "Charles Bassey",
+"team": "Golden State Warriors",
+"status": "Day-To-Day",
+"date": "2026-12-11T18:36Z",
+"return": "2026-12-12",
+"type": "Quadriceps",
+"note": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness."
 },
 {
 "name": "Draymond Green",
 "team": "Golden State Warriors",
 "status": "Day-To-Day",
-"date": "2026-12-11T05:54Z",
+"date": "2026-12-11T18:33Z",
 "return": "2026-12-12",
 "type": "Neck",
-"note": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury."
+"note": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck."
 },
 {
 "name": "Moses Moody",
@@ -354,13 +363,31 @@
 "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
 },
 {
+"name": "Pelle Larsson",
+"team": "Miami Heat",
+"status": "Day-To-Day",
+"date": "2026-12-11T21:50Z",
+"return": "2026-12-12",
+"type": "Ankle",
+"note": "Larsson supplied 14 points (4-9 FG, 0-3 3Pt, 6-6 FT), six rebounds, two assists and two steals over 29 minutes during Monday's 138-110 loss to the Pacers."
+},
+{
 "name": "Gary Trent Jr.",
 "team": "Milwaukee Bucks",
 "status": "Day-To-Day",
-"date": "2026-12-11T04:19Z",
+"date": "2026-12-11T21:38Z",
 "return": "2026-12-12",
 "type": "Groin",
-"note": "Trent (adductor) is out for Thursday's game against Toronto."
+"note": "Trent (adductor) is listed as questionable for Saturday's game at Memphis."
+},
+{
+"name": "Kyle Kuzma",
+"team": "Milwaukee Bucks",
+"status": "Out",
+"date": "2026-12-11T21:36Z",
+"return": "2026-12-14",
+"type": "Groin",
+"note": "Kuzma (adductor) is out for Saturday's game at Memphis."
 },
 {
 "name": "Myles Turner",
@@ -447,28 +474,19 @@
 "name": "OG Anunoby",
 "team": "New York Knicks",
 "status": "Day-To-Day",
-"date": "2026-12-11T07:03Z",
+"date": "2026-12-11T21:49Z",
 "return": "2026-12-12",
 "type": "Hamstring",
-"note": "Anunoby (hamstring) is out for Thursday's game against Charlotte."
+"note": "Anunoby (hamstring) is questionable for Saturday's game against the Heat."
 },
 {
 "name": "Jordan Clarkson",
 "team": "New York Knicks",
 "status": "Out",
 "date": "2026-12-09T22:10Z",
-"return": "2026-12-12",
+"return": "2026-12-14",
 "type": "Foot",
 "note": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte."
-},
-{
-"name": "Dalton Knecht",
-"team": "New York Knicks",
-"status": "Day-To-Day",
-"date": "2026-12-07T16:31Z",
-"return": "2026-12-11",
-"type": "Knee",
-"note": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes."
 },
 {
 "name": "Jaylin Williams",
@@ -582,7 +600,7 @@
 "name": "Luke Kennard",
 "team": "Phoenix Suns",
 "status": "Day-To-Day",
-"date": "2026-12-11T16:27Z",
+"date": "2026-12-11T21:58Z",
 "return": "2026-12-12",
 "type": "Back",
 "note": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports."
@@ -651,6 +669,24 @@
 "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
 },
 {
+"name": "Dylan Harper",
+"team": "San Antonio Spurs",
+"status": "Day-To-Day",
+"date": "2026-12-11T19:09Z",
+"return": "2026-12-11",
+"type": "Ankle",
+"note": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics."
+},
+{
+"name": "Victor Wembanyama",
+"team": "San Antonio Spurs",
+"status": "Day-To-Day",
+"date": "2026-12-11T19:05Z",
+"return": "2026-12-11",
+"type": "Knee",
+"note": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston."
+},
+{
 "name": "Luke Kornet",
 "team": "San Antonio Spurs",
 "status": "Out",
@@ -667,24 +703,6 @@
 "return": "2026-12-13",
 "type": "Calf",
 "note": "Harris (calf) has been ruled out for Friday's game against Boston."
-},
-{
-"name": "Dylan Harper",
-"team": "San Antonio Spurs",
-"status": "Day-To-Day",
-"date": "2026-12-10T17:26Z",
-"return": "2026-12-11",
-"type": "Ankle",
-"note": "Harper (ankle) is listed as questionable for Friday's game against Boston."
-},
-{
-"name": "Victor Wembanyama",
-"team": "San Antonio Spurs",
-"status": "Day-To-Day",
-"date": "2026-12-10T17:25Z",
-"return": "2026-12-11",
-"type": "Knee",
-"note": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion."
 },
 {
 "name": "Keldon Johnson",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 20:01",
+ "updated": "2026-12-12 01:01",
  "note": "Yahoo tarihleri (ABD saati)",
  "days": {
   "2026-12-11": {
@@ -226,7 +226,8 @@
      "slot": "F",
      "name": "Pelle Larsson",
      "nba": "MIA",
-     "pos": "SG,SF"
+     "pos": "SG,SF",
+     "status": "D"
     },
     {
      "slot": "C",
@@ -257,7 +258,7 @@
      "name": "Dylan Harper",
      "nba": "SAS",
      "pos": "PG,SG,SF",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "BN",
@@ -651,7 +652,7 @@
      "name": "Victor Wembanyama",
      "nba": "SAS",
      "pos": "C",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "BN",
@@ -661,9 +662,16 @@
     },
     {
      "slot": "BN",
+     "name": "Buddy Hield",
+     "nba": "CHI",
+     "pos": "SG,SF"
+    },
+    {
+     "slot": "IL",
      "name": "Kyle Kuzma",
      "nba": "MIL",
-     "pos": "SF,PF"
+     "pos": "SF,PF",
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -715,7 +723,8 @@
      "slot": "C",
      "name": "Charles Bassey",
      "nba": "GSW",
-     "pos": "C"
+     "pos": "C",
+     "status": "Q"
     },
     {
      "slot": "C",
@@ -1763,7 +1772,8 @@
      "name": "Pelle Larsson",
      "nba": "MIA",
      "pos": "SG,SF",
-     "game": "vs NYK 8:30 pm"
+     "game": "vs NYK 8:30 pm",
+     "status": "D"
     },
     {
      "slot": "C",
@@ -1808,7 +1818,7 @@
      "name": "Dylan Harper",
      "nba": "SAS",
      "pos": "PG,SG,SF",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "IL",
@@ -2187,10 +2197,9 @@
     },
     {
      "slot": "F",
-     "name": "Kyle Kuzma",
-     "nba": "MIL",
-     "pos": "SF,PF",
-     "game": "@ MEM 5:00 pm"
+     "name": "Alex Caruso",
+     "nba": "OKC",
+     "pos": "SG,SF"
     },
     {
      "slot": "C",
@@ -2219,22 +2228,30 @@
     },
     {
      "slot": "BN",
-     "name": "Alex Caruso",
-     "nba": "OKC",
-     "pos": "SG,SF"
-    },
-    {
-     "slot": "BN",
      "name": "Victor Wembanyama",
      "nba": "SAS",
      "pos": "C",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "BN",
      "name": "Max Strus",
      "nba": "LAC",
      "pos": "SF,PF"
+    },
+    {
+     "slot": "BN",
+     "name": "Buddy Hield",
+     "nba": "CHI",
+     "pos": "SG,SF"
+    },
+    {
+     "slot": "IL",
+     "name": "Kyle Kuzma",
+     "nba": "MIL",
+     "pos": "SF,PF",
+     "game": "@ MEM 5:00 pm",
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -2293,7 +2310,8 @@
      "name": "Charles Bassey",
      "nba": "GSW",
      "pos": "C",
-     "game": "@ CLE 8:00 pm"
+     "game": "@ CLE 8:00 pm",
+     "status": "Q"
     },
     {
      "slot": "C",
@@ -3390,7 +3408,7 @@
      "nba": "SAS",
      "pos": "PG,SG,SF",
      "game": "vs LAC 7:00 pm",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "PF",
@@ -3403,7 +3421,8 @@
      "slot": "F",
      "name": "Pelle Larsson",
      "nba": "MIA",
-     "pos": "SG,SF"
+     "pos": "SG,SF",
+     "status": "D"
     },
     {
      "slot": "C",
@@ -3792,10 +3811,9 @@
     },
     {
      "slot": "SG",
-     "name": "Alex Caruso",
-     "nba": "OKC",
-     "pos": "SG,SF",
-     "game": "vs TOR 3:30 pm"
+     "name": "Quentin Grimes",
+     "nba": "LAL",
+     "pos": "SG,SF"
     },
     {
      "slot": "G",
@@ -3806,23 +3824,24 @@
     },
     {
      "slot": "SF",
+     "name": "Buddy Hield",
+     "nba": "CHI",
+     "pos": "SG,SF",
+     "game": "vs HOU 6:00 pm"
+    },
+    {
+     "slot": "PF",
      "name": "Max Strus",
      "nba": "LAC",
      "pos": "SF,PF",
      "game": "@ SAS 7:00 pm"
     },
     {
-     "slot": "PF",
-     "name": "Draymond Green",
-     "nba": "GSW",
-     "pos": "PF,C",
-     "status": "Q"
-    },
-    {
      "slot": "F",
-     "name": "Kyle Kuzma",
-     "nba": "MIL",
-     "pos": "SF,PF"
+     "name": "Alex Caruso",
+     "nba": "OKC",
+     "pos": "SG,SF",
+     "game": "vs TOR 3:30 pm"
     },
     {
      "slot": "C",
@@ -3851,13 +3870,14 @@
      "nba": "SAS",
      "pos": "C",
      "game": "vs LAC 7:00 pm",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "BN",
-     "name": "Quentin Grimes",
-     "nba": "LAL",
-     "pos": "SG,SF"
+     "name": "Draymond Green",
+     "nba": "GSW",
+     "pos": "PF,C",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -3870,6 +3890,13 @@
      "name": "VJ Edgecombe",
      "nba": "PHI",
      "pos": "PG,SG"
+    },
+    {
+     "slot": "IL",
+     "name": "Kyle Kuzma",
+     "nba": "MIL",
+     "pos": "SF,PF",
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -3925,7 +3952,8 @@
      "slot": "C",
      "name": "Charles Bassey",
      "nba": "GSW",
-     "pos": "C"
+     "pos": "C",
+     "status": "Q"
     },
     {
      "slot": "C",
@@ -5033,7 +5061,8 @@
      "name": "Pelle Larsson",
      "nba": "MIA",
      "pos": "SG,SF",
-     "game": "@ CHI 8:00 pm"
+     "game": "@ CHI 8:00 pm",
+     "status": "D"
     },
     {
      "slot": "C",
@@ -5068,7 +5097,7 @@
      "name": "Dylan Harper",
      "nba": "SAS",
      "pos": "PG,SG,SF",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "BN",
@@ -5443,9 +5472,10 @@
     },
     {
      "slot": "SG",
-     "name": "Alex Caruso",
-     "nba": "OKC",
-     "pos": "SG,SF"
+     "name": "Quentin Grimes",
+     "nba": "LAL",
+     "pos": "SG,SF",
+     "game": "vs NOP 10:00 pm"
     },
     {
      "slot": "G",
@@ -5455,24 +5485,22 @@
     },
     {
      "slot": "SF",
+     "name": "Buddy Hield",
+     "nba": "CHI",
+     "pos": "SG,SF",
+     "game": "vs MIA 8:00 pm"
+    },
+    {
+     "slot": "PF",
      "name": "Max Strus",
      "nba": "LAC",
      "pos": "SF,PF"
     },
     {
-     "slot": "PF",
-     "name": "Draymond Green",
-     "nba": "GSW",
-     "pos": "PF,C",
-     "game": "@ MEM 8:00 pm",
-     "status": "Q"
-    },
-    {
      "slot": "F",
-     "name": "Kyle Kuzma",
-     "nba": "MIL",
-     "pos": "SF,PF",
-     "game": "@ DAL 8:00 pm"
+     "name": "Alex Caruso",
+     "nba": "OKC",
+     "pos": "SG,SF"
     },
     {
      "slot": "C",
@@ -5500,14 +5528,15 @@
      "name": "Victor Wembanyama",
      "nba": "SAS",
      "pos": "C",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "BN",
-     "name": "Quentin Grimes",
-     "nba": "LAL",
-     "pos": "SG,SF",
-     "game": "vs NOP 10:00 pm"
+     "name": "Draymond Green",
+     "nba": "GSW",
+     "pos": "PF,C",
+     "game": "@ MEM 8:00 pm",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -5522,6 +5551,14 @@
      "nba": "PHI",
      "pos": "PG,SG",
      "game": "@ ORL 7:00 pm"
+    },
+    {
+     "slot": "IL",
+     "name": "Kyle Kuzma",
+     "nba": "MIL",
+     "pos": "SF,PF",
+     "game": "@ DAL 8:00 pm",
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -5579,7 +5616,8 @@
      "name": "Charles Bassey",
      "nba": "GSW",
      "pos": "C",
-     "game": "@ MEM 8:00 pm"
+     "game": "@ MEM 8:00 pm",
+     "status": "Q"
     },
     {
      "slot": "C",

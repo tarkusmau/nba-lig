@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 20:01",
+ "updated": "2026-12-12 01:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -378,6 +378,7 @@
     "id": 10312,
     "nba": "MIA",
     "pos": "SG,SF",
+    "status": "D",
     "draft": 1
    },
    {
@@ -418,7 +419,7 @@
     "id": 10467,
     "nba": "SAS",
     "pos": "PG,SG,SF",
-    "status": "Q",
+    "status": "P",
     "draft": 11
    },
    {
@@ -936,7 +937,7 @@
     "id": 10094,
     "nba": "SAS",
     "pos": "C",
-    "status": "Q",
+    "status": "P",
     "draft": 90
    },
    {
@@ -948,11 +949,20 @@
     "draft": "FA"
    },
    {
-    "name": "Kyle Kuzma",
+    "name": "Buddy Hield",
     "slot": "BN",
+    "id": 5637,
+    "nba": "CHI",
+    "pos": "SG,SF",
+    "draft": "FA"
+   },
+   {
+    "name": "Kyle Kuzma",
+    "slot": "IL",
     "id": 5840,
     "nba": "MIL",
     "pos": "SF,PF",
+    "status": "O",
     "draft": 1
    },
    {
@@ -1021,6 +1031,7 @@
     "id": 6595,
     "nba": "GSW",
     "pos": "C",
+    "status": "Q",
     "draft": "FA"
    },
    {
