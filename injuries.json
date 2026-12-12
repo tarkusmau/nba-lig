@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12 20:01",
+"updated": "2026-12-13 01:00",
 "source": "ESPN",
 "injuries": [
 {
@@ -48,13 +48,40 @@
 "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
 },
 {
-"name": "Grant Nelson",
+"name": "Paul George",
+"team": "Boston Celtics",
+"status": "Day-To-Day",
+"date": "2026-12-12T21:20Z",
+"return": "2026-12-13",
+"type": "Rest",
+"note": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports."
+},
+{
+"name": "Neemias Queta",
+"team": "Boston Celtics",
+"status": "Day-To-Day",
+"date": "2026-12-12T21:16Z",
+"return": "2026-12-13",
+"type": "Rest",
+"note": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports."
+},
+{
+"name": "Trey Murphy III",
 "team": "Brooklyn Nets",
 "status": "Day-To-Day",
-"date": "2026-12-11T02:40Z",
+"date": "2026-12-12T21:53Z",
 "return": "2026-12-13",
+"type": "Undisclosed",
+"note": "Murphy (trade pending) is being listed as questionable for Sunday's tilt with the Celtics, C.J. Holmes of the New York Daily News reports."
+},
+{
+"name": "Grant Nelson",
+"team": "Brooklyn Nets",
+"status": "Out",
+"date": "2026-12-12T21:49Z",
+"return": "2026-12-14",
 "type": "Ankle",
-"note": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes."
+"note": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports."
 },
 {
 "name": "Moritz Wagner",
@@ -82,6 +109,24 @@
 "return": "2026-12-18",
 "type": "Hamstring",
 "note": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports."
+},
+{
+"name": "Leonard Miller",
+"team": "Chicago Bulls",
+"status": "Day-To-Day",
+"date": "2026-12-12T20:40Z",
+"return": "2026-12-13",
+"type": "Illness",
+"note": "Miller is questionable for Sunday's game against the Rockets due to illness."
+},
+{
+"name": "Norman Powell",
+"team": "Chicago Bulls",
+"status": "Out",
+"date": "2026-12-12T20:37Z",
+"return": "2026-12-14",
+"type": "Hamstring",
+"note": "Powell (hamstring management) is out for Sunday's game against the Rockets."
 },
 {
 "name": "Caleb Wilson",
@@ -129,6 +174,15 @@
 "note": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury."
 },
 {
+"name": "Kyrie Irving",
+"team": "Dallas Mavericks",
+"status": "Day-To-Day",
+"date": "2026-12-12T18:25Z",
+"return": "2026-12-14",
+"type": "Thumb",
+"note": "Mavericks head coach Dusty May stated Irving suffered a fractured left thumb in Thursday's 129-95 win over Phoenix, Mike Curtis of The Dallas Morning News reports."
+},
+{
 "name": "Dereck Lively II",
 "team": "Dallas Mavericks",
 "status": "Out",
@@ -165,31 +219,31 @@
 "note": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports."
 },
 {
-"name": "Jalen Duren",
-"team": "Detroit Pistons",
-"status": "Out",
-"date": "2026-12-11T20:19Z",
-"return": "2026-12-13",
-"type": "Ankle",
-"note": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports."
-},
-{
 "name": "Paul Reed",
 "team": "Detroit Pistons",
-"status": "Day-To-Day",
-"date": "2026-12-11T03:25Z",
-"return": "2026-12-13",
+"status": "Out",
+"date": "2026-12-12T21:43Z",
+"return": "2026-12-14",
 "type": "Ankle",
-"note": "Reed (ankle) has been ruled out for Thursday's game against the 76ers."
+"note": "Reed (ankle) has been ruled out for Sunday's game against the Pacers."
 },
 {
 "name": "Javonte Green",
 "team": "Detroit Pistons",
-"status": "Day-To-Day",
-"date": "2026-12-11T03:25Z",
-"return": "2026-12-13",
+"status": "Out",
+"date": "2026-12-12T21:42Z",
+"return": "2026-12-14",
 "type": "Groin",
-"note": "Green (groin) has been ruled out for Thursday's game against the 76ers."
+"note": "Green (groin) is out for Sunday's game in Indiana."
+},
+{
+"name": "Jalen Duren",
+"team": "Detroit Pistons",
+"status": "Out",
+"date": "2026-12-12T21:40Z",
+"return": "2026-12-13",
+"type": "Ankle",
+"note": "Duren (ankle) won't play Sunday against the Pacers."
 },
 {
 "name": "Cade Cunningham",
@@ -213,10 +267,19 @@
 "name": "De'Anthony Melton",
 "team": "Golden State Warriors",
 "status": "Day-To-Day",
-"date": "2026-12-11T18:39Z",
+"date": "2026-12-12T17:50Z",
 "return": "2026-12-12",
 "type": "Back",
-"note": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness."
+"note": "Melton (back) is listed as probable for Saturday's game versus the Cavaliers."
+},
+{
+"name": "Draymond Green",
+"team": "Golden State Warriors",
+"status": "Out",
+"date": "2026-12-12T17:43Z",
+"return": "2026-12-14",
+"type": "Shoulder",
+"note": "Green (shoulder) is listed as out for Saturday's game in Cleveland."
 },
 {
 "name": "Charles Bassey",
@@ -226,15 +289,6 @@
 "return": "2026-12-12",
 "type": "Quadriceps",
 "note": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness."
-},
-{
-"name": "Draymond Green",
-"team": "Golden State Warriors",
-"status": "Day-To-Day",
-"date": "2026-12-11T18:33Z",
-"return": "2026-12-12",
-"type": "Neck",
-"note": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck."
 },
 {
 "name": "Moses Moody",
@@ -356,20 +410,20 @@
 {
 "name": "Pelle Larsson",
 "team": "Miami Heat",
-"status": "Day-To-Day",
-"date": "2026-12-11T21:52Z",
-"return": "2026-12-12",
+"status": "Out",
+"date": "2026-12-12T17:58Z",
+"return": "2026-12-14",
 "type": "Ankle",
-"note": "Larsson (ankle) is doubtful for Saturday's game against the Knicks."
+"note": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks."
 },
 {
 "name": "Gary Trent Jr.",
 "team": "Milwaukee Bucks",
-"status": "Day-To-Day",
-"date": "2026-12-11T21:38Z",
-"return": "2026-12-12",
+"status": "Out",
+"date": "2026-12-12T21:18Z",
+"return": "2026-12-14",
 "type": "Groin",
-"note": "Trent (adductor) is listed as questionable for Saturday's game at Memphis."
+"note": "Trent (groin) won't play Saturday against the Grizzlies."
 },
 {
 "name": "Kyle Kuzma",
@@ -388,6 +442,15 @@
 "return": "2027-01-12",
 "type": "Knee",
 "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks."
+},
+{
+"name": "Terrence Shannon Jr.",
+"team": "Minnesota Timberwolves",
+"status": "Day-To-Day",
+"date": "2026-12-12T18:10Z",
+"return": "2026-12-12",
+"type": "Wrist",
+"note": "Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix."
 },
 {
 "name": "Joan Beringer",
@@ -451,15 +514,6 @@
 "return": "2026-12-13",
 "type": "Foot",
 "note": "Mathurin (foot) is out for Thursday's game against the Nets."
-},
-{
-"name": "Julian Reese",
-"team": "New Orleans Pelicans",
-"status": "Day-To-Day",
-"date": "2026-11-25T16:11Z",
-"return": "2026-12-11",
-"type": "Knee",
-"note": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday."
 },
 {
 "name": "Miles McBride",
@@ -609,7 +663,7 @@
 "name": "Luke Kennard",
 "team": "Phoenix Suns",
 "status": "Day-To-Day",
-"date": "2026-12-12T16:46Z",
+"date": "2026-12-12T21:47Z",
 "return": "2026-12-12",
 "type": "Back",
 "note": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota."
@@ -726,10 +780,10 @@
 "name": "Kawhi Leonard",
 "team": "Toronto Raptors",
 "status": "Out",
-"date": "2026-12-11T04:28Z",
+"date": "2026-12-12T17:10Z",
 "return": "2026-12-22",
 "type": "Knee",
-"note": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports."
+"note": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports."
 },
 {
 "name": "Trayce Jackson-Davis",
@@ -777,6 +831,15 @@
 "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports."
 },
 {
+"name": "Deandre Ayton",
+"team": "Washington Wizards",
+"status": "Day-To-Day",
+"date": "2026-12-12T17:33Z",
+"return": "2026-12-12",
+"type": "Achilles",
+"note": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets."
+},
+{
 "name": "Tristan Vukcevic",
 "team": "Washington Wizards",
 "status": "Out",
@@ -784,15 +847,6 @@
 "return": "2026-12-14",
 "type": "Hip",
 "note": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
-},
-{
-"name": "Felix Okpara",
-"team": "Washington Wizards",
-"status": "Suspension",
-"date": "2026-11-29T22:24Z",
-"return": "2026-12-12",
-"type": "Suspension",
-"note": "Okpara (illness) is available for Friday's game against Toronto."
 },
 {
 "name": "Justin Champagnie",
