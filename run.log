@@ -1,13 +1,10 @@
 Uyari: / HTTP 302 yonlendirme dongusu; 30 sn sonra tekrar denenecek.
 Guncel hafta: 7
-Hafta 7 yazildi: Hafta 7 (30 Kasım-13 Aralık) | 13 Aralık 2026, 20:01 (12 Aralık maçları dahil)
+Hafta 7 yazildi: Hafta 7 (30 Kasım-13 Aralık) | 14 Aralık 2026, 01:01 (13 Aralık maçları dahil)
 Puan durumu: 16 takim hesaplandi.
-Islemler: 5 yeni kayit eklendi.
-  + {"time": "2026-12-13 12:31", "team": "Suhayy31", "type": "add", "add": ["T. Smith"], "drop": [], "pos": "C", "source": "FA"}
-  + {"time": "2026-12-13 12:26", "team": "BÇ", "type": "add/drop", "add": ["O. Toppin"], "drop": ["S. Pippen Jr."], "pos": "SF,PF / PG", "source": "FA"}
-  + {"time": "2026-12-13 11:19", "team": "Kyojins on Rumbling", "type": "add/drop", "add": ["B. Stirtz"], "drop": ["C. Thomas"], "pos": "PG / PG,SG", "source": "FA"}
-  + {"time": "2026-12-13 11:08", "team": "Bomonti Sınırsız", "type": "add/drop", "add": ["S. Adams"], "drop": ["J. Goodwin"], "pos": "C / PG,SG", "source": "FA"}
-  + {"time": "2026-12-13 11:05", "team": "Bomonti Sınırsız", "type": "add/drop", "add": ["M. Robinson"], "drop": ["O. Ighodaro"], "pos": "C / C", "source": "FA"}
+Islemler: 2 yeni kayit eklendi.
+  + {"time": "2026-12-14 00:56", "team": "Kalidou Koulibaly", "type": "add/drop", "add": ["J. Huff"], "drop": ["B. Williams"], "pos": "C / PG", "source": "FA"}
+  + {"time": "2026-12-13 21:59", "team": "Pickle Men", "type": "add/drop", "add": ["L. Kornet"], "drop": ["A. Bona"], "pos": "C / C", "source": "FA"}
 Kadrolar: 16 takim bulundu: {15: 'tarkus maurelius', 5: 'HobaKumpo', 1: 'Pickle Men', 2: 'Bomonti Sınırsız', 3: 'BÇ', 14: 'Suhayy31', 4: 'EAH Seniors', 13: 'Splash Brothers', 6: 'Kalidou Koulibaly', 11: 'M. Sucks', 7: 'Kassablancas', 12: 'Normal MAFIA', 8: 'Kreuzberg Boys', 16: 'Yukatel Metin Akdülger', 9: 'Kyojins on Rumbling', 10: 'Los Gerseii'}
 Draft: 208 secim (kayitli dosyadan, tekrar cekilmedi).
 Kadro Pickle Men: 16 oyuncu, IL: ['Caleb Wilson', 'Paul Reed', 'Ty Jerome']
@@ -30,12 +27,12 @@ yoneticiler: 16 satir.
 takim kayitlari: 16 satir.
 takim toplamlari: 16 satir.
 Ayarlar: guncel (haftalik), atlandi.
-Yahoo sakatliklar: 94 kayit.
-Gunluk kadro 2026-12-13: 16 takim, 97 maci olan oyuncu.
-Gunluk kadro 2026-12-14: 16 takim, 178 maci olan oyuncu.
-Gunluk kadro 2026-12-15: 16 takim, 31 maci olan oyuncu.
-Gunluk kadro 2026-12-16: 16 takim, 212 maci olan oyuncu.
-Fikstur: {'7': 'HobaKumpo', '8': 'Splash Brothers', '9': 'Kyojins on Rumbling', '10': 'EAH Seniors'}
+Yahoo sakatliklar: 95 kayit.
+Gunluk kadro 2026-12-13: 16 takim, 67 maci olan oyuncu.
+Gunluk kadro 2026-12-14: 16 takim, 176 maci olan oyuncu.
+Gunluk kadro 2026-12-15: 16 takim, 32 maci olan oyuncu.
+Gunluk kadro 2026-12-16: 16 takim, 213 maci olan oyuncu.
+Fikstur: {'7': None, '8': 'Splash Brothers', '9': 'Kyojins on Rumbling', '10': 'EAH Seniors'}
 Oyuncular bu_sezon_ort: bugunku maclardan sonra zaten cekildi, atlandi.
 Oyuncular gecen_sezon_ort: guncel (haftalik), atlandi.
 Oyuncular iki_sezon_once_ort: guncel (haftalik), atlandi.
@@ -45,10 +42,10 @@ Oyuncular son7_ort: bugunku maclardan sonra zaten cekildi, atlandi.
 Oyuncular projeksiyon_kalan: bugunku maclardan sonra zaten cekildi, atlandi.
 NBA takvimi (tum sezon) guncel, yeniden cekilmedi.
 ESPN aralik sorgusu olmadi (HTTP Error 400: Bad Request), gun gun cekiliyor
-NBA takvimi: yakin 3 hafta ESPN'den tazelendi (174 mac).
+NBA takvimi: yakin 3 hafta ESPN'den tazelendi (172 mac).
 NBA takvimi: 163 gun yazildi (tum sezon: True).
-Gamelog: 53 gun, 509 oyuncu.
+Gamelog: 54 gun, 509 oyuncu (1 eski gun eklendi).
 Sakatliklar: 94 kayit.
 kris dunn 1.0 -3.18 -0.004 23.0 6.5
 dominick barlow 1.0 -3.38 -0.012 7.0 10.7
-Deger modeli: 441 oyuncu, projeksiyon 441 oyuncu (2026-12-13). Ilk 5: [('Victor Wembanyama', 91), ('Nikola Jokić', 79), ('Luka Dončić', 76), ('Cooper Flagg', 66), ('Shai Gilgeous-Alexander', 60)]
+Deger modeli: 441 oyuncu, projeksiyon 441 oyuncu (2026-12-14). Ilk 5: [('Victor Wembanyama', 89), ('Nikola Jokić', 79), ('Luka Dončić', 76), ('Cooper Flagg', 66), ('Shai Gilgeous-Alexander', 59)]

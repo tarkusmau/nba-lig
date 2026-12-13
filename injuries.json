@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13 20:01",
+"updated": "2026-12-14 01:01",
 "source": "ESPN",
 "injuries": [
 {
@@ -57,6 +57,24 @@
 "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
 },
 {
+"name": "Neemias Queta",
+"team": "Boston Celtics",
+"status": "Out",
+"date": "2026-12-13T18:58Z",
+"return": "2026-12-14",
+"type": "Rest",
+"note": "Queta (rest) is listed as out for Sunday's game versus the Nets."
+},
+{
+"name": "Paul George",
+"team": "Boston Celtics",
+"status": "Out",
+"date": "2026-12-13T18:54Z",
+"return": "2026-12-14",
+"type": "Rest",
+"note": "George (rest) is listed as out for Sunday's game versus the Nets."
+},
+{
 "name": "Payton Pritchard",
 "team": "Boston Celtics",
 "status": "Out",
@@ -64,24 +82,6 @@
 "return": "2026-12-14",
 "type": "Personal",
 "note": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn."
-},
-{
-"name": "Paul George",
-"team": "Boston Celtics",
-"status": "Day-To-Day",
-"date": "2026-12-12T21:20Z",
-"return": "2026-12-13",
-"type": "Rest",
-"note": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports."
-},
-{
-"name": "Neemias Queta",
-"team": "Boston Celtics",
-"status": "Day-To-Day",
-"date": "2026-12-12T21:16Z",
-"return": "2026-12-13",
-"type": "Rest",
-"note": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports."
 },
 {
 "name": "Grant Nelson",
@@ -122,11 +122,11 @@
 {
 "name": "Leonard Miller",
 "team": "Chicago Bulls",
-"status": "Day-To-Day",
-"date": "2026-12-12T20:40Z",
-"return": "2026-12-13",
+"status": "Out",
+"date": "2026-12-13T18:07Z",
+"return": "2026-12-14",
 "type": "Illness",
-"note": "Miller is questionable for Sunday's game against the Rockets due to illness."
+"note": "Miller (illness) is listed as out for Sunday's game versus Houston."
 },
 {
 "name": "Norman Powell",
@@ -300,6 +300,15 @@
 "note": "Porzingis announced on his social media that he's stepping away from basketball."
 },
 {
+"name": "Tyrese Haliburton",
+"team": "Indiana Pacers",
+"status": "Out",
+"date": "2026-12-13T20:27Z",
+"return": "2026-12-16",
+"type": "Calf",
+"note": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports."
+},
+{
 "name": "Johnny Furphy",
 "team": "Indiana Pacers",
 "status": "Out",
@@ -307,15 +316,6 @@
 "return": "2026-12-16",
 "type": "Knee",
 "note": "Furphy (knee) is out for Sunday's game against the Pistons."
-},
-{
-"name": "Tyrese Haliburton",
-"team": "Indiana Pacers",
-"status": "Day-To-Day",
-"date": "2026-12-12T22:11Z",
-"return": "2026-12-13",
-"type": "Calf",
-"note": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf."
 },
 {
 "name": "Quenton Jackson",
@@ -501,10 +501,10 @@
 "name": "Karlo Matkovic",
 "team": "New Orleans Pelicans",
 "status": "Out",
-"date": "2026-12-13T00:37Z",
+"date": "2026-12-13T20:22Z",
 "return": "2026-12-13",
 "type": "Achilles",
-"note": "Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings."
+"note": "Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento."
 },
 {
 "name": "Bennedict Mathurin",
@@ -532,6 +532,15 @@
 "return": "2026-12-14",
 "type": "Foot",
 "note": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports."
+},
+{
+"name": "Isaiah Hartenstein",
+"team": "Oklahoma City Thunder",
+"status": "Out",
+"date": "2026-12-13T19:23Z",
+"return": "2026-12-16",
+"type": "Back",
+"note": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors."
 },
 {
 "name": "Jalen Williams",
@@ -572,20 +581,11 @@
 {
 "name": "Franz Wagner",
 "team": "Orlando Magic",
-"status": "Day-To-Day",
-"date": "2026-12-13T15:52Z",
-"return": "2026-12-14",
-"type": "Ankle",
-"note": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando."
-},
-{
-"name": "Alex Morales",
-"team": "Orlando Magic",
 "status": "Out",
-"date": "2026-12-12T23:04Z",
-"return": "2026-12-14",
-"type": "Thumb",
-"note": "Morales (thumb) is out for Saturday's game against the 76ers."
+"date": "2026-12-13T21:38Z",
+"return": "2026-12-28",
+"type": "Ankle",
+"note": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
 },
 {
 "name": "Izaiyah Nelson",
@@ -654,7 +654,7 @@
 "name": "Luke Kennard",
 "team": "Phoenix Suns",
 "status": "Out",
-"date": "2026-12-13T16:32Z",
+"date": "2026-12-13T21:33Z",
 "return": "2026-12-14",
 "type": "Back",
 "note": "Kennard (back) won't play in Saturday's game against Minnesota."
@@ -707,11 +707,11 @@
 {
 "name": "Keegan Murray",
 "team": "Sacramento Kings",
-"status": "Day-To-Day",
-"date": "2026-12-13T01:11Z",
-"return": "2026-12-13",
+"status": "Out",
+"date": "2026-12-13T21:29Z",
+"return": "2026-12-16",
 "type": "Ankle",
-"note": "Murray (ankle) is listed as questionable for Sunday's game against the Pelicans."
+"note": "Murray (ankle) is listed as out for Sunday's game versus New Orleans."
 },
 {
 "name": "Ben Simmons",
@@ -779,11 +779,11 @@
 {
 "name": "Collin Murray-Boyles",
 "team": "Toronto Raptors",
-"status": "Day-To-Day",
-"date": "2026-12-12T22:18Z",
-"return": "2026-12-13",
+"status": "Out",
+"date": "2026-12-13T19:13Z",
+"return": "2026-12-14",
 "type": "Lower Leg",
-"note": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports."
+"note": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports."
 },
 {
 "name": "Kawhi Leonard",
