@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 01:00",
+ "updated": "2026-12-13 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -427,6 +427,7 @@
     "id": 10467,
     "nba": "SAS",
     "pos": "PG,SG,SF",
+    "status": "Q",
     "draft": 11
    },
    {
@@ -560,7 +561,6 @@
     "id": 6057,
     "nba": "GSW",
     "pos": "PG,SG",
-    "status": "P",
     "draft": "FA"
    },
    {
@@ -638,7 +638,7 @@
     "id": 10460,
     "nba": "MIN",
     "pos": "PF,C",
-    "status": "Q",
+    "status": "O",
     "draft": 2
    },
    {
@@ -655,6 +655,7 @@
     "id": 10443,
     "nba": "TOR",
     "pos": "PF,C",
+    "status": "Q",
     "draft": 6
    },
    {
@@ -758,10 +759,10 @@
     "draft": 58
    },
    {
-    "name": "Ziaire Williams",
+    "name": "Julian Strawther",
     "slot": "F",
-    "id": 6552,
-    "nba": "LAL",
+    "id": 10112,
+    "nba": "DEN",
     "pos": "SG,SF",
     "draft": "FA"
    },
@@ -798,6 +799,14 @@
     "draft": 1
    },
    {
+    "name": "Ziaire Williams",
+    "slot": "BN",
+    "id": 6552,
+    "nba": "LAL",
+    "pos": "SG,SF",
+    "draft": "FA"
+   },
+   {
     "name": "Amen Thompson",
     "slot": "BN",
     "id": 10108,
@@ -812,15 +821,6 @@
     "nba": "LAL",
     "pos": "PG,SG",
     "draft": 1
-   },
-   {
-    "name": "Javonte Green",
-    "slot": "BN",
-    "id": 6269,
-    "nba": "DET",
-    "pos": "SG,SF",
-    "status": "O",
-    "draft": "FA"
    },
    {
     "name": "Keldon Johnson",
@@ -873,6 +873,7 @@
     "id": 6404,
     "nba": "IND",
     "pos": "PG,SG",
+    "status": "Q",
     "draft": 51
    },
    {
@@ -937,6 +938,7 @@
     "id": 10094,
     "nba": "SAS",
     "pos": "C",
+    "status": "Q",
     "draft": 90
    },
    {
@@ -1014,7 +1016,6 @@
     "id": 6058,
     "nba": "UTA",
     "pos": "SG,SF",
-    "status": "O",
     "draft": "FA"
    },
    {
@@ -1039,7 +1040,6 @@
     "id": 6595,
     "nba": "GSW",
     "pos": "C",
-    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1064,7 +1064,6 @@
     "id": 5327,
     "nba": "UTA",
     "pos": "C",
-    "status": "Q",
     "draft": 3
    },
    {
@@ -1158,6 +1157,7 @@
     "id": 6550,
     "nba": "ORL",
     "pos": "SF,PF",
+    "status": "O",
     "draft": 24
    },
    {
@@ -1230,7 +1230,6 @@
     "id": 5324,
     "nba": "SAC",
     "pos": "PG,SG,SF",
-    "status": "O",
     "draft": 9
    },
    {
@@ -1529,6 +1528,7 @@
     "id": 6562,
     "nba": "ATL",
     "pos": "SF,PF",
+    "status": "O",
     "draft": 53
    },
    {
@@ -1727,7 +1727,7 @@
     "id": 5767,
     "nba": "SAS",
     "pos": "PG",
-    "status": "Q",
+    "status": "O",
     "draft": 19
    }
   ],
@@ -1762,7 +1762,7 @@
     "id": 10280,
     "nba": "MIN",
     "pos": "SG,SF",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1803,7 +1803,6 @@
     "id": 6559,
     "nba": "BKN",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": 38
    },
    {
@@ -1918,7 +1917,6 @@
     "id": 5836,
     "nba": "NYK",
     "pos": "SF,PF",
-    "status": "Q",
     "draft": 20
    },
    {
@@ -1952,7 +1950,6 @@
     "id": 10617,
     "nba": "CLE",
     "pos": "SG",
-    "status": "Q",
     "draft": "FA"
    }
   ],
@@ -1995,6 +1992,7 @@
     "id": 6694,
     "nba": "SAC",
     "pos": "SF,PF",
+    "status": "Q",
     "draft": 4
    },
    {
