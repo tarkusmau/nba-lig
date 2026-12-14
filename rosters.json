@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 13:25",
+ "updated": "2026-12-14 15:13",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -334,13 +334,12 @@
     "draft": 1
    },
    {
-    "name": "Dylan Harper",
+    "name": "Josh Hart",
     "slot": "SG",
-    "id": 10467,
-    "nba": "SAS",
-    "pos": "PG,SG,SF",
-    "status": "O",
-    "draft": 11
+    "id": 5843,
+    "nba": "NYK",
+    "pos": "SG,SF,PF",
+    "draft": 16
    },
    {
     "name": "Cedric Coward",
@@ -351,12 +350,13 @@
     "draft": 11
    },
    {
-    "name": "Obi Toppin",
+    "name": "Pelle Larsson",
     "slot": "SF",
-    "id": 6400,
-    "nba": "IND",
-    "pos": "SF,PF",
-    "draft": "FA"
+    "id": 10312,
+    "nba": "MIA",
+    "pos": "SG,SF",
+    "status": "Q",
+    "draft": 1
    },
    {
     "name": "Julius Randle",
@@ -383,13 +383,13 @@
     "draft": 1
    },
    {
-    "name": "Isaiah Hartenstein",
+    "name": "Khaman Maluach",
     "slot": "C",
-    "id": 5856,
-    "nba": "OKC",
+    "id": 10447,
+    "nba": "PHX",
     "pos": "C",
-    "status": "O",
-    "draft": 9
+    "status": "Q",
+    "draft": 4
    },
    {
     "name": "Day'Ron Sharpe",
@@ -408,12 +408,12 @@
     "draft": 16
    },
    {
-    "name": "Josh Hart",
+    "name": "Obi Toppin",
     "slot": "BN",
-    "id": 5843,
-    "nba": "NYK",
-    "pos": "SG,SF,PF",
-    "draft": 16
+    "id": 6400,
+    "nba": "IND",
+    "pos": "SF,PF",
+    "draft": "FA"
    },
    {
     "name": "Donovan Mitchell",
@@ -424,22 +424,31 @@
     "draft": 49
    },
    {
-    "name": "Khaman Maluach",
+    "name": "Jaren Jackson Jr.",
     "slot": "BN",
-    "id": 10447,
-    "nba": "PHX",
-    "pos": "C",
-    "status": "Q",
-    "draft": 4
+    "id": 6015,
+    "nba": "UTA",
+    "pos": "PF,C",
+    "status": "O",
+    "draft": 30
    },
    {
-    "name": "Pelle Larsson",
+    "name": "Isaiah Hartenstein",
     "slot": "IL",
-    "id": 10312,
-    "nba": "MIA",
-    "pos": "SG,SF",
-    "status": "Q",
-    "draft": 1
+    "id": 5856,
+    "nba": "OKC",
+    "pos": "C",
+    "status": "O",
+    "draft": 9
+   },
+   {
+    "name": "Dylan Harper",
+    "slot": "IL",
+    "id": 10467,
+    "nba": "SAS",
+    "pos": "PG,SG,SF",
+    "status": "O",
+    "draft": 11
    },
    {
     "name": "Jaylen Brown",
@@ -449,15 +458,6 @@
     "pos": "SG,SF,PF",
     "status": "O",
     "draft": 31
-   },
-   {
-    "name": "Jaren Jackson Jr.",
-    "slot": "IL",
-    "id": 6015,
-    "nba": "UTA",
-    "pos": "PF,C",
-    "status": "O",
-    "draft": 30
    }
   ],
   "EAH Seniors": [
@@ -1974,20 +1974,20 @@
   ],
   "Yukatel Metin Akdülger": [
    {
-    "name": "Jordan Poole",
-    "slot": "PG",
-    "id": 6216,
-    "nba": "BKN",
-    "pos": "PG,SG",
-    "draft": 1
-   },
-   {
     "name": "Reed Sheppard",
-    "slot": "SG",
+    "slot": "PG",
     "id": 10288,
     "nba": "HOU",
     "pos": "PG,SG",
     "draft": 4
+   },
+   {
+    "name": "Kris Murray",
+    "slot": "SG",
+    "id": 10119,
+    "nba": "MEM",
+    "pos": "SG,SF",
+    "draft": "FA"
    },
    {
     "name": "Derrick White",
@@ -2054,6 +2054,14 @@
     "draft": 38
    },
    {
+    "name": "Jordan Poole",
+    "slot": "BN",
+    "id": 6216,
+    "nba": "BKN",
+    "pos": "PG,SG",
+    "draft": 1
+   },
+   {
     "name": "Kenrich Williams",
     "slot": "BN",
     "id": 6076,
@@ -2068,14 +2076,6 @@
     "nba": "DEN",
     "pos": "SF,PF",
     "draft": 2
-   },
-   {
-    "name": "Kris Murray",
-    "slot": "BN",
-    "id": 10119,
-    "nba": "MEM",
-    "pos": "SG,SF",
-    "draft": "FA"
    },
    {
     "name": "Keegan Murray",
