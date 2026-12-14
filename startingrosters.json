@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 08:01",
+ "updated": "2026-12-14 10:01",
  "note": "Yahoo tarihleri (ABD saati)",
  "days": {
   "2026-12-14": {
@@ -1528,7 +1528,21 @@
      "game": "vs TOR 7:00 pm"
     },
     {
+     "slot": "PF",
+     "name": "Cooper Flagg",
+     "nba": "DAL",
+     "pos": "SG,SF,PF",
+     "game": "vs MIL 8:00 pm"
+    },
+    {
      "slot": "F",
+     "name": "Tari Eason",
+     "nba": "HOU",
+     "pos": "SG,SF,PF",
+     "game": "vs NYK 8:30 pm"
+    },
+    {
+     "slot": "C",
      "name": "Anthony Davis",
      "nba": "WAS",
      "pos": "PF,C",
@@ -1536,9 +1550,11 @@
     },
     {
      "slot": "C",
-     "name": "Jarrett Allen",
-     "nba": "CLE",
-     "pos": "C"
+     "name": "Dominick Barlow",
+     "nba": "PHI",
+     "pos": "PF,C",
+     "game": "@ ORL 7:00 pm",
+     "status": "P"
     },
     {
      "slot": "Util",
@@ -1556,31 +1572,15 @@
     },
     {
      "slot": "BN",
-     "name": "Brook Lopez",
-     "nba": "LAC",
+     "name": "Jarrett Allen",
+     "nba": "CLE",
      "pos": "C"
     },
     {
      "slot": "BN",
-     "name": "Tari Eason",
-     "nba": "HOU",
-     "pos": "SG,SF,PF",
-     "game": "vs NYK 8:30 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Dominick Barlow",
-     "nba": "PHI",
-     "pos": "PF,C",
-     "game": "@ ORL 7:00 pm",
-     "status": "P"
-    },
-    {
-     "slot": "BN",
-     "name": "Cooper Flagg",
-     "nba": "DAL",
-     "pos": "SG,SF,PF",
-     "game": "vs MIL 8:00 pm"
+     "name": "Brook Lopez",
+     "nba": "LAC",
+     "pos": "C"
     },
     {
      "slot": "BN",
@@ -1642,21 +1642,16 @@
     },
     {
      "slot": "C",
-     "name": "Kenrich Williams",
-     "nba": "OKC",
-     "pos": "PF,C"
-    },
-    {
-     "slot": "C",
      "name": "Maxime Raynaud",
      "nba": "SAC",
      "pos": "C"
     },
     {
-     "slot": "Util",
-     "name": "Cameron Johnson",
-     "nba": "DEN",
-     "pos": "SF,PF"
+     "slot": "C",
+     "name": "Karl-Anthony Towns",
+     "nba": "NYK",
+     "pos": "PF,C",
+     "game": "@ HOU 8:30 pm"
     },
     {
      "slot": "Util",
@@ -1666,18 +1661,23 @@
      "game": "vs MIN 9:00 pm"
     },
     {
-     "slot": "BN",
-     "name": "Karl-Anthony Towns",
-     "nba": "NYK",
-     "pos": "PF,C",
-     "game": "@ HOU 8:30 pm"
-    },
-    {
-     "slot": "BN",
+     "slot": "Util",
      "name": "Devin Booker",
      "nba": "PHX",
      "pos": "PG,SG",
      "game": "vs ATL 9:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Kenrich Williams",
+     "nba": "OKC",
+     "pos": "PF,C"
+    },
+    {
+     "slot": "BN",
+     "name": "Cameron Johnson",
+     "nba": "DEN",
+     "pos": "SF,PF"
     },
     {
      "slot": "BN",
@@ -3109,17 +3109,29 @@
      "pos": "SG,SF"
     },
     {
+     "slot": "PF",
+     "name": "Cooper Flagg",
+     "nba": "DAL",
+     "pos": "SG,SF,PF"
+    },
+    {
      "slot": "F",
+     "name": "Tari Eason",
+     "nba": "HOU",
+     "pos": "SG,SF,PF"
+    },
+    {
+     "slot": "C",
      "name": "Anthony Davis",
      "nba": "WAS",
      "pos": "PF,C"
     },
     {
      "slot": "C",
-     "name": "Jarrett Allen",
-     "nba": "CLE",
-     "pos": "C",
-     "game": "vs SAS 8:00 pm"
+     "name": "Dominick Barlow",
+     "nba": "PHI",
+     "pos": "PF,C",
+     "status": "P"
     },
     {
      "slot": "Util",
@@ -3135,28 +3147,16 @@
     },
     {
      "slot": "BN",
+     "name": "Jarrett Allen",
+     "nba": "CLE",
+     "pos": "C",
+     "game": "vs SAS 8:00 pm"
+    },
+    {
+     "slot": "BN",
      "name": "Brook Lopez",
      "nba": "LAC",
      "pos": "C"
-    },
-    {
-     "slot": "BN",
-     "name": "Tari Eason",
-     "nba": "HOU",
-     "pos": "SG,SF,PF"
-    },
-    {
-     "slot": "BN",
-     "name": "Dominick Barlow",
-     "nba": "PHI",
-     "pos": "PF,C",
-     "status": "P"
-    },
-    {
-     "slot": "BN",
-     "name": "Cooper Flagg",
-     "nba": "DAL",
-     "pos": "SG,SF,PF"
     },
     {
      "slot": "BN",
@@ -3212,22 +3212,15 @@
     },
     {
      "slot": "C",
-     "name": "Kenrich Williams",
-     "nba": "OKC",
-     "pos": "PF,C"
-    },
-    {
-     "slot": "C",
      "name": "Maxime Raynaud",
      "nba": "SAC",
      "pos": "C"
     },
     {
-     "slot": "Util",
-     "name": "Cameron Johnson",
-     "nba": "DEN",
-     "pos": "SF,PF",
-     "game": "@ POR 11:00 pm"
+     "slot": "C",
+     "name": "Karl-Anthony Towns",
+     "nba": "NYK",
+     "pos": "PF,C"
     },
     {
      "slot": "Util",
@@ -3236,16 +3229,23 @@
      "pos": "PG,SG"
     },
     {
+     "slot": "Util",
+     "name": "Devin Booker",
+     "nba": "PHX",
+     "pos": "PG,SG"
+    },
+    {
      "slot": "BN",
-     "name": "Karl-Anthony Towns",
-     "nba": "NYK",
+     "name": "Kenrich Williams",
+     "nba": "OKC",
      "pos": "PF,C"
     },
     {
      "slot": "BN",
-     "name": "Devin Booker",
-     "nba": "PHX",
-     "pos": "PG,SG"
+     "name": "Cameron Johnson",
+     "nba": "DEN",
+     "pos": "SF,PF",
+     "game": "@ POR 11:00 pm"
     },
     {
      "slot": "BN",
@@ -4835,7 +4835,21 @@
      "game": "vs LAC 7:00 pm"
     },
     {
+     "slot": "PF",
+     "name": "Cooper Flagg",
+     "nba": "DAL",
+     "pos": "SG,SF,PF",
+     "game": "@ BKN 7:30 pm"
+    },
+    {
      "slot": "F",
+     "name": "Tari Eason",
+     "nba": "HOU",
+     "pos": "SG,SF,PF",
+     "game": "vs MIL 8:30 pm"
+    },
+    {
+     "slot": "C",
      "name": "Anthony Davis",
      "nba": "WAS",
      "pos": "PF,C",
@@ -4843,10 +4857,10 @@
     },
     {
      "slot": "C",
-     "name": "Jarrett Allen",
-     "nba": "CLE",
-     "pos": "C",
-     "game": "@ ORL 7:00 pm"
+     "name": "Dominick Barlow",
+     "nba": "PHI",
+     "pos": "PF,C",
+     "status": "P"
     },
     {
      "slot": "Util",
@@ -4864,31 +4878,17 @@
     },
     {
      "slot": "BN",
+     "name": "Jarrett Allen",
+     "nba": "CLE",
+     "pos": "C",
+     "game": "@ ORL 7:00 pm"
+    },
+    {
+     "slot": "BN",
      "name": "Brook Lopez",
      "nba": "LAC",
      "pos": "C",
      "game": "@ CHA 7:00 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Tari Eason",
-     "nba": "HOU",
-     "pos": "SG,SF,PF",
-     "game": "vs MIL 8:30 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Dominick Barlow",
-     "nba": "PHI",
-     "pos": "PF,C",
-     "status": "P"
-    },
-    {
-     "slot": "BN",
-     "name": "Cooper Flagg",
-     "nba": "DAL",
-     "pos": "SG,SF,PF",
-     "game": "@ BKN 7:30 pm"
     },
     {
      "slot": "BN",
@@ -4950,23 +4950,17 @@
     },
     {
      "slot": "C",
-     "name": "Kenrich Williams",
-     "nba": "OKC",
-     "pos": "PF,C",
-     "game": "vs SAC 8:00 pm"
-    },
-    {
-     "slot": "C",
      "name": "Maxime Raynaud",
      "nba": "SAC",
      "pos": "C",
      "game": "@ OKC 8:00 pm"
     },
     {
-     "slot": "Util",
-     "name": "Cameron Johnson",
-     "nba": "DEN",
-     "pos": "SF,PF"
+     "slot": "C",
+     "name": "Karl-Anthony Towns",
+     "nba": "NYK",
+     "pos": "PF,C",
+     "game": "@ NOP 8:00 pm"
     },
     {
      "slot": "Util",
@@ -4976,18 +4970,24 @@
      "game": "@ CHI 8:00 pm"
     },
     {
-     "slot": "BN",
-     "name": "Karl-Anthony Towns",
-     "nba": "NYK",
-     "pos": "PF,C",
-     "game": "@ NOP 8:00 pm"
-    },
-    {
-     "slot": "BN",
+     "slot": "Util",
      "name": "Devin Booker",
      "nba": "PHX",
      "pos": "PG,SG",
      "game": "@ DET 7:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Kenrich Williams",
+     "nba": "OKC",
+     "pos": "PF,C",
+     "game": "vs SAC 8:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Cameron Johnson",
+     "nba": "DEN",
+     "pos": "SF,PF"
     },
     {
      "slot": "BN",
@@ -6431,16 +6431,31 @@
      "pos": "SG,SF"
     },
     {
+     "slot": "PF",
+     "name": "Cooper Flagg",
+     "nba": "DAL",
+     "pos": "SG,SF,PF",
+     "game": "@ PHI 7:00 pm"
+    },
+    {
      "slot": "F",
+     "name": "Tari Eason",
+     "nba": "HOU",
+     "pos": "SG,SF,PF"
+    },
+    {
+     "slot": "C",
      "name": "Anthony Davis",
      "nba": "WAS",
      "pos": "PF,C"
     },
     {
      "slot": "C",
-     "name": "Jarrett Allen",
-     "nba": "CLE",
-     "pos": "C"
+     "name": "Dominick Barlow",
+     "nba": "PHI",
+     "pos": "PF,C",
+     "game": "vs DAL 7:00 pm",
+     "status": "P"
     },
     {
      "slot": "Util",
@@ -6456,30 +6471,15 @@
     },
     {
      "slot": "BN",
-     "name": "Brook Lopez",
-     "nba": "LAC",
+     "name": "Jarrett Allen",
+     "nba": "CLE",
      "pos": "C"
     },
     {
      "slot": "BN",
-     "name": "Tari Eason",
-     "nba": "HOU",
-     "pos": "SG,SF,PF"
-    },
-    {
-     "slot": "BN",
-     "name": "Dominick Barlow",
-     "nba": "PHI",
-     "pos": "PF,C",
-     "game": "vs DAL 7:00 pm",
-     "status": "P"
-    },
-    {
-     "slot": "BN",
-     "name": "Cooper Flagg",
-     "nba": "DAL",
-     "pos": "SG,SF,PF",
-     "game": "@ PHI 7:00 pm"
+     "name": "Brook Lopez",
+     "nba": "LAC",
+     "pos": "C"
     },
     {
      "slot": "BN",
@@ -6536,22 +6536,15 @@
     },
     {
      "slot": "C",
-     "name": "Kenrich Williams",
-     "nba": "OKC",
-     "pos": "PF,C"
-    },
-    {
-     "slot": "C",
      "name": "Maxime Raynaud",
      "nba": "SAC",
      "pos": "C"
     },
     {
-     "slot": "Util",
-     "name": "Cameron Johnson",
-     "nba": "DEN",
-     "pos": "SF,PF",
-     "game": "vs ATL 9:00 pm"
+     "slot": "C",
+     "name": "Karl-Anthony Towns",
+     "nba": "NYK",
+     "pos": "PF,C"
     },
     {
      "slot": "Util",
@@ -6560,16 +6553,23 @@
      "pos": "PG,SG"
     },
     {
+     "slot": "Util",
+     "name": "Devin Booker",
+     "nba": "PHX",
+     "pos": "PG,SG"
+    },
+    {
      "slot": "BN",
-     "name": "Karl-Anthony Towns",
-     "nba": "NYK",
+     "name": "Kenrich Williams",
+     "nba": "OKC",
      "pos": "PF,C"
     },
     {
      "slot": "BN",
-     "name": "Devin Booker",
-     "nba": "PHX",
-     "pos": "PG,SG"
+     "name": "Cameron Johnson",
+     "nba": "DEN",
+     "pos": "SF,PF",
+     "game": "vs ATL 9:00 pm"
     },
     {
      "slot": "BN",
