@@ -498,6 +498,16 @@ def cat_result(a, b):
         else: t += 1
     return w, l, t
 
+PAIRS_FIX = {"7": [["Pickle Men", "Bomonti Sınırsız"], ["BÇ", "Suhayy31"], ["EAH Seniors", "Splash Brothers"],
+                   ["Kalidou Koulibaly", "M. Sucks"], ["Kassablancas", "Normal MAFIA"], ["Kreuzberg Boys", "Yukatel Metin Akdülger"],
+                   ["Kyojins on Rumbling", "Los Gerseii"], ["tarkus maurelius", "HobaKumpo"]]}
+
+def valid_pairs(pairs):
+    """Her takim en fazla bir kez gecmeli (16 takim -> 8 eslesme)."""
+    if not pairs: return False
+    names = [n for p in pairs for n in p]
+    return len(names) == len(set(names)) and all(len(p) == 2 for p in pairs)
+
 def week_pairs(w, ids):
     pairs, done = [], set()
     for tid, name in sorted(ids.items()):
@@ -920,16 +930,27 @@ def main():
         errs = check(teams, [t["team"] for t in ref["teams"]] if ref else None)
         if errs:
             log(f"HATA hafta {wk}, dosyaya yazilmadi: " + " | ".join(errs)); failed = True; continue
+        old_pairs = (weeks.get(str(wk)) or {}).get("pairs")
         weeks[str(wk)] = {"label": label, "updated": updated_str(final=wk < current), "teams": teams}
+        if old_pairs and valid_pairs(old_pairs):
+            weeks[str(wk)]["pairs"] = old_pairs  # biten haftayi yeniden yazarken eslesmeleri koru
         if wk == current:
             weeks[str(wk)]["pairs"] = [[teams[i]["team"], teams[i + 1]["team"]] for i in range(0, len(teams) - 1, 2)]
         log(f"Hafta {wk} yazildi: {label} | {weeks[str(wk)]['updated']}")
 
     ids = team_ids(home)
+    for wk, pr in PAIRS_FIX.items():  # bozuk kaydedilmis eslesmeleri onar
+        if wk in weeks and not valid_pairs(weeks[wk].get("pairs")):
+            weeks[wk]["pairs"] = pr; log(f"Hafta {wk} eslesmeleri onarildi.")
     for wk in sorted(weeks, key=int):
+        if weeks[wk].get("pairs") and not valid_pairs(weeks[wk]["pairs"]):
+            log(f"Uyari: hafta {wk} eslesmeleri gecersiz, silindi."); weeks[wk].pop("pairs")
         if not weeks[wk].get("pairs") and len(ids) == 16:
             try:
-                weeks[wk]["pairs"] = week_pairs(int(wk), ids)
+                _p = week_pairs(int(wk), ids)
+                if not valid_pairs(_p):
+                    raise ValueError("gecersiz eslesme listesi")
+                weeks[wk]["pairs"] = _p
                 log(f"Hafta {wk} eslesmeleri: {weeks[wk]['pairs']}")
             except SystemExit:
                 raise
