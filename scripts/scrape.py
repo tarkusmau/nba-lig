@@ -92,7 +92,7 @@ def updated_str(final=False):
     return s + f" ({tr_date(NOW.date() - datetime.timedelta(days=1))} maçları dahil)"
 
 def to_int(v):
-    v = v.strip()
+    v = v.strip().replace(",", "")  # iki haftalik haftada toplamlar 1.000'i gecince Yahoo "1,066" yaziyor
     if v in ("-", ""):
         return 0  # hafta yeni basladi, henuz mac yok
     if not re.fullmatch(r"-?\d+", v):
@@ -100,6 +100,7 @@ def to_int(v):
     return int(v)
 
 def pair(v):
+    v = (v or "").replace(",", "")
     if re.fullmatch(r"\s*-?\s*/\s*-?\s*", v or "") or (v or "").strip() in ("-", ""):
         return 0, 0  # hafta yeni basladi: '-/-'
     m = re.fullmatch(r"\s*(\d+)\s*/\s*(\d+)\s*", v)
