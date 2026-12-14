@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 01:01",
+ "updated": "2026-12-14 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -320,7 +320,7 @@
     "id": 6014,
     "nba": "LAL",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": 73
    }
   ],
@@ -339,7 +339,7 @@
     "id": 10467,
     "nba": "SAS",
     "pos": "PG,SG,SF",
-    "status": "Q",
+    "status": "O",
     "draft": 11
    },
    {
@@ -429,6 +429,7 @@
     "id": 10447,
     "nba": "PHX",
     "pos": "C",
+    "status": "Q",
     "draft": 4
    },
    {
@@ -437,7 +438,7 @@
     "id": 10312,
     "nba": "MIA",
     "pos": "SG,SF",
-    "status": "O",
+    "status": "Q",
     "draft": 1
    },
    {
@@ -639,7 +640,7 @@
     "id": 10460,
     "nba": "MIN",
     "pos": "PF,C",
-    "status": "O",
+    "status": "Q",
     "draft": 2
    },
    {
@@ -698,6 +699,7 @@
     "id": 6044,
     "nba": "NYK",
     "pos": "PG",
+    "status": "Q",
     "draft": 41
    },
    {
@@ -931,7 +933,6 @@
     "id": 10094,
     "nba": "SAS",
     "pos": "C",
-    "status": "Q",
     "draft": 90
    },
    {
@@ -964,7 +965,7 @@
     "id": 5069,
     "nba": "GSW",
     "pos": "PF,C",
-    "status": "O",
+    "status": "Q",
     "draft": 1
    },
    {
@@ -973,7 +974,7 @@
     "id": 5840,
     "nba": "MIL",
     "pos": "SF,PF",
-    "status": "O",
+    "status": "Q",
     "draft": 1
    },
    {
@@ -1130,14 +1131,6 @@
     "draft": 12
    },
    {
-    "name": "Zach LaVine",
-    "slot": "SG",
-    "id": 5324,
-    "nba": "SAC",
-    "pos": "PG,SG,SF",
-    "draft": 9
-   },
-   {
     "name": "Bennett Stirtz",
     "slot": "G",
     "id": 10573,
@@ -1200,6 +1193,14 @@
     "nba": "DEN",
     "pos": "SG,SF,PF",
     "draft": 1
+   },
+   {
+    "name": "Zach LaVine",
+    "slot": "BN",
+    "id": 5324,
+    "nba": "SAC",
+    "pos": "PG,SG,SF",
+    "draft": 9
    },
    {
     "name": "Trae Young",
@@ -1531,7 +1532,6 @@
     "id": 4901,
     "nba": "SAS",
     "pos": "PF",
-    "status": "O",
     "draft": 1
    },
    {
@@ -1567,7 +1567,7 @@
     "draft": "FA"
    },
    {
-    "name": "Bobby Portis",
+    "name": "Bobby Portis Jr.",
     "slot": "BN",
     "id": 5482,
     "nba": "MIA",
@@ -1596,7 +1596,7 @@
     "id": 6562,
     "nba": "ATL",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 53
    },
    {
@@ -1619,6 +1619,14 @@
    }
   ],
   "Splash Brothers": [
+   {
+    "name": "Darius Acuff Jr.",
+    "slot": "PG",
+    "id": 10582,
+    "nba": "SAC",
+    "pos": "PG",
+    "draft": 3
+   },
    {
     "name": "Pascal Siakam",
     "slot": "PF",
@@ -1674,14 +1682,6 @@
     "nba": "DET",
     "pos": "SG,SF",
     "draft": "FA"
-   },
-   {
-    "name": "Darius Acuff Jr.",
-    "slot": "BN",
-    "id": 10582,
-    "nba": "SAC",
-    "pos": "PG",
-    "draft": 3
    },
    {
     "name": "Ja'Kobe Walter",
@@ -1845,7 +1845,7 @@
     "id": 10280,
     "nba": "MIN",
     "pos": "SG,SF",
-    "status": "O",
+    "status": "Q",
     "draft": "FA"
    }
   ],
@@ -1936,6 +1936,7 @@
     "id": 6791,
     "nba": "PHI",
     "pos": "PF,C",
+    "status": "P",
     "draft": "FA"
    },
    {
@@ -1952,7 +1953,7 @@
     "id": 4840,
     "nba": "DAL",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "D",
     "draft": 28
    },
    {
@@ -1998,13 +1999,12 @@
     "draft": 61
    },
    {
-    "name": "Keegan Murray",
+    "name": "Yaxel Lendeborg",
     "slot": "PF",
-    "id": 6694,
-    "nba": "SAC",
+    "id": 10571,
+    "nba": "GSW",
     "pos": "SF,PF",
-    "status": "O",
-    "draft": 4
+    "draft": 5
    },
    {
     "name": "Aaron Wiggins",
@@ -2015,20 +2015,20 @@
     "draft": 1
    },
    {
-    "name": "Karl-Anthony Towns",
-    "slot": "C",
-    "id": 5432,
-    "nba": "NYK",
-    "pos": "PF,C",
-    "draft": 47
-   },
-   {
     "name": "Kenrich Williams",
     "slot": "C",
     "id": 6076,
     "nba": "OKC",
     "pos": "PF,C",
     "draft": "FA"
+   },
+   {
+    "name": "Maxime Raynaud",
+    "slot": "C",
+    "id": 10496,
+    "nba": "SAC",
+    "pos": "C",
+    "draft": 2
    },
    {
     "name": "Cameron Johnson",
@@ -2047,6 +2047,14 @@
     "draft": 7
    },
    {
+    "name": "Karl-Anthony Towns",
+    "slot": "BN",
+    "id": 5432,
+    "nba": "NYK",
+    "pos": "PF,C",
+    "draft": 47
+   },
+   {
     "name": "Devin Booker",
     "slot": "BN",
     "id": 5473,
@@ -2063,12 +2071,13 @@
     "draft": "FA"
    },
    {
-    "name": "Yaxel Lendeborg",
-    "slot": "BN",
-    "id": 10571,
-    "nba": "GSW",
+    "name": "Keegan Murray",
+    "slot": "IL",
+    "id": 6694,
+    "nba": "SAC",
     "pos": "SF,PF",
-    "draft": 5
+    "status": "O",
+    "draft": 4
    },
    {
     "name": "Donte DiVincenzo",
@@ -2087,14 +2096,6 @@
     "pos": "SF,PF",
     "status": "O",
     "draft": "FA"
-   },
-   {
-    "name": "Maxime Raynaud",
-    "slot": "IL",
-    "id": 10496,
-    "nba": "SAC",
-    "pos": "C",
-    "draft": 2
    }
   ]
  }
