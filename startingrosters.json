@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 08:01",
+ "updated": "2026-12-15 10:01",
  "note": "Yahoo tarihleri (ABD saati)",
  "days": {
   "2026-12-15": {
@@ -2075,11 +2075,10 @@
     },
     {
      "slot": "C",
-     "name": "Collin Murray-Boyles",
-     "nba": "TOR",
-     "pos": "PF,C",
-     "game": "vs SAS 7:30 pm",
-     "status": "O"
+     "name": "Neemias Queta",
+     "nba": "BOS",
+     "pos": "C",
+     "game": "vs WAS 7:00 pm"
     },
     {
      "slot": "Util",
@@ -2090,10 +2089,18 @@
     },
     {
      "slot": "Util",
-     "name": "Neemias Queta",
-     "nba": "BOS",
-     "pos": "C",
-     "game": "vs WAS 7:00 pm"
+     "name": "Jalen Brunson",
+     "nba": "NYK",
+     "pos": "PG",
+     "game": "@ NOP 8:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Collin Murray-Boyles",
+     "nba": "TOR",
+     "pos": "PF,C",
+     "game": "vs SAS 7:30 pm",
+     "status": "O"
     },
     {
      "slot": "BN",
@@ -2109,13 +2116,6 @@
      "pos": "SG,SF,PF",
      "game": "@ HOU 8:30 pm",
      "status": "O"
-    },
-    {
-     "slot": "BN",
-     "name": "Jalen Brunson",
-     "nba": "NYK",
-     "pos": "PG",
-     "game": "@ NOP 8:00 pm"
     },
     {
      "slot": "IL",
@@ -3784,10 +3784,9 @@
     },
     {
      "slot": "C",
-     "name": "Collin Murray-Boyles",
-     "nba": "TOR",
-     "pos": "PF,C",
-     "status": "O"
+     "name": "Neemias Queta",
+     "nba": "BOS",
+     "pos": "C"
     },
     {
      "slot": "Util",
@@ -3797,9 +3796,16 @@
     },
     {
      "slot": "Util",
-     "name": "Neemias Queta",
-     "nba": "BOS",
-     "pos": "C"
+     "name": "Jalen Brunson",
+     "nba": "NYK",
+     "pos": "PG"
+    },
+    {
+     "slot": "BN",
+     "name": "Collin Murray-Boyles",
+     "nba": "TOR",
+     "pos": "PF,C",
+     "status": "O"
     },
     {
      "slot": "BN",
@@ -3813,12 +3819,6 @@
      "nba": "MIL",
      "pos": "SG,SF,PF",
      "status": "O"
-    },
-    {
-     "slot": "BN",
-     "name": "Jalen Brunson",
-     "nba": "NYK",
-     "pos": "PG"
     },
     {
      "slot": "IL",
@@ -5396,9 +5396,11 @@
     },
     {
      "slot": "SF",
-     "name": "Kelly Oubre Jr.",
-     "nba": "IND",
-     "pos": "SF,PF"
+     "name": "Jaime Jaquez Jr.",
+     "nba": "MIL",
+     "pos": "SG,SF,PF",
+     "game": "vs PHX 8:00 pm",
+     "status": "O"
     },
     {
      "slot": "PF",
@@ -5424,11 +5426,10 @@
     },
     {
      "slot": "C",
-     "name": "Collin Murray-Boyles",
-     "nba": "TOR",
-     "pos": "PF,C",
-     "game": "vs GSW 7:00 pm",
-     "status": "O"
+     "name": "Neemias Queta",
+     "nba": "BOS",
+     "pos": "C",
+     "game": "vs UTA 7:30 pm"
     },
     {
      "slot": "Util",
@@ -5439,10 +5440,24 @@
     },
     {
      "slot": "Util",
-     "name": "Neemias Queta",
-     "nba": "BOS",
-     "pos": "C",
-     "game": "vs UTA 7:30 pm"
+     "name": "Jalen Brunson",
+     "nba": "NYK",
+     "pos": "PG",
+     "game": "@ WAS 7:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Kelly Oubre Jr.",
+     "nba": "IND",
+     "pos": "SF,PF"
+    },
+    {
+     "slot": "BN",
+     "name": "Collin Murray-Boyles",
+     "nba": "TOR",
+     "pos": "PF,C",
+     "game": "vs GSW 7:00 pm",
+     "status": "O"
     },
     {
      "slot": "BN",
@@ -5450,21 +5465,6 @@
      "nba": "MIN",
      "pos": "PG,SG",
      "game": "vs LAL 8:00 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Jaime Jaquez Jr.",
-     "nba": "MIL",
-     "pos": "SG,SF,PF",
-     "game": "vs PHX 8:00 pm",
-     "status": "O"
-    },
-    {
-     "slot": "BN",
-     "name": "Jalen Brunson",
-     "nba": "NYK",
-     "pos": "PG",
-     "game": "@ WAS 7:00 pm"
     },
     {
      "slot": "IL",
