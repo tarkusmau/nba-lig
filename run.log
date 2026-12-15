@@ -1,15 +1,16 @@
 Uyari: / HTTP 302 yonlendirme dongusu; 30 sn sonra tekrar denenecek.
 Guncel hafta: 8
-Hafta 8 yazildi: Hafta 8 (14-20 Aralık) | 15 Aralık 2026, 20:01 (14 Aralık maçları dahil)
+Hafta 8 yazildi: Hafta 8 (14-20 Aralık) | 16 Aralık 2026, 01:01 (15 Aralık maçları dahil)
 Puan durumu: 16 takim hesaplandi.
-Islemler: 2 yeni kayit eklendi.
-  + {"time": "2026-12-15 15:47", "team": "Normal MAFIA", "type": "add/drop", "add": ["J. Gillespie"], "drop": ["A. Graves"], "pos": "PG / PF", "source": "FA"}
-  + {"time": "2026-12-15 11:14", "team": "Yukatel Metin Akdülger", "type": "add/drop", "add": ["T. Brazile"], "drop": ["R. Sheppard"], "pos": "PF / PG,SG", "source": "FA"}
+Islemler: 3 yeni kayit eklendi.
+  + {"time": "2026-12-15 23:44", "team": "BÇ", "type": "drop", "add": [], "drop": ["O. Toppin"], "pos": "SF,PF"}
+  + {"time": "2026-12-15 21:52", "team": "tarkus maurelius", "type": "add/drop", "add": ["S. Cissoko"], "drop": ["J. Battle"], "pos": "SF,PF / SF,PF", "source": "FA"}
+  + {"time": "2026-12-15 21:36", "team": "tarkus maurelius", "type": "drop", "add": [], "drop": ["D. Barlow"], "pos": "PF,C"}
 Kadrolar: 16 takim bulundu: {15: 'tarkus maurelius', 13: 'Splash Brothers', 1: 'Pickle Men', 5: 'HobaKumpo', 2: 'Bomonti Sınırsız', 6: 'Kalidou Koulibaly', 3: 'BÇ', 7: 'Kassablancas', 4: 'EAH Seniors', 9: 'Kyojins on Rumbling', 8: 'Kreuzberg Boys', 10: 'Los Gerseii', 11: 'M. Sucks', 12: 'Normal MAFIA', 14: 'Suhayy31', 16: 'Yukatel Metin Akdülger'}
 Draft: 208 secim (kayitli dosyadan, tekrar cekilmedi).
 Kadro Pickle Men: 16 oyuncu, IL: ['Caleb Wilson', 'Paul Reed', 'Ty Jerome']
 Kadro Bomonti Sınırsız: 13 oyuncu, IL: ['Mitchell Robinson']
-Kadro BÇ: 16 oyuncu, IL: ['Jaylen Brown', 'Dylan Harper', 'Isaiah Hartenstein']
+Kadro BÇ: 15 oyuncu, IL: ['Jaylen Brown', 'Isaiah Hartenstein']
 Kadro EAH Seniors: 16 oyuncu, IL: ['Jrue Holiday', 'Myles Turner', 'Chet Holmgren']
 Kadro HobaKumpo: 15 oyuncu, IL: ['Anthony Edwards', 'RJ Barrett']
 Kadro Kalidou Koulibaly: 16 oyuncu, IL: ['Keldon Johnson', 'Cameron Boozer', 'Justin Champagnie']
@@ -21,17 +22,17 @@ Kadro M. Sucks: 15 oyuncu, IL: ['Jerami Grant', 'Kawhi Leonard']
 Kadro Normal MAFIA: 16 oyuncu, IL: ['Jalen Johnson', 'CJ McCollum', 'Jalen Duren']
 Kadro Splash Brothers: 15 oyuncu, IL: ['Damian Lillard', "De'Aaron Fox"]
 Kadro Suhayy31: 14 oyuncu, IL: ['Trey Murphy III']
-Kadro tarkus maurelius: 14 oyuncu, IL: ['Meleek Thomas']
-Kadro Yukatel Metin Akdülger: 16 oyuncu, IL: ['Jayson Tatum', 'Donte DiVincenzo', 'Jimmy Butler III']
+Kadro tarkus maurelius: 13 oyuncu, IL: []
+Kadro Yukatel Metin Akdülger: 16 oyuncu, IL: ['Darryn Peterson', 'Donte DiVincenzo', 'Jimmy Butler III']
 yoneticiler: 16 satir.
 takim kayitlari: 16 satir.
 takim toplamlari: 16 satir.
 Ayarlar: guncel (haftalik), atlandi.
 Yahoo sakatliklar: 96 kayit.
-Gunluk kadro 2026-12-15: 16 takim, 34 maci olan oyuncu.
-Gunluk kadro 2026-12-16: 16 takim, 213 maci olan oyuncu.
-Gunluk kadro 2026-12-17: 16 takim, 47 maci olan oyuncu.
-Gunluk kadro 2026-12-18: 16 takim, 197 maci olan oyuncu.
+Gunluk kadro 2026-12-15: 16 takim, 35 maci olan oyuncu.
+Gunluk kadro 2026-12-16: 16 takim, 211 maci olan oyuncu.
+Gunluk kadro 2026-12-17: 16 takim, 46 maci olan oyuncu.
+Gunluk kadro 2026-12-18: 16 takim, 196 maci olan oyuncu.
 Fikstur: {'8': 'Splash Brothers', '9': 'Kyojins on Rumbling', '10': 'EAH Seniors', '11': 'Los Gerseii'}
 Oyuncular bu_sezon_ort: bugunku maclardan sonra zaten cekildi, atlandi.
 Oyuncular gecen_sezon_ort: guncel (haftalik), atlandi.
@@ -42,10 +43,10 @@ Oyuncular son7_ort: bugunku maclardan sonra zaten cekildi, atlandi.
 Oyuncular projeksiyon_kalan: bugunku maclardan sonra zaten cekildi, atlandi.
 NBA takvimi (tum sezon) guncel, yeniden cekilmedi.
 ESPN aralik sorgusu olmadi (HTTP Error 400: Bad Request), gun gun cekiliyor
-NBA takvimi: yakin 3 hafta ESPN'den tazelendi (175 mac).
+NBA takvimi: yakin 3 hafta ESPN'den tazelendi (169 mac).
 NBA takvimi: 163 gun yazildi (tum sezon: True).
 Gamelog: 56 gun, 512 oyuncu.
-Sakatliklar: 97 kayit.
+Sakatliklar: 98 kayit.
 buddy hield 1.0 -3.12 -0.013 22.0 11.0
 jaxson hayes 1.0 -3.19 -0.003 22.0 9.8
-Deger modeli: 444 oyuncu, projeksiyon 444 oyuncu (2026-12-15). Ilk 5: [('Victor Wembanyama', 93), ('Nikola Jokić', 80), ('Luka Dončić', 74), ('Cooper Flagg', 65), ('Shai Gilgeous-Alexander', 60)]
+Deger modeli: 444 oyuncu, projeksiyon 444 oyuncu (2026-12-16). Ilk 5: [('Victor Wembanyama', 92), ('Nikola Jokić', 79), ('Luka Dončić', 74), ('Cooper Flagg', 65), ('Shai Gilgeous-Alexander', 60)]
