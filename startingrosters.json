@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 08:01",
+ "updated": "2026-12-16 10:01",
  "note": "Yahoo tarihleri (ABD saati)",
  "days": {
   "2026-12-16": {
@@ -1218,10 +1218,10 @@
    "Normal MAFIA": [
     {
      "slot": "PG",
-     "name": "Ja'Kobi Gillespie",
-     "nba": "SAS",
+     "name": "Shai Gilgeous-Alexander",
+     "nba": "OKC",
      "pos": "PG",
-     "game": "@ TOR 7:30 pm"
+     "game": "vs SAC 8:00 pm"
     },
     {
      "slot": "SG",
@@ -1232,10 +1232,10 @@
     },
     {
      "slot": "G",
-     "name": "T.J. McConnell",
-     "nba": "IND",
-     "pos": "PG",
-     "game": "vs GSW 7:00 pm"
+     "name": "Brayden Burries",
+     "nba": "MIL",
+     "pos": "PG,SG",
+     "game": "@ HOU 8:30 pm"
     },
     {
      "slot": "SF",
@@ -1260,16 +1260,17 @@
     },
     {
      "slot": "C",
-     "name": "Joel Embiid",
-     "nba": "PHI",
-     "pos": "C"
-    },
-    {
-     "slot": "C",
      "name": "Sandro Mamukelashvili",
      "nba": "LAL",
      "pos": "PF,C",
      "game": "@ MIN 9:30 pm"
+    },
+    {
+     "slot": "C",
+     "name": "Goga Bitadze",
+     "nba": "ORL",
+     "pos": "C",
+     "game": "vs CLE 7:00 pm"
     },
     {
      "slot": "Util",
@@ -1280,20 +1281,6 @@
     },
     {
      "slot": "Util",
-     "name": "Goga Bitadze",
-     "nba": "ORL",
-     "pos": "C",
-     "game": "vs CLE 7:00 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Brayden Burries",
-     "nba": "MIL",
-     "pos": "PG,SG",
-     "game": "@ HOU 8:30 pm"
-    },
-    {
-     "slot": "BN",
      "name": "Bobby Portis",
      "nba": "MIA",
      "pos": "PF,C",
@@ -1301,10 +1288,23 @@
     },
     {
      "slot": "BN",
-     "name": "Shai Gilgeous-Alexander",
-     "nba": "OKC",
+     "name": "Joel Embiid",
+     "nba": "PHI",
+     "pos": "C"
+    },
+    {
+     "slot": "BN",
+     "name": "T.J. McConnell",
+     "nba": "IND",
      "pos": "PG",
-     "game": "vs SAC 8:00 pm"
+     "game": "vs GSW 7:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Ja'Kobi Gillespie",
+     "nba": "SAS",
+     "pos": "PG",
+     "game": "@ TOR 7:30 pm"
     },
     {
      "slot": "IL",
@@ -2839,8 +2839,8 @@
    "Normal MAFIA": [
     {
      "slot": "PG",
-     "name": "Ja'Kobi Gillespie",
-     "nba": "SAS",
+     "name": "Shai Gilgeous-Alexander",
+     "nba": "OKC",
      "pos": "PG"
     },
     {
@@ -2851,10 +2851,9 @@
     },
     {
      "slot": "G",
-     "name": "T.J. McConnell",
-     "nba": "IND",
-     "pos": "PG",
-     "game": "vs POR 7:00 pm"
+     "name": "Brayden Burries",
+     "nba": "MIL",
+     "pos": "PG,SG"
     },
     {
      "slot": "SF",
@@ -2876,16 +2875,15 @@
     },
     {
      "slot": "C",
-     "name": "Joel Embiid",
-     "nba": "PHI",
-     "pos": "C",
-     "game": "vs DAL 7:00 pm"
-    },
-    {
-     "slot": "C",
      "name": "Sandro Mamukelashvili",
      "nba": "LAL",
      "pos": "PF,C"
+    },
+    {
+     "slot": "C",
+     "name": "Goga Bitadze",
+     "nba": "ORL",
+     "pos": "C"
     },
     {
      "slot": "Util",
@@ -2895,26 +2893,28 @@
     },
     {
      "slot": "Util",
-     "name": "Goga Bitadze",
-     "nba": "ORL",
-     "pos": "C"
-    },
-    {
-     "slot": "BN",
-     "name": "Brayden Burries",
-     "nba": "MIL",
-     "pos": "PG,SG"
-    },
-    {
-     "slot": "BN",
      "name": "Bobby Portis",
      "nba": "MIA",
      "pos": "PF,C"
     },
     {
      "slot": "BN",
-     "name": "Shai Gilgeous-Alexander",
-     "nba": "OKC",
+     "name": "Joel Embiid",
+     "nba": "PHI",
+     "pos": "C",
+     "game": "vs DAL 7:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "T.J. McConnell",
+     "nba": "IND",
+     "pos": "PG",
+     "game": "vs POR 7:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Ja'Kobi Gillespie",
+     "nba": "SAS",
      "pos": "PG"
     },
     {
@@ -4531,10 +4531,10 @@
    "Normal MAFIA": [
     {
      "slot": "PG",
-     "name": "Ja'Kobi Gillespie",
-     "nba": "SAS",
+     "name": "Shai Gilgeous-Alexander",
+     "nba": "OKC",
      "pos": "PG",
-     "game": "vs CHI 8:00 pm"
+     "game": "@ CHA 7:00 pm"
     },
     {
      "slot": "SG",
@@ -4545,9 +4545,10 @@
     },
     {
      "slot": "G",
-     "name": "T.J. McConnell",
-     "nba": "IND",
-     "pos": "PG"
+     "name": "Brayden Burries",
+     "nba": "MIL",
+     "pos": "PG,SG",
+     "game": "vs PHX 8:00 pm"
     },
     {
      "slot": "SF",
@@ -4572,16 +4573,17 @@
     },
     {
      "slot": "C",
-     "name": "Joel Embiid",
-     "nba": "PHI",
-     "pos": "C"
-    },
-    {
-     "slot": "C",
      "name": "Sandro Mamukelashvili",
      "nba": "LAL",
      "pos": "PF,C",
      "game": "@ MIN 8:00 pm"
+    },
+    {
+     "slot": "C",
+     "name": "Goga Bitadze",
+     "nba": "ORL",
+     "pos": "C",
+     "game": "@ BKN 7:30 pm"
     },
     {
      "slot": "Util",
@@ -4592,20 +4594,6 @@
     },
     {
      "slot": "Util",
-     "name": "Goga Bitadze",
-     "nba": "ORL",
-     "pos": "C",
-     "game": "@ BKN 7:30 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Brayden Burries",
-     "nba": "MIL",
-     "pos": "PG,SG",
-     "game": "vs PHX 8:00 pm"
-    },
-    {
-     "slot": "BN",
      "name": "Bobby Portis",
      "nba": "MIA",
      "pos": "PF,C",
@@ -4613,10 +4601,22 @@
     },
     {
      "slot": "BN",
-     "name": "Shai Gilgeous-Alexander",
-     "nba": "OKC",
+     "name": "Joel Embiid",
+     "nba": "PHI",
+     "pos": "C"
+    },
+    {
+     "slot": "BN",
+     "name": "T.J. McConnell",
+     "nba": "IND",
+     "pos": "PG"
+    },
+    {
+     "slot": "BN",
+     "name": "Ja'Kobi Gillespie",
+     "nba": "SAS",
      "pos": "PG",
-     "game": "@ CHA 7:00 pm"
+     "game": "vs CHI 8:00 pm"
     },
     {
      "slot": "IL",
@@ -6163,8 +6163,8 @@
    "Normal MAFIA": [
     {
      "slot": "PG",
-     "name": "Ja'Kobi Gillespie",
-     "nba": "SAS",
+     "name": "Shai Gilgeous-Alexander",
+     "nba": "OKC",
      "pos": "PG"
     },
     {
@@ -6175,9 +6175,9 @@
     },
     {
      "slot": "G",
-     "name": "T.J. McConnell",
-     "nba": "IND",
-     "pos": "PG"
+     "name": "Brayden Burries",
+     "nba": "MIL",
+     "pos": "PG,SG"
     },
     {
      "slot": "SF",
@@ -6199,16 +6199,17 @@
     },
     {
      "slot": "C",
-     "name": "Joel Embiid",
-     "nba": "PHI",
-     "pos": "C"
-    },
-    {
-     "slot": "C",
      "name": "Sandro Mamukelashvili",
      "nba": "LAL",
      "pos": "PF,C",
      "game": "@ DEN 9:00 pm"
+    },
+    {
+     "slot": "C",
+     "name": "Goga Bitadze",
+     "nba": "ORL",
+     "pos": "C",
+     "game": "@ ATL 7:00 pm"
     },
     {
      "slot": "Util",
@@ -6218,27 +6219,26 @@
     },
     {
      "slot": "Util",
-     "name": "Goga Bitadze",
-     "nba": "ORL",
-     "pos": "C",
-     "game": "@ ATL 7:00 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Brayden Burries",
-     "nba": "MIL",
-     "pos": "PG,SG"
-    },
-    {
-     "slot": "BN",
      "name": "Bobby Portis",
      "nba": "MIA",
      "pos": "PF,C"
     },
     {
      "slot": "BN",
-     "name": "Shai Gilgeous-Alexander",
-     "nba": "OKC",
+     "name": "Joel Embiid",
+     "nba": "PHI",
+     "pos": "C"
+    },
+    {
+     "slot": "BN",
+     "name": "T.J. McConnell",
+     "nba": "IND",
+     "pos": "PG"
+    },
+    {
+     "slot": "BN",
+     "name": "Ja'Kobi Gillespie",
+     "nba": "SAS",
      "pos": "PG"
     },
     {
