@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 01:01",
+ "updated": "2026-12-17 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -112,7 +112,7 @@
     "name": "Rui Hachimura",
     "slot": "SF",
     "id": 6171,
-    "nba": "LAC",
+    "nba": "DEN",
     "pos": "SF,PF",
     "draft": 4
    },
@@ -232,7 +232,6 @@
     "id": 6014,
     "nba": "LAL",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": 73
    },
    {
@@ -411,7 +410,7 @@
     "id": 6441,
     "nba": "DET",
     "pos": "SG,SF",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -428,7 +427,6 @@
     "id": 10467,
     "nba": "SAS",
     "pos": "PG,SG,SF",
-    "status": "Q",
     "draft": 11
    },
    {
@@ -446,7 +444,7 @@
     "id": 5856,
     "nba": "OKC",
     "pos": "C",
-    "status": "Q",
+    "status": "O",
     "draft": 9
    }
   ],
@@ -474,6 +472,7 @@
     "id": 6057,
     "nba": "GSW",
     "pos": "PG,SG",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -496,7 +495,7 @@
     "name": "Derrick Jones Jr.",
     "slot": "F",
     "id": 5747,
-    "nba": "LAC",
+    "nba": "DEN",
     "pos": "SF,PF",
     "draft": "FA"
    },
@@ -672,7 +671,7 @@
     "id": 10443,
     "nba": "TOR",
     "pos": "PF,C",
-    "status": "Q",
+    "status": "O",
     "draft": 6
    },
    {
@@ -684,8 +683,16 @@
     "draft": 5
    },
    {
-    "name": "Jaime Jaquez Jr.",
+    "name": "RJ Barrett",
     "slot": "BN",
+    "id": 6165,
+    "nba": "TOR",
+    "pos": "SG,SF,PF",
+    "draft": 6
+   },
+   {
+    "name": "Jaime Jaquez Jr.",
+    "slot": "IL",
     "id": 10092,
     "nba": "MIL",
     "pos": "SG,SF,PF",
@@ -700,14 +707,6 @@
     "pos": "PG,SG",
     "status": "O",
     "draft": 64
-   },
-   {
-    "name": "RJ Barrett",
-    "slot": "IL",
-    "id": 6165,
-    "nba": "TOR",
-    "pos": "SG,SF,PF",
-    "draft": 6
    }
   ],
   "Kalidou Koulibaly": [
@@ -858,6 +857,7 @@
     "id": 5754,
     "nba": "OKC",
     "pos": "SG,SF",
+    "status": "Q",
     "draft": 1
    },
    {
@@ -923,7 +923,6 @@
     "id": 10094,
     "nba": "SAS",
     "pos": "C",
-    "status": "Q",
     "draft": 90
    },
    {
@@ -956,7 +955,6 @@
     "id": 5069,
     "nba": "GSW",
     "pos": "PF,C",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -965,7 +963,7 @@
     "id": 5840,
     "nba": "MIL",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 1
    },
    {
@@ -1129,12 +1127,13 @@
     "draft": 8
    },
    {
-    "name": "Bennett Stirtz",
+    "name": "Payton Pritchard",
     "slot": "G",
-    "id": 10573,
-    "nba": "OKC",
+    "id": 6418,
+    "nba": "BOS",
     "pos": "PG",
-    "draft": "FA"
+    "status": "O",
+    "draft": 12
    },
    {
     "name": "Matas Buzelis",
@@ -1177,21 +1176,20 @@
     "draft": 3
    },
    {
+    "name": "Bennett Stirtz",
+    "slot": "Util",
+    "id": 10573,
+    "nba": "OKC",
+    "pos": "PG",
+    "draft": "FA"
+   },
+   {
     "name": "Alperen Şengün",
     "slot": "Util",
     "id": 6558,
     "nba": "HOU",
     "pos": "PF,C",
-    "status": "Q",
     "draft": 45
-   },
-   {
-    "name": "Payton Pritchard",
-    "slot": "Util",
-    "id": 6418,
-    "nba": "BOS",
-    "pos": "PG",
-    "draft": 12
    },
    {
     "name": "Christian Braun",
@@ -1316,7 +1314,7 @@
     "id": 6568,
     "nba": "MIN",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1383,6 +1381,7 @@
     "id": 4725,
     "nba": "BOS",
     "pos": "SF,PF",
+    "status": "O",
     "draft": 19
    },
    {
@@ -1445,7 +1444,7 @@
     "name": "Aaron Gordon",
     "slot": "BN",
     "id": 5295,
-    "nba": "DEN",
+    "nba": "LAC",
     "pos": "PF,C",
     "draft": 6
    },
@@ -1544,7 +1543,7 @@
     "name": "Kris Dunn",
     "slot": "Util",
     "id": 5636,
-    "nba": "LAC",
+    "nba": "DEN",
     "pos": "PG,SG",
     "draft": "FA"
    },
@@ -1554,7 +1553,6 @@
     "id": 6703,
     "nba": "DET",
     "pos": "C",
-    "status": "O",
     "draft": 29
    },
    {
