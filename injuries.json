@@ -1,7 +1,16 @@
 {
-"updated": "2026-12-18 05:42",
+"updated": "2026-12-18 08:01",
 "source": "ESPN",
 "injuries": [
+{
+"name": "Aaron Wiggins",
+"team": "Atlanta Hawks",
+"status": "Day-To-Day",
+"date": "2026-12-18T04:43Z",
+"return": "2026-12-19",
+"type": "Achilles",
+"note": "Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes."
+},
 {
 "name": "Mouhamed Gueye",
 "team": "Atlanta Hawks",
@@ -88,7 +97,7 @@
 "team": "Charlotte Hornets",
 "status": "Out",
 "date": "2026-12-17T22:18Z",
-"return": "2026-12-18",
+"return": "2026-12-19",
 "type": "Calf",
 "note": "White (left calf) is out for Friday's game against the Thunder."
 },
@@ -131,11 +140,29 @@
 {
 "name": "Tobi Lawal",
 "team": "Dallas Mavericks",
-"status": "Out",
-"date": "2026-12-17T22:37Z",
+"status": "Day-To-Day",
+"date": "2026-12-18T04:17Z",
 "return": "2026-12-19",
 "type": "Ankle",
 "note": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers."
+},
+{
+"name": "Jett Howard",
+"team": "Dallas Mavericks",
+"status": "Day-To-Day",
+"date": "2026-12-18T04:17Z",
+"return": "2026-12-19",
+"type": "Knee",
+"note": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com."
+},
+{
+"name": "Kyrie Irving",
+"team": "Dallas Mavericks",
+"status": "Day-To-Day",
+"date": "2026-12-18T04:16Z",
+"return": "2026-12-19",
+"type": "Knee",
+"note": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management."
 },
 {
 "name": "Sergio de Larrea",
@@ -145,24 +172,6 @@
 "return": "2026-12-19",
 "type": "Knee",
 "note": "De Larrea (knee) has been ruled out for Thursday's game against the 76ers."
-},
-{
-"name": "Jett Howard",
-"team": "Dallas Mavericks",
-"status": "Out",
-"date": "2026-12-17T18:22Z",
-"return": "2026-12-19",
-"type": "Knee",
-"note": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com."
-},
-{
-"name": "Kyrie Irving",
-"team": "Dallas Mavericks",
-"status": "Out",
-"date": "2026-12-17T18:14Z",
-"return": "2026-12-19",
-"type": "Knee",
-"note": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management."
 },
 {
 "name": "P.J. Washington",
@@ -192,28 +201,28 @@
 "note": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic."
 },
 {
-"name": "Rui Hachimura",
-"team": "Denver Nuggets",
-"status": "Out",
-"date": "2026-12-17T19:18Z",
-"return": "2026-12-19",
-"type": "Not Injury Related",
-"note": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
-},
-{
 "name": "Derrick Jones Jr.",
 "team": "Denver Nuggets",
-"status": "Out",
-"date": "2026-12-17T19:16Z",
+"status": "Day-To-Day",
+"date": "2026-12-18T04:44Z",
 "return": "2026-12-19",
 "type": "Not Injury Related",
 "note": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
 },
 {
+"name": "Rui Hachimura",
+"team": "Denver Nuggets",
+"status": "Day-To-Day",
+"date": "2026-12-18T04:44Z",
+"return": "2026-12-19",
+"type": "Not Injury Related",
+"note": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
+},
+{
 "name": "Kris Dunn",
 "team": "Denver Nuggets",
-"status": "Out",
-"date": "2026-12-17T19:13Z",
+"status": "Day-To-Day",
+"date": "2026-12-18T04:44Z",
 "return": "2026-12-19",
 "type": "Not Injury Related",
 "note": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
@@ -336,6 +345,15 @@
 "note": "Adams (back) is questionable for Friday's game against Memphis."
 },
 {
+"name": "Tyrese Haliburton",
+"team": "Indiana Pacers",
+"status": "Day-To-Day",
+"date": "2026-12-18T04:42Z",
+"return": "2026-12-20",
+"type": "Leg",
+"note": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star."
+},
+{
 "name": "Johnny Furphy",
 "team": "Indiana Pacers",
 "status": "Out",
@@ -343,15 +361,6 @@
 "return": "2026-12-20",
 "type": "Knee",
 "note": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland."
-},
-{
-"name": "Tyrese Haliburton",
-"team": "Indiana Pacers",
-"status": "Out",
-"date": "2026-12-17T18:20Z",
-"return": "2026-12-20",
-"type": "Leg",
-"note": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star."
 },
 {
 "name": "Quenton Jackson",
@@ -448,7 +457,7 @@
 "team": "Memphis Grizzlies",
 "status": "Day-To-Day",
 "date": "2026-12-15T15:22Z",
-"return": "2026-12-27",
+"return": "2026-12-19",
 "type": "Toe",
 "note": "Lovering will come off the bench in Tuesday's tilt with the 76ers."
 },
@@ -619,7 +628,7 @@
 "team": "New Orleans Pelicans",
 "status": "Day-To-Day",
 "date": "2026-12-16T17:28Z",
-"return": "2026-12-27",
+"return": "2026-12-20",
 "type": "Knee",
 "note": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday."
 },
@@ -743,8 +752,8 @@
 {
 "name": "Jabari Walker",
 "team": "Philadelphia 76ers",
-"status": "Out",
-"date": "2026-12-17T22:20Z",
+"status": "Day-To-Day",
+"date": "2026-12-18T04:18Z",
 "return": "2026-12-21",
 "type": "Illness",
 "note": "Walker (illness) is out Thursday against Dallas."
@@ -762,7 +771,7 @@
 "name": "Luke Kennard",
 "team": "Phoenix Suns",
 "status": "Out",
-"date": "2026-12-18T02:01Z",
+"date": "2026-12-18T04:44Z",
 "return": "2026-12-20",
 "type": "Back",
 "note": "Kennard (back) won't play in Friday's game against the Bucks."
