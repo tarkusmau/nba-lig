@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 20:01",
+ "updated": "2026-12-20 01:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -114,6 +114,7 @@
     "id": 5506,
     "nba": "CHI",
     "pos": "SG,SF",
+    "status": "Q",
     "draft": 10
    },
    {
@@ -130,7 +131,6 @@
     "id": 6171,
     "nba": "DEN",
     "pos": "SF,PF",
-    "status": "Q",
     "draft": 4
    },
    {
@@ -232,6 +232,7 @@
     "id": 6014,
     "nba": "LAL",
     "pos": "PG,SG",
+    "status": "O",
     "draft": 73
    },
    {
@@ -240,6 +241,7 @@
     "id": 10333,
     "nba": "TOR",
     "pos": "PG",
+    "status": "Q",
     "draft": 1
    },
    {
@@ -256,7 +258,6 @@
     "id": 10104,
     "nba": "CHA",
     "pos": "SF,PF",
-    "status": "Q",
     "draft": 32
    },
    {
@@ -479,7 +480,6 @@
     "id": 5747,
     "nba": "DEN",
     "pos": "SF,PF",
-    "status": "Q",
     "draft": "FA"
    },
    {
@@ -546,7 +546,6 @@
     "id": 4622,
     "nba": "POR",
     "pos": "PG,SG",
-    "status": "O",
     "draft": 2
    },
    {
@@ -798,7 +797,7 @@
     "id": 6515,
     "nba": "TOR",
     "pos": "SF,PF,C",
-    "status": "Q",
+    "status": "O",
     "draft": 58
    },
    {
@@ -816,7 +815,6 @@
     "id": 10445,
     "nba": "BKN",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": 3
    },
    {
@@ -845,6 +843,7 @@
     "id": 6433,
     "nba": "CHI",
     "pos": "PG,SG",
+    "status": "Q",
     "draft": 1
    },
    {
@@ -872,10 +871,10 @@
     "draft": 1
    },
    {
-    "name": "Trey Lyles",
+    "name": "Santi Aldama",
     "slot": "PF",
-    "id": 5472,
-    "nba": "MIN",
+    "id": 6572,
+    "nba": "DAL",
     "pos": "PF",
     "draft": "FA"
    },
@@ -901,6 +900,7 @@
     "id": 6402,
     "nba": "CHI",
     "pos": "PF,C",
+    "status": "D",
     "draft": 1
    },
    {
@@ -921,6 +921,14 @@
     "draft": 90
    },
    {
+    "name": "Trey Lyles",
+    "slot": "BN",
+    "id": 5472,
+    "nba": "MIN",
+    "pos": "PF",
+    "draft": "FA"
+   },
+   {
     "name": "VJ Edgecombe",
     "slot": "BN",
     "id": 10454,
@@ -929,30 +937,22 @@
     "draft": 13
    },
    {
-    "name": "Tyrese Haliburton",
-    "slot": "BN",
-    "id": 6404,
-    "nba": "IND",
-    "pos": "PG,SG",
-    "status": "O",
-    "draft": 51
-   },
-   {
-    "name": "Santi Aldama",
-    "slot": "BN",
-    "id": 6572,
-    "nba": "DAL",
-    "pos": "PF",
-    "draft": "FA"
-   },
-   {
     "name": "Draymond Green",
-    "slot": "IL",
+    "slot": "BN",
     "id": 5069,
     "nba": "GSW",
     "pos": "PF,C",
     "status": "Q",
     "draft": 1
+   },
+   {
+    "name": "Tyrese Haliburton",
+    "slot": "IL",
+    "id": 6404,
+    "nba": "IND",
+    "pos": "PG,SG",
+    "status": "O",
+    "draft": 51
    },
    {
     "name": "Alex Caruso",
@@ -1108,12 +1108,12 @@
   ],
   "Kyojins on Rumbling": [
    {
-    "name": "Trae Young",
+    "name": "Coby White",
     "slot": "PG",
-    "id": 6016,
-    "nba": "WAS",
-    "pos": "PG",
-    "draft": 37
+    "id": 6169,
+    "nba": "CHA",
+    "pos": "PG,SG",
+    "draft": 8
    },
    {
     "name": "Corey Kispert",
@@ -1148,12 +1148,12 @@
     "draft": "FA"
    },
    {
-    "name": "Zach LaVine",
+    "name": "Matas Buzelis",
     "slot": "F",
-    "id": 5324,
-    "nba": "SAC",
-    "pos": "PG,SG,SF",
-    "draft": 9
+    "id": 10265,
+    "nba": "CHI",
+    "pos": "SF,PF",
+    "draft": 23
    },
    {
     "name": "Onyeka Okongwu",
@@ -1172,12 +1172,12 @@
     "draft": 19
    },
    {
-    "name": "Matas Buzelis",
+    "name": "Zach LaVine",
     "slot": "Util",
-    "id": 10265,
-    "nba": "CHI",
-    "pos": "SF,PF",
-    "draft": 23
+    "id": 5324,
+    "nba": "SAC",
+    "pos": "PG,SG,SF",
+    "draft": 9
    },
    {
     "name": "Alperen Şengün",
@@ -1188,12 +1188,12 @@
     "draft": 45
    },
    {
-    "name": "Bennett Stirtz",
+    "name": "Trae Young",
     "slot": "BN",
-    "id": 10573,
-    "nba": "OKC",
+    "id": 6016,
+    "nba": "WAS",
     "pos": "PG",
-    "draft": "FA"
+    "draft": 37
    },
    {
     "name": "Allen Graves",
@@ -1210,14 +1210,6 @@
     "nba": "BOS",
     "pos": "PG",
     "draft": 12
-   },
-   {
-    "name": "Coby White",
-    "slot": "IL",
-    "id": 6169,
-    "nba": "CHA",
-    "pos": "PG,SG",
-    "draft": 8
    },
    {
     "name": "Franz Wagner",
@@ -1360,6 +1352,7 @@
     "id": 6548,
     "nba": "CHI",
     "pos": "PG,SG",
+    "status": "P",
     "draft": 42
    },
    {
@@ -1540,7 +1533,6 @@
     "id": 5636,
     "nba": "DEN",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1763,15 +1755,6 @@
     "draft": 12
    },
    {
-    "name": "Ajay Mitchell",
-    "slot": "SF",
-    "id": 10304,
-    "nba": "OKC",
-    "pos": "PG,SG,SF",
-    "status": "D",
-    "draft": 5
-   },
-   {
     "name": "Morez Johnson Jr.",
     "slot": "PF",
     "id": 10572,
@@ -1842,7 +1825,7 @@
     "id": 6551,
     "nba": "MIA",
     "pos": "PG",
-    "status": "Q",
+    "status": "P",
     "draft": 5
    },
    {
@@ -1874,12 +1857,12 @@
     "draft": 8
    },
    {
-    "name": "Reed Sheppard",
+    "name": "Walter Clayton Jr.",
     "slot": "SG",
-    "id": 10288,
-    "nba": "HOU",
+    "id": 10461,
+    "nba": "DAL",
     "pos": "PG,SG",
-    "draft": 4
+    "draft": "FA"
    },
    {
     "name": "N. Alexander-Walker",
@@ -1923,6 +1906,14 @@
     "draft": 21
    },
    {
+    "name": "Brook Lopez",
+    "slot": "C",
+    "id": 4472,
+    "nba": "LAC",
+    "pos": "C",
+    "draft": 1
+   },
+   {
     "name": "Grayson Allen",
     "slot": "Util",
     "id": 6032,
@@ -1939,6 +1930,14 @@
     "draft": 55
    },
    {
+    "name": "Reed Sheppard",
+    "slot": "BN",
+    "id": 10288,
+    "nba": "HOU",
+    "pos": "PG,SG",
+    "draft": 4
+   },
+   {
     "name": "Meleek Thomas",
     "slot": "BN",
     "id": 10617,
@@ -1947,12 +1946,13 @@
     "draft": "FA"
    },
    {
-    "name": "Brook Lopez",
+    "name": "Anthony Davis",
     "slot": "BN",
-    "id": 4472,
-    "nba": "LAC",
-    "pos": "C",
-    "draft": 1
+    "id": 5007,
+    "nba": "WAS",
+    "pos": "PF,C",
+    "status": "Q",
+    "draft": 30
    },
    {
     "name": "Kyrie Irving",
@@ -1962,15 +1962,6 @@
     "pos": "PG,SG",
     "status": "O",
     "draft": 28
-   },
-   {
-    "name": "Anthony Davis",
-    "slot": "IL",
-    "id": 5007,
-    "nba": "WAS",
-    "pos": "PF,C",
-    "status": "Q",
-    "draft": 30
    }
   ],
   "Yukatel Metin Akdülger": [

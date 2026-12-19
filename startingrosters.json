@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 20:01",
+ "updated": "2026-12-20 01:01",
  "note": "Yahoo tarihleri (ABD saati)",
  "days": {
   "2026-12-19": {
@@ -29,7 +29,8 @@
      "name": "Norman Powell",
      "nba": "CHI",
      "pos": "SG,SF",
-     "game": "@ DAL 8:00 pm"
+     "game": "@ DAL 8:00 pm",
+     "status": "Q"
     },
     {
      "slot": "PF",
@@ -43,8 +44,7 @@
      "name": "Rui Hachimura",
      "nba": "DEN",
      "pos": "SF,PF",
-     "game": "vs LAL 9:00 pm",
-     "status": "Q"
+     "game": "vs LAL 9:00 pm"
     },
     {
      "slot": "C",
@@ -125,13 +125,15 @@
      "name": "Luka Dončić",
      "nba": "LAL",
      "pos": "PG,SG",
-     "game": "@ DEN 9:00 pm"
+     "game": "@ DEN 9:00 pm",
+     "status": "O"
     },
     {
      "slot": "G",
      "name": "Jamal Shead",
      "nba": "TOR",
-     "pos": "PG"
+     "pos": "PG",
+     "status": "Q"
     },
     {
      "slot": "SF",
@@ -144,8 +146,7 @@
      "name": "Brandon Miller",
      "nba": "CHA",
      "pos": "SF,PF",
-     "game": "vs POR 6:00 pm",
-     "status": "Q"
+     "game": "vs POR 6:00 pm"
     },
     {
      "slot": "F",
@@ -317,8 +318,7 @@
      "name": "Derrick Jones Jr.",
      "nba": "DEN",
      "pos": "SF,PF",
-     "game": "vs LAL 9:00 pm",
-     "status": "Q"
+     "game": "vs LAL 9:00 pm"
     },
     {
      "slot": "C",
@@ -370,8 +370,7 @@
      "name": "Jrue Holiday",
      "nba": "POR",
      "pos": "PG,SG",
-     "game": "@ CHA 6:00 pm",
-     "status": "O"
+     "game": "@ CHA 6:00 pm"
     },
     {
      "slot": "IL",
@@ -567,7 +566,7 @@
      "name": "Scottie Barnes",
      "nba": "TOR",
      "pos": "SF,PF,C",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "BN",
@@ -580,8 +579,7 @@
      "slot": "IL",
      "name": "Egor Dëmin",
      "nba": "BKN",
-     "pos": "PG,SG",
-     "status": "Q"
+     "pos": "PG,SG"
     },
     {
      "slot": "IL",
@@ -604,7 +602,8 @@
      "name": "Tre Jones",
      "nba": "CHI",
      "pos": "PG,SG",
-     "game": "@ DAL 8:00 pm"
+     "game": "@ DAL 8:00 pm",
+     "status": "Q"
     },
     {
      "slot": "SG",
@@ -628,9 +627,10 @@
     },
     {
      "slot": "PF",
-     "name": "Trey Lyles",
-     "nba": "MIN",
-     "pos": "PF"
+     "name": "Santi Aldama",
+     "nba": "DAL",
+     "pos": "PF",
+     "game": "vs CHI 8:00 pm"
     },
     {
      "slot": "F",
@@ -649,7 +649,8 @@
      "name": "Jalen Smith",
      "nba": "CHI",
      "pos": "PF,C",
-     "game": "@ DAL 8:00 pm"
+     "game": "@ DAL 8:00 pm",
+     "status": "D"
     },
     {
      "slot": "Util",
@@ -666,30 +667,29 @@
     },
     {
      "slot": "BN",
+     "name": "Trey Lyles",
+     "nba": "MIN",
+     "pos": "PF"
+    },
+    {
+     "slot": "BN",
      "name": "VJ Edgecombe",
      "nba": "PHI",
      "pos": "PG,SG"
     },
     {
      "slot": "BN",
-     "name": "Tyrese Haliburton",
-     "nba": "IND",
-     "pos": "PG,SG",
-     "status": "O"
-    },
-    {
-     "slot": "BN",
-     "name": "Santi Aldama",
-     "nba": "DAL",
-     "pos": "PF",
-     "game": "vs CHI 8:00 pm"
-    },
-    {
-     "slot": "IL",
      "name": "Draymond Green",
      "nba": "GSW",
      "pos": "PF,C",
      "status": "Q"
+    },
+    {
+     "slot": "IL",
+     "name": "Tyrese Haliburton",
+     "nba": "IND",
+     "pos": "PG,SG",
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -816,9 +816,10 @@
    "Kyojins on Rumbling": [
     {
      "slot": "PG",
-     "name": "Trae Young",
-     "nba": "WAS",
-     "pos": "PG"
+     "name": "Coby White",
+     "nba": "CHA",
+     "pos": "PG,SG",
+     "game": "vs POR 6:00 pm"
     },
     {
      "slot": "SG",
@@ -850,9 +851,10 @@
     },
     {
      "slot": "F",
-     "name": "Zach LaVine",
-     "nba": "SAC",
-     "pos": "PG,SG,SF"
+     "name": "Matas Buzelis",
+     "nba": "CHI",
+     "pos": "SF,PF",
+     "game": "@ DAL 8:00 pm"
     },
     {
      "slot": "C",
@@ -869,10 +871,9 @@
     },
     {
      "slot": "Util",
-     "name": "Matas Buzelis",
-     "nba": "CHI",
-     "pos": "SF,PF",
-     "game": "@ DAL 8:00 pm"
+     "name": "Zach LaVine",
+     "nba": "SAC",
+     "pos": "PG,SG,SF"
     },
     {
      "slot": "Util",
@@ -882,8 +883,8 @@
     },
     {
      "slot": "BN",
-     "name": "Bennett Stirtz",
-     "nba": "OKC",
+     "name": "Trae Young",
+     "nba": "WAS",
      "pos": "PG"
     },
     {
@@ -897,13 +898,6 @@
      "name": "Payton Pritchard",
      "nba": "BOS",
      "pos": "PG"
-    },
-    {
-     "slot": "IL",
-     "name": "Coby White",
-     "nba": "CHA",
-     "pos": "PG,SG",
-     "game": "vs POR 6:00 pm"
     },
     {
      "slot": "IL",
@@ -1019,7 +1013,8 @@
      "name": "Josh Giddey",
      "nba": "CHI",
      "pos": "PG,SG",
-     "game": "@ DAL 8:00 pm"
+     "game": "@ DAL 8:00 pm",
+     "status": "P"
     },
     {
      "slot": "SG",
@@ -1161,8 +1156,7 @@
      "name": "Kris Dunn",
      "nba": "DEN",
      "pos": "PG,SG",
-     "game": "vs LAL 9:00 pm",
-     "status": "Q"
+     "game": "vs LAL 9:00 pm"
     },
     {
      "slot": "Util",
@@ -1345,13 +1339,6 @@
      "game": "@ CHA 6:00 pm"
     },
     {
-     "slot": "SF",
-     "name": "Ajay Mitchell",
-     "nba": "OKC",
-     "pos": "PG,SG,SF",
-     "status": "D"
-    },
-    {
      "slot": "PF",
      "name": "Morez Johnson Jr.",
      "nba": "DAL",
@@ -1406,7 +1393,7 @@
      "name": "Davion Mitchell",
      "nba": "MIA",
      "pos": "PG",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "IL",
@@ -1433,9 +1420,10 @@
     },
     {
      "slot": "SG",
-     "name": "Reed Sheppard",
-     "nba": "HOU",
-     "pos": "PG,SG"
+     "name": "Walter Clayton Jr.",
+     "nba": "DAL",
+     "pos": "PG,SG",
+     "game": "vs CHI 8:00 pm"
     },
     {
      "slot": "G",
@@ -1471,6 +1459,12 @@
      "pos": "C"
     },
     {
+     "slot": "C",
+     "name": "Brook Lopez",
+     "nba": "LAC",
+     "pos": "C"
+    },
+    {
      "slot": "Util",
      "name": "Grayson Allen",
      "nba": "CHA",
@@ -1486,15 +1480,22 @@
     },
     {
      "slot": "BN",
+     "name": "Reed Sheppard",
+     "nba": "HOU",
+     "pos": "PG,SG"
+    },
+    {
+     "slot": "BN",
      "name": "Meleek Thomas",
      "nba": "CLE",
      "pos": "SG"
     },
     {
      "slot": "BN",
-     "name": "Brook Lopez",
-     "nba": "LAC",
-     "pos": "C"
+     "name": "Anthony Davis",
+     "nba": "WAS",
+     "pos": "PF,C",
+     "status": "Q"
     },
     {
      "slot": "IL",
@@ -1503,13 +1504,6 @@
      "pos": "PG,SG",
      "game": "vs CHI 8:00 pm",
      "status": "O"
-    },
-    {
-     "slot": "IL",
-     "name": "Anthony Davis",
-     "nba": "WAS",
-     "pos": "PF,C",
-     "status": "Q"
     }
    ],
    "Yukatel Metin Akdülger": [
@@ -1658,8 +1652,7 @@
      "slot": "F",
      "name": "Rui Hachimura",
      "nba": "DEN",
-     "pos": "SF,PF",
-     "status": "Q"
+     "pos": "SF,PF"
     },
     {
      "slot": "C",
@@ -1692,7 +1685,8 @@
      "slot": "BN",
      "name": "Norman Powell",
      "nba": "CHI",
-     "pos": "SG,SF"
+     "pos": "SG,SF",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -1750,7 +1744,8 @@
      "name": "Jamal Shead",
      "nba": "TOR",
      "pos": "PG",
-     "game": "vs HOU 3:30 pm"
+     "game": "vs HOU 3:30 pm",
+     "status": "Q"
     },
     {
      "slot": "SF",
@@ -1806,14 +1801,14 @@
      "slot": "BN",
      "name": "Luka Dončić",
      "nba": "LAL",
-     "pos": "PG,SG"
+     "pos": "PG,SG",
+     "status": "O"
     },
     {
      "slot": "BN",
      "name": "Brandon Miller",
      "nba": "CHA",
-     "pos": "SF,PF",
-     "status": "Q"
+     "pos": "SF,PF"
     },
     {
      "slot": "BN",
@@ -1950,8 +1945,7 @@
      "slot": "F",
      "name": "Derrick Jones Jr.",
      "nba": "DEN",
-     "pos": "SF,PF",
-     "status": "Q"
+     "pos": "SF,PF"
     },
     {
      "slot": "C",
@@ -2006,8 +2000,7 @@
      "slot": "IL",
      "name": "Jrue Holiday",
      "nba": "POR",
-     "pos": "PG,SG",
-     "status": "O"
+     "pos": "PG,SG"
     },
     {
      "slot": "IL",
@@ -2221,7 +2214,7 @@
      "nba": "TOR",
      "pos": "SF,PF,C",
      "game": "vs HOU 3:30 pm",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "BN",
@@ -2236,8 +2229,7 @@
      "name": "Egor Dëmin",
      "nba": "BKN",
      "pos": "PG,SG",
-     "game": "vs WAS 3:00 pm",
-     "status": "Q"
+     "game": "vs WAS 3:00 pm"
     },
     {
      "slot": "IL",
@@ -2261,7 +2253,8 @@
      "slot": "PG",
      "name": "Tre Jones",
      "nba": "CHI",
-     "pos": "PG,SG"
+     "pos": "PG,SG",
+     "status": "Q"
     },
     {
      "slot": "SG",
@@ -2284,8 +2277,8 @@
     },
     {
      "slot": "PF",
-     "name": "Trey Lyles",
-     "nba": "MIN",
+     "name": "Santi Aldama",
+     "nba": "DAL",
      "pos": "PF"
     },
     {
@@ -2306,7 +2299,8 @@
      "slot": "C",
      "name": "Jalen Smith",
      "nba": "CHI",
-     "pos": "PF,C"
+     "pos": "PF,C",
+     "status": "D"
     },
     {
      "slot": "Util",
@@ -2325,31 +2319,31 @@
     },
     {
      "slot": "BN",
+     "name": "Trey Lyles",
+     "nba": "MIN",
+     "pos": "PF"
+    },
+    {
+     "slot": "BN",
      "name": "VJ Edgecombe",
      "nba": "PHI",
      "pos": "PG,SG"
     },
     {
      "slot": "BN",
-     "name": "Tyrese Haliburton",
-     "nba": "IND",
-     "pos": "PG,SG",
-     "game": "@ LAC 10:00 pm",
-     "status": "O"
-    },
-    {
-     "slot": "BN",
-     "name": "Santi Aldama",
-     "nba": "DAL",
-     "pos": "PF"
-    },
-    {
-     "slot": "IL",
      "name": "Draymond Green",
      "nba": "GSW",
      "pos": "PF,C",
      "game": "@ MIL 8:00 pm",
      "status": "Q"
+    },
+    {
+     "slot": "IL",
+     "name": "Tyrese Haliburton",
+     "nba": "IND",
+     "pos": "PG,SG",
+     "game": "@ LAC 10:00 pm",
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -2496,10 +2490,10 @@
     },
     {
      "slot": "G",
-     "name": "Bennett Stirtz",
-     "nba": "OKC",
+     "name": "Payton Pritchard",
+     "nba": "BOS",
      "pos": "PG",
-     "game": "@ ATL 7:00 pm"
+     "game": "vs DET 8:00 pm"
     },
     {
      "slot": "SF",
@@ -2537,23 +2531,22 @@
     },
     {
      "slot": "Util",
+     "name": "Matas Buzelis",
+     "nba": "CHI",
+     "pos": "SF,PF"
+    },
+    {
+     "slot": "Util",
      "name": "Alperen Şengün",
      "nba": "HOU",
      "pos": "PF,C",
      "game": "@ TOR 3:30 pm"
     },
     {
-     "slot": "Util",
-     "name": "Payton Pritchard",
-     "nba": "BOS",
-     "pos": "PG",
-     "game": "vs DET 8:00 pm"
-    },
-    {
      "slot": "BN",
-     "name": "Matas Buzelis",
-     "nba": "CHI",
-     "pos": "SF,PF"
+     "name": "Coby White",
+     "nba": "CHA",
+     "pos": "PG,SG"
     },
     {
      "slot": "BN",
@@ -2566,12 +2559,6 @@
      "name": "Zaccharie Risacher",
      "nba": "DAL",
      "pos": "SF,PF"
-    },
-    {
-     "slot": "IL",
-     "name": "Coby White",
-     "nba": "CHA",
-     "pos": "PG,SG"
     },
     {
      "slot": "IL",
@@ -2687,7 +2674,8 @@
      "slot": "PG",
      "name": "Josh Giddey",
      "nba": "CHI",
-     "pos": "PG,SG"
+     "pos": "PG,SG",
+     "status": "P"
     },
     {
      "slot": "SG",
@@ -2840,8 +2828,7 @@
      "slot": "Util",
      "name": "Kris Dunn",
      "nba": "DEN",
-     "pos": "PG,SG",
-     "status": "Q"
+     "pos": "PG,SG"
     },
     {
      "slot": "Util",
@@ -3025,14 +3012,6 @@
      "pos": "PG"
     },
     {
-     "slot": "SF",
-     "name": "Ajay Mitchell",
-     "nba": "OKC",
-     "pos": "PG,SG,SF",
-     "game": "@ ATL 7:00 pm",
-     "status": "D"
-    },
-    {
      "slot": "PF",
      "name": "Morez Johnson Jr.",
      "nba": "DAL",
@@ -3093,7 +3072,7 @@
      "nba": "MIA",
      "pos": "PG",
      "game": "vs SAC 6:00 pm",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "IL",
@@ -3120,10 +3099,9 @@
     },
     {
      "slot": "SG",
-     "name": "Reed Sheppard",
-     "nba": "HOU",
-     "pos": "PG,SG",
-     "game": "@ TOR 3:30 pm"
+     "name": "Walter Clayton Jr.",
+     "nba": "DAL",
+     "pos": "PG,SG"
     },
     {
      "slot": "G",
@@ -3160,6 +3138,13 @@
      "game": "vs UTA 6:00 pm"
     },
     {
+     "slot": "C",
+     "name": "Brook Lopez",
+     "nba": "LAC",
+     "pos": "C",
+     "game": "vs IND 10:00 pm"
+    },
+    {
      "slot": "Util",
      "name": "Grayson Allen",
      "nba": "CHA",
@@ -3173,6 +3158,13 @@
     },
     {
      "slot": "BN",
+     "name": "Reed Sheppard",
+     "nba": "HOU",
+     "pos": "PG,SG",
+     "game": "@ TOR 3:30 pm"
+    },
+    {
+     "slot": "BN",
      "name": "Meleek Thomas",
      "nba": "CLE",
      "pos": "SG",
@@ -3180,10 +3172,11 @@
     },
     {
      "slot": "BN",
-     "name": "Brook Lopez",
-     "nba": "LAC",
-     "pos": "C",
-     "game": "vs IND 10:00 pm"
+     "name": "Anthony Davis",
+     "nba": "WAS",
+     "pos": "PF,C",
+     "game": "@ BKN 3:00 pm",
+     "status": "Q"
     },
     {
      "slot": "IL",
@@ -3191,14 +3184,6 @@
      "nba": "DAL",
      "pos": "PG,SG",
      "status": "O"
-    },
-    {
-     "slot": "IL",
-     "name": "Anthony Davis",
-     "nba": "WAS",
-     "pos": "PF,C",
-     "game": "@ BKN 3:00 pm",
-     "status": "Q"
     }
    ],
    "Yukatel Metin Akdülger": [
@@ -3339,7 +3324,8 @@
      "name": "Norman Powell",
      "nba": "CHI",
      "pos": "SG,SF",
-     "game": "@ MIA 7:30 pm"
+     "game": "@ MIA 7:30 pm",
+     "status": "Q"
     },
     {
      "slot": "SF",
@@ -3360,8 +3346,7 @@
      "name": "Rui Hachimura",
      "nba": "DEN",
      "pos": "SF,PF",
-     "game": "@ LAC 10:30 pm",
-     "status": "Q"
+     "game": "@ LAC 10:30 pm"
     },
     {
      "slot": "C",
@@ -3438,7 +3423,8 @@
      "name": "Luka Dončić",
      "nba": "LAL",
      "pos": "PG,SG",
-     "game": "vs IND 10:00 pm"
+     "game": "vs IND 10:00 pm",
+     "status": "O"
     },
     {
      "slot": "SG",
@@ -3451,7 +3437,8 @@
      "slot": "G",
      "name": "Jamal Shead",
      "nba": "TOR",
-     "pos": "PG"
+     "pos": "PG",
+     "status": "Q"
     },
     {
      "slot": "SF",
@@ -3501,8 +3488,7 @@
      "name": "Brandon Miller",
      "nba": "CHA",
      "pos": "SF,PF",
-     "game": "vs PHI 7:00 pm",
-     "status": "Q"
+     "game": "vs PHI 7:00 pm"
     },
     {
      "slot": "BN",
@@ -3652,8 +3638,7 @@
      "name": "Derrick Jones Jr.",
      "nba": "DEN",
      "pos": "SF,PF",
-     "game": "@ LAC 10:30 pm",
-     "status": "Q"
+     "game": "@ LAC 10:30 pm"
     },
     {
      "slot": "C",
@@ -3709,8 +3694,7 @@
      "name": "Jrue Holiday",
      "nba": "POR",
      "pos": "PG,SG",
-     "game": "@ BKN 7:30 pm",
-     "status": "O"
+     "game": "@ BKN 7:30 pm"
     },
     {
      "slot": "IL",
@@ -3920,7 +3904,7 @@
      "name": "Scottie Barnes",
      "nba": "TOR",
      "pos": "SF,PF,C",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "BN",
@@ -3934,8 +3918,7 @@
      "name": "Egor Dëmin",
      "nba": "BKN",
      "pos": "PG,SG",
-     "game": "vs POR 7:30 pm",
-     "status": "Q"
+     "game": "vs POR 7:30 pm"
     },
     {
      "slot": "IL",
@@ -3960,7 +3943,8 @@
      "name": "Tre Jones",
      "nba": "CHI",
      "pos": "PG,SG",
-     "game": "@ MIA 7:30 pm"
+     "game": "@ MIA 7:30 pm",
+     "status": "Q"
     },
     {
      "slot": "SG",
@@ -3984,10 +3968,9 @@
     },
     {
      "slot": "PF",
-     "name": "Trey Lyles",
-     "nba": "MIN",
-     "pos": "PF",
-     "game": "vs PHX 8:00 pm"
+     "name": "Santi Aldama",
+     "nba": "DAL",
+     "pos": "PF"
     },
     {
      "slot": "F",
@@ -4008,7 +3991,8 @@
      "name": "Jalen Smith",
      "nba": "CHI",
      "pos": "PF,C",
-     "game": "@ MIA 7:30 pm"
+     "game": "@ MIA 7:30 pm",
+     "status": "D"
     },
     {
      "slot": "Util",
@@ -4026,6 +4010,13 @@
     },
     {
      "slot": "BN",
+     "name": "Trey Lyles",
+     "nba": "MIN",
+     "pos": "PF",
+     "game": "vs PHX 8:00 pm"
+    },
+    {
+     "slot": "BN",
      "name": "VJ Edgecombe",
      "nba": "PHI",
      "pos": "PG,SG",
@@ -4033,24 +4024,18 @@
     },
     {
      "slot": "BN",
+     "name": "Draymond Green",
+     "nba": "GSW",
+     "pos": "PF,C",
+     "status": "Q"
+    },
+    {
+     "slot": "IL",
      "name": "Tyrese Haliburton",
      "nba": "IND",
      "pos": "PG,SG",
      "game": "@ LAL 10:00 pm",
      "status": "O"
-    },
-    {
-     "slot": "BN",
-     "name": "Santi Aldama",
-     "nba": "DAL",
-     "pos": "PF"
-    },
-    {
-     "slot": "IL",
-     "name": "Draymond Green",
-     "nba": "GSW",
-     "pos": "PF,C",
-     "status": "Q"
     },
     {
      "slot": "IL",
@@ -4182,9 +4167,10 @@
    "Kyojins on Rumbling": [
     {
      "slot": "PG",
-     "name": "Trae Young",
-     "nba": "WAS",
-     "pos": "PG"
+     "name": "Coby White",
+     "nba": "CHA",
+     "pos": "PG,SG",
+     "game": "vs PHI 7:00 pm"
     },
     {
      "slot": "SG",
@@ -4194,8 +4180,8 @@
     },
     {
      "slot": "G",
-     "name": "Bennett Stirtz",
-     "nba": "OKC",
+     "name": "Payton Pritchard",
+     "nba": "BOS",
      "pos": "PG"
     },
     {
@@ -4221,14 +4207,14 @@
     },
     {
      "slot": "C",
-     "name": "Alex Sarr",
-     "nba": "WAS",
+     "name": "Onyeka Okongwu",
+     "nba": "ATL",
      "pos": "C"
     },
     {
      "slot": "C",
-     "name": "Onyeka Okongwu",
-     "nba": "ATL",
+     "name": "Alex Sarr",
+     "nba": "WAS",
      "pos": "C"
     },
     {
@@ -4246,6 +4232,12 @@
     },
     {
      "slot": "BN",
+     "name": "Trae Young",
+     "nba": "WAS",
+     "pos": "PG"
+    },
+    {
+     "slot": "BN",
      "name": "Allen Graves",
      "nba": "TOR",
      "pos": "PF"
@@ -4255,19 +4247,6 @@
      "name": "Zaccharie Risacher",
      "nba": "DAL",
      "pos": "SF,PF"
-    },
-    {
-     "slot": "BN",
-     "name": "Payton Pritchard",
-     "nba": "BOS",
-     "pos": "PG"
-    },
-    {
-     "slot": "IL",
-     "name": "Coby White",
-     "nba": "CHA",
-     "pos": "PG,SG",
-     "game": "vs PHI 7:00 pm"
     },
     {
      "slot": "IL",
@@ -4391,7 +4370,8 @@
      "name": "Josh Giddey",
      "nba": "CHI",
      "pos": "PG,SG",
-     "game": "@ MIA 7:30 pm"
+     "game": "@ MIA 7:30 pm",
+     "status": "P"
     },
     {
      "slot": "SG",
@@ -4541,8 +4521,7 @@
      "name": "Kris Dunn",
      "nba": "DEN",
      "pos": "PG,SG",
-     "game": "@ LAC 10:30 pm",
-     "status": "Q"
+     "game": "@ LAC 10:30 pm"
     },
     {
      "slot": "Util",
@@ -4604,15 +4583,17 @@
     },
     {
      "slot": "SG",
-     "name": "Duncan Robinson",
-     "nba": "DET",
-     "pos": "SG,SF"
+     "name": "Deni Avdija",
+     "nba": "POR",
+     "pos": "SG,SF,PF",
+     "game": "@ BKN 7:30 pm"
     },
     {
      "slot": "G",
-     "name": "Ja'Kobe Walter",
-     "nba": "TOR",
-     "pos": "PG,SG"
+     "name": "Anthony Black",
+     "nba": "ORL",
+     "pos": "PG,SG,SF",
+     "game": "vs SAC 7:00 pm"
     },
     {
      "slot": "SF",
@@ -4638,16 +4619,17 @@
     },
     {
      "slot": "C",
-     "name": "Jock Landale",
-     "nba": "ATL",
-     "pos": "C"
-    },
-    {
-     "slot": "C",
      "name": "Pascal Siakam",
      "nba": "IND",
      "pos": "PF,C",
      "game": "@ LAL 10:00 pm"
+    },
+    {
+     "slot": "C",
+     "name": "Naz Reid",
+     "nba": "CHA",
+     "pos": "PF,C",
+     "game": "vs PHI 7:00 pm"
     },
     {
      "slot": "Util",
@@ -4665,24 +4647,21 @@
     },
     {
      "slot": "BN",
-     "name": "Deni Avdija",
-     "nba": "POR",
-     "pos": "SG,SF,PF",
-     "game": "@ BKN 7:30 pm"
+     "name": "Duncan Robinson",
+     "nba": "DET",
+     "pos": "SG,SF"
     },
     {
      "slot": "BN",
-     "name": "Anthony Black",
-     "nba": "ORL",
-     "pos": "PG,SG,SF",
-     "game": "vs SAC 7:00 pm"
+     "name": "Ja'Kobe Walter",
+     "nba": "TOR",
+     "pos": "PG,SG"
     },
     {
      "slot": "BN",
-     "name": "Naz Reid",
-     "nba": "CHA",
-     "pos": "PF,C",
-     "game": "vs PHI 7:00 pm"
+     "name": "Jock Landale",
+     "nba": "ATL",
+     "pos": "C"
     },
     {
      "slot": "IL",
@@ -4729,13 +4708,6 @@
      "nba": "POR",
      "pos": "PG",
      "game": "@ BKN 7:30 pm"
-    },
-    {
-     "slot": "SF",
-     "name": "Ajay Mitchell",
-     "nba": "OKC",
-     "pos": "PG,SG,SF",
-     "status": "D"
     },
     {
      "slot": "PF",
@@ -4797,7 +4769,7 @@
      "nba": "MIA",
      "pos": "PG",
      "game": "vs CHI 7:30 pm",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "IL",
@@ -4824,8 +4796,8 @@
     },
     {
      "slot": "SG",
-     "name": "Reed Sheppard",
-     "nba": "HOU",
+     "name": "Walter Clayton Jr.",
+     "nba": "DAL",
      "pos": "PG,SG"
     },
     {
@@ -4863,6 +4835,13 @@
      "game": "vs NYK 7:00 pm"
     },
     {
+     "slot": "C",
+     "name": "Brook Lopez",
+     "nba": "LAC",
+     "pos": "C",
+     "game": "vs DEN 10:30 pm"
+    },
+    {
      "slot": "Util",
      "name": "Grayson Allen",
      "nba": "CHA",
@@ -4877,6 +4856,12 @@
     },
     {
      "slot": "BN",
+     "name": "Reed Sheppard",
+     "nba": "HOU",
+     "pos": "PG,SG"
+    },
+    {
+     "slot": "BN",
      "name": "Meleek Thomas",
      "nba": "CLE",
      "pos": "SG",
@@ -4884,10 +4869,10 @@
     },
     {
      "slot": "BN",
-     "name": "Brook Lopez",
-     "nba": "LAC",
-     "pos": "C",
-     "game": "vs DEN 10:30 pm"
+     "name": "Anthony Davis",
+     "nba": "WAS",
+     "pos": "PF,C",
+     "status": "Q"
     },
     {
      "slot": "IL",
@@ -4895,13 +4880,6 @@
      "nba": "DAL",
      "pos": "PG,SG",
      "status": "O"
-    },
-    {
-     "slot": "IL",
-     "name": "Anthony Davis",
-     "nba": "WAS",
-     "pos": "PF,C",
-     "status": "Q"
     }
    ],
    "Yukatel Metin Akdülger": [
@@ -5033,7 +5011,8 @@
      "slot": "G",
      "name": "Norman Powell",
      "nba": "CHI",
-     "pos": "SG,SF"
+     "pos": "SG,SF",
+     "status": "Q"
     },
     {
      "slot": "SF",
@@ -5052,8 +5031,7 @@
      "slot": "F",
      "name": "Rui Hachimura",
      "nba": "DEN",
-     "pos": "SF,PF",
-     "status": "Q"
+     "pos": "SF,PF"
     },
     {
      "slot": "C",
@@ -5126,7 +5104,8 @@
      "slot": "PG",
      "name": "Luka Dončić",
      "nba": "LAL",
-     "pos": "PG,SG"
+     "pos": "PG,SG",
+     "status": "O"
     },
     {
      "slot": "SG",
@@ -5139,7 +5118,8 @@
      "name": "Jamal Shead",
      "nba": "TOR",
      "pos": "PG",
-     "game": "@ WAS 7:00 pm"
+     "game": "@ WAS 7:00 pm",
+     "status": "Q"
     },
     {
      "slot": "SF",
@@ -5183,8 +5163,7 @@
      "slot": "Util",
      "name": "Brandon Miller",
      "nba": "CHA",
-     "pos": "SF,PF",
-     "status": "Q"
+     "pos": "SF,PF"
     },
     {
      "slot": "BN",
@@ -5324,8 +5303,7 @@
      "slot": "F",
      "name": "Derrick Jones Jr.",
      "nba": "DEN",
-     "pos": "SF,PF",
-     "status": "Q"
+     "pos": "SF,PF"
     },
     {
      "slot": "C",
@@ -5376,8 +5354,7 @@
      "slot": "IL",
      "name": "Jrue Holiday",
      "nba": "POR",
-     "pos": "PG,SG",
-     "status": "O"
+     "pos": "PG,SG"
     },
     {
      "slot": "IL",
@@ -5575,7 +5552,7 @@
      "nba": "TOR",
      "pos": "SF,PF,C",
      "game": "@ WAS 7:00 pm",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "BN",
@@ -5589,8 +5566,7 @@
      "slot": "IL",
      "name": "Egor Dëmin",
      "nba": "BKN",
-     "pos": "PG,SG",
-     "status": "Q"
+     "pos": "PG,SG"
     },
     {
      "slot": "IL",
@@ -5612,7 +5588,8 @@
      "slot": "PG",
      "name": "Tre Jones",
      "nba": "CHI",
-     "pos": "PG,SG"
+     "pos": "PG,SG",
+     "status": "Q"
     },
     {
      "slot": "SG",
@@ -5634,9 +5611,10 @@
     },
     {
      "slot": "PF",
-     "name": "Trey Lyles",
-     "nba": "MIN",
-     "pos": "PF"
+     "name": "Santi Aldama",
+     "nba": "DAL",
+     "pos": "PF",
+     "game": "@ GSW 10:30 pm"
     },
     {
      "slot": "F",
@@ -5654,7 +5632,8 @@
      "slot": "C",
      "name": "Jalen Smith",
      "nba": "CHI",
-     "pos": "PF,C"
+     "pos": "PF,C",
+     "status": "D"
     },
     {
      "slot": "Util",
@@ -5672,31 +5651,30 @@
     },
     {
      "slot": "BN",
+     "name": "Trey Lyles",
+     "nba": "MIN",
+     "pos": "PF"
+    },
+    {
+     "slot": "BN",
      "name": "VJ Edgecombe",
      "nba": "PHI",
      "pos": "PG,SG"
     },
     {
      "slot": "BN",
-     "name": "Tyrese Haliburton",
-     "nba": "IND",
-     "pos": "PG,SG",
-     "status": "O"
-    },
-    {
-     "slot": "BN",
-     "name": "Santi Aldama",
-     "nba": "DAL",
-     "pos": "PF",
-     "game": "@ GSW 10:30 pm"
-    },
-    {
-     "slot": "IL",
      "name": "Draymond Green",
      "nba": "GSW",
      "pos": "PF,C",
      "game": "vs DAL 10:30 pm",
      "status": "Q"
+    },
+    {
+     "slot": "IL",
+     "name": "Tyrese Haliburton",
+     "nba": "IND",
+     "pos": "PG,SG",
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -5835,10 +5813,9 @@
     },
     {
      "slot": "G",
-     "name": "Bennett Stirtz",
-     "nba": "OKC",
-     "pos": "PG",
-     "game": "vs DET 8:00 pm"
+     "name": "Payton Pritchard",
+     "nba": "BOS",
+     "pos": "PG"
     },
     {
      "slot": "SF",
@@ -5862,16 +5839,16 @@
     },
     {
      "slot": "C",
+     "name": "Onyeka Okongwu",
+     "nba": "ATL",
+     "pos": "C"
+    },
+    {
+     "slot": "C",
      "name": "Alex Sarr",
      "nba": "WAS",
      "pos": "C",
      "game": "vs TOR 7:00 pm"
-    },
-    {
-     "slot": "C",
-     "name": "Onyeka Okongwu",
-     "nba": "ATL",
-     "pos": "C"
     },
     {
      "slot": "Util",
@@ -5887,6 +5864,12 @@
     },
     {
      "slot": "BN",
+     "name": "Coby White",
+     "nba": "CHA",
+     "pos": "PG,SG"
+    },
+    {
+     "slot": "BN",
      "name": "Jayson Kent",
      "nba": "POR",
      "pos": "SF"
@@ -5896,18 +5879,6 @@
      "name": "Christian Braun",
      "nba": "DEN",
      "pos": "SG,SF,PF"
-    },
-    {
-     "slot": "BN",
-     "name": "Payton Pritchard",
-     "nba": "BOS",
-     "pos": "PG"
-    },
-    {
-     "slot": "IL",
-     "name": "Coby White",
-     "nba": "CHA",
-     "pos": "PG,SG"
     },
     {
      "slot": "IL",
@@ -6017,7 +5988,8 @@
      "slot": "PG",
      "name": "Josh Giddey",
      "nba": "CHI",
-     "pos": "PG,SG"
+     "pos": "PG,SG",
+     "status": "P"
     },
     {
      "slot": "SG",
@@ -6158,8 +6130,7 @@
      "slot": "Util",
      "name": "Kris Dunn",
      "nba": "DEN",
-     "pos": "PG,SG",
-     "status": "Q"
+     "pos": "PG,SG"
     },
     {
      "slot": "Util",
@@ -6211,29 +6182,29 @@
    "Splash Brothers": [
     {
      "slot": "PG",
-     "name": "Christian Anderson Jr.",
-     "nba": "CHA",
-     "pos": "PG"
-    },
-    {
-     "slot": "SG",
-     "name": "Duncan Robinson",
-     "nba": "DET",
-     "pos": "SG,SF",
-     "game": "@ OKC 8:00 pm"
-    },
-    {
-     "slot": "G",
      "name": "Ja'Kobe Walter",
      "nba": "TOR",
      "pos": "PG,SG",
      "game": "@ WAS 7:00 pm"
     },
     {
+     "slot": "SG",
+     "name": "Deni Avdija",
+     "nba": "POR",
+     "pos": "SG,SF,PF"
+    },
+    {
+     "slot": "G",
+     "name": "Anthony Black",
+     "nba": "ORL",
+     "pos": "PG,SG,SF"
+    },
+    {
      "slot": "SF",
-     "name": "Jake LaRavia",
-     "nba": "LAL",
-     "pos": "SF,PF"
+     "name": "Duncan Robinson",
+     "nba": "DET",
+     "pos": "SG,SF",
+     "game": "@ OKC 8:00 pm"
     },
     {
      "slot": "PF",
@@ -6250,14 +6221,14 @@
     },
     {
      "slot": "C",
-     "name": "Jock Landale",
-     "nba": "ATL",
-     "pos": "C"
+     "name": "Pascal Siakam",
+     "nba": "IND",
+     "pos": "PF,C"
     },
     {
      "slot": "C",
-     "name": "Pascal Siakam",
-     "nba": "IND",
+     "name": "Naz Reid",
+     "nba": "CHA",
      "pos": "PF,C"
     },
     {
@@ -6274,21 +6245,21 @@
     },
     {
      "slot": "BN",
-     "name": "Deni Avdija",
-     "nba": "POR",
-     "pos": "SG,SF,PF"
-    },
-    {
-     "slot": "BN",
-     "name": "Anthony Black",
-     "nba": "ORL",
-     "pos": "PG,SG,SF"
-    },
-    {
-     "slot": "BN",
-     "name": "Naz Reid",
+     "name": "Christian Anderson Jr.",
      "nba": "CHA",
-     "pos": "PF,C"
+     "pos": "PG"
+    },
+    {
+     "slot": "BN",
+     "name": "Jake LaRavia",
+     "nba": "LAL",
+     "pos": "SF,PF"
+    },
+    {
+     "slot": "BN",
+     "name": "Jock Landale",
+     "nba": "ATL",
+     "pos": "C"
     },
     {
      "slot": "IL",
@@ -6331,14 +6302,6 @@
      "name": "Ja Morant",
      "nba": "POR",
      "pos": "PG"
-    },
-    {
-     "slot": "SF",
-     "name": "Ajay Mitchell",
-     "nba": "OKC",
-     "pos": "PG,SG,SF",
-     "game": "vs DET 8:00 pm",
-     "status": "D"
     },
     {
      "slot": "PF",
@@ -6397,7 +6360,7 @@
      "name": "Davion Mitchell",
      "nba": "MIA",
      "pos": "PG",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "IL",
@@ -6425,9 +6388,10 @@
     },
     {
      "slot": "SG",
-     "name": "Reed Sheppard",
-     "nba": "HOU",
-     "pos": "PG,SG"
+     "name": "Walter Clayton Jr.",
+     "nba": "DAL",
+     "pos": "PG,SG",
+     "game": "@ GSW 10:30 pm"
     },
     {
      "slot": "G",
@@ -6461,6 +6425,12 @@
      "pos": "C"
     },
     {
+     "slot": "C",
+     "name": "Brook Lopez",
+     "nba": "LAC",
+     "pos": "C"
+    },
+    {
      "slot": "Util",
      "name": "Grayson Allen",
      "nba": "CHA",
@@ -6475,15 +6445,23 @@
     },
     {
      "slot": "BN",
+     "name": "Reed Sheppard",
+     "nba": "HOU",
+     "pos": "PG,SG"
+    },
+    {
+     "slot": "BN",
      "name": "Meleek Thomas",
      "nba": "CLE",
      "pos": "SG"
     },
     {
      "slot": "BN",
-     "name": "Brook Lopez",
-     "nba": "LAC",
-     "pos": "C"
+     "name": "Anthony Davis",
+     "nba": "WAS",
+     "pos": "PF,C",
+     "game": "vs TOR 7:00 pm",
+     "status": "Q"
     },
     {
      "slot": "IL",
@@ -6492,14 +6470,6 @@
      "pos": "PG,SG",
      "game": "@ GSW 10:30 pm",
      "status": "O"
-    },
-    {
-     "slot": "IL",
-     "name": "Anthony Davis",
-     "nba": "WAS",
-     "pos": "PF,C",
-     "game": "vs TOR 7:00 pm",
-     "status": "Q"
     }
    ],
    "Yukatel Metin Akdülger": [
