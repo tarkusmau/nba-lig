@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 22:24",
+ "updated": "2026-12-19 03:52",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -232,7 +232,6 @@
     "id": 6014,
     "nba": "LAL",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": 73
    },
    {
@@ -314,7 +313,7 @@
     "id": 5163,
     "nba": "HOU",
     "pos": "C",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -429,7 +428,6 @@
     "id": 6441,
     "nba": "DET",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": "FA"
    }
   ],
@@ -440,7 +438,6 @@
     "id": 4612,
     "nba": "GSW",
     "pos": "PG",
-    "status": "Q",
     "draft": 34
    },
    {
@@ -506,7 +503,7 @@
     "id": 6057,
     "nba": "GSW",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -690,7 +687,6 @@
     "id": 10443,
     "nba": "TOR",
     "pos": "PF,C",
-    "status": "O",
     "draft": 6
    },
    {
@@ -718,7 +714,7 @@
     "id": 10445,
     "nba": "BKN",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": 3
    },
    {
@@ -933,7 +929,7 @@
     "id": 6404,
     "nba": "IND",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": 51
    },
    {
@@ -1160,41 +1156,47 @@
     "id": 10294,
     "nba": "WAS",
     "pos": "C",
-    "status": "Q",
     "draft": 19
    },
    {
-    "name": "Wendell Carter Jr.",
+    "name": "Onyeka Okongwu",
     "slot": "C",
-    "id": 6018,
-    "nba": "ORL",
+    "id": 6398,
+    "nba": "ATL",
     "pos": "C",
-    "status": "Q",
-    "draft": 3
+    "draft": 28
    },
    {
-    "name": "Corey Kispert",
+    "name": "Payton Pritchard",
     "slot": "Util",
-    "id": 6557,
-    "nba": "ATL",
-    "pos": "SG,SF",
-    "draft": "FA"
+    "id": 6418,
+    "nba": "BOS",
+    "pos": "PG",
+    "draft": 12
+   },
+   {
+    "name": "Christian Braun",
+    "slot": "Util",
+    "id": 6711,
+    "nba": "DEN",
+    "pos": "SG,SF,PF",
+    "draft": 1
    },
    {
     "name": "Jayson Kent",
-    "slot": "Util",
+    "slot": "BN",
     "id": 10563,
     "nba": "POR",
     "pos": "SF",
     "draft": "FA"
    },
    {
-    "name": "Christian Braun",
+    "name": "Corey Kispert",
     "slot": "BN",
-    "id": 6711,
-    "nba": "DEN",
-    "pos": "SG,SF,PF",
-    "draft": 1
+    "id": 6557,
+    "nba": "ATL",
+    "pos": "SG,SF",
+    "draft": "FA"
    },
    {
     "name": "Zaccharie Risacher",
@@ -1205,12 +1207,13 @@
     "draft": "FA"
    },
    {
-    "name": "Onyeka Okongwu",
-    "slot": "BN",
-    "id": 6398,
-    "nba": "ATL",
+    "name": "Wendell Carter Jr.",
+    "slot": "IL",
+    "id": 6018,
+    "nba": "ORL",
     "pos": "C",
-    "draft": 28
+    "status": "O",
+    "draft": 3
    },
    {
     "name": "Coby White",
@@ -1220,15 +1223,6 @@
     "pos": "PG,SG",
     "status": "O",
     "draft": 8
-   },
-   {
-    "name": "Payton Pritchard",
-    "slot": "IL",
-    "id": 6418,
-    "nba": "BOS",
-    "pos": "PG",
-    "status": "O",
-    "draft": 12
    },
    {
     "name": "Franz Wagner",
@@ -1242,13 +1236,12 @@
   ],
   "Los Gerseii": [
    {
-    "name": "Collin Gillespie",
+    "name": "Dennis Schröder",
     "slot": "PG",
-    "id": 6751,
-    "nba": "PHX",
+    "id": 5187,
+    "nba": "CHA",
     "pos": "PG,SG",
-    "status": "O",
-    "draft": 2
+    "draft": "FA"
    },
    {
     "name": "Kyshawn George",
@@ -1347,12 +1340,13 @@
     "draft": 25
    },
    {
-    "name": "Dennis Schröder",
+    "name": "Collin Gillespie",
     "slot": "IL",
-    "id": 5187,
-    "nba": "CHA",
+    "id": 6751,
+    "nba": "PHX",
     "pos": "PG,SG",
-    "draft": "FA"
+    "status": "O",
+    "draft": 2
    }
   ],
   "M. Sucks": [
@@ -1430,8 +1424,16 @@
     "draft": "FA"
    },
    {
-    "name": "Ryan Conwell",
+    "name": "Keaton Wagler",
     "slot": "Util",
+    "id": 10585,
+    "nba": "LAC",
+    "pos": "SG",
+    "draft": 1
+   },
+   {
+    "name": "Ryan Conwell",
+    "slot": "BN",
     "id": 10622,
     "nba": "MIA",
     "pos": "SG",
@@ -1444,14 +1446,6 @@
     "nba": "DAL",
     "pos": "C",
     "draft": 3
-   },
-   {
-    "name": "Keaton Wagler",
-    "slot": "BN",
-    "id": 10585,
-    "nba": "LAC",
-    "pos": "SG",
-    "draft": 1
    },
    {
     "name": "Jamal Murray",
@@ -1521,7 +1515,7 @@
     "draft": "FA"
    },
    {
-    "name": "Bobby Portis",
+    "name": "Bobby Portis Jr.",
     "slot": "F",
     "id": 5482,
     "nba": "MIA",
@@ -1635,6 +1629,7 @@
     "id": 6037,
     "nba": "NYK",
     "pos": "SG,SF",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1751,7 +1746,7 @@
     "id": 6175,
     "nba": "MIL",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": 17
    },
    {
@@ -1760,7 +1755,7 @@
     "id": 6551,
     "nba": "MIA",
     "pos": "PG",
-    "status": "D",
+    "status": "O",
     "draft": 5
    },
    {
@@ -1872,19 +1867,19 @@
     "draft": 8
    },
    {
-    "name": "N. Alexander-Walker",
+    "name": "Reed Sheppard",
     "slot": "SG",
-    "id": 6205,
-    "nba": "ATL",
+    "id": 10288,
+    "nba": "HOU",
     "pos": "PG,SG",
-    "draft": 26
+    "draft": 4
    },
    {
-    "name": "Matisse Thybulle",
+    "name": "Meleek Thomas",
     "slot": "G",
-    "id": 6208,
-    "nba": "LAL",
-    "pos": "SG,SF",
+    "id": 10617,
+    "nba": "CLE",
+    "pos": "SG",
     "draft": "FA"
    },
    {
@@ -1896,19 +1891,19 @@
     "draft": 20
    },
    {
-    "name": "Cooper Flagg",
+    "name": "Tari Eason",
     "slot": "PF",
-    "id": 10468,
-    "nba": "DAL",
+    "id": 6707,
+    "nba": "HOU",
     "pos": "SG,SF,PF",
-    "draft": 55
+    "draft": 2
    },
    {
-    "name": "Sidy Cissoko",
+    "name": "Matisse Thybulle",
     "slot": "F",
-    "id": 10051,
-    "nba": "POR",
-    "pos": "SF,PF",
+    "id": 6208,
+    "nba": "LAL",
+    "pos": "SG,SF",
     "draft": "FA"
    },
    {
@@ -1917,6 +1912,7 @@
     "id": 5007,
     "nba": "WAS",
     "pos": "PF,C",
+    "status": "O",
     "draft": 30
    },
    {
@@ -1937,35 +1933,35 @@
    },
    {
     "name": "Grayson Allen",
-    "slot": "BN",
+    "slot": "Util",
     "id": 6032,
     "nba": "CHA",
     "pos": "SG,SF",
     "draft": 2
    },
    {
-    "name": "Tari Eason",
+    "name": "Cooper Flagg",
     "slot": "BN",
-    "id": 6707,
-    "nba": "HOU",
+    "id": 10468,
+    "nba": "DAL",
     "pos": "SG,SF,PF",
-    "draft": 2
+    "draft": 55
    },
    {
-    "name": "Meleek Thomas",
+    "name": "N. Alexander-Walker",
     "slot": "BN",
-    "id": 10617,
-    "nba": "CLE",
-    "pos": "SG",
-    "draft": "FA"
+    "id": 6205,
+    "nba": "ATL",
+    "pos": "PG,SG",
+    "draft": 26
    },
    {
     "name": "Kyrie Irving",
-    "slot": "IL",
+    "slot": "BN",
     "id": 4840,
     "nba": "DAL",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": 28
    }
   ],
@@ -2057,7 +2053,7 @@
     "id": 6597,
     "nba": "ATL",
     "pos": "SG,SF",
-    "status": "Q",
+    "status": "O",
     "draft": 1
    },
    {
