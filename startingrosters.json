@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 08:01",
+ "updated": "2026-12-19 10:01",
  "note": "Yahoo tarihleri (ABD saati)",
  "days": {
   "2026-12-19": {
@@ -1438,9 +1438,10 @@
     },
     {
      "slot": "G",
-     "name": "Meleek Thomas",
-     "nba": "CLE",
-     "pos": "SG"
+     "name": "N. Alexander-Walker",
+     "nba": "ATL",
+     "pos": "PG,SG",
+     "game": "vs ORL 7:00 pm"
     },
     {
      "slot": "SF",
@@ -1470,19 +1471,13 @@
     },
     {
      "slot": "Util",
-     "name": "Brook Lopez",
-     "nba": "LAC",
-     "pos": "C"
-    },
-    {
-     "slot": "Util",
      "name": "Grayson Allen",
      "nba": "CHA",
      "pos": "SG,SF",
      "game": "vs POR 6:00 pm"
     },
     {
-     "slot": "BN",
+     "slot": "Util",
      "name": "Cooper Flagg",
      "nba": "DAL",
      "pos": "SG,SF,PF",
@@ -1490,10 +1485,15 @@
     },
     {
      "slot": "BN",
-     "name": "N. Alexander-Walker",
-     "nba": "ATL",
-     "pos": "PG,SG",
-     "game": "vs ORL 7:00 pm"
+     "name": "Meleek Thomas",
+     "nba": "CLE",
+     "pos": "SG"
+    },
+    {
+     "slot": "BN",
+     "name": "Brook Lopez",
+     "nba": "LAC",
+     "pos": "C"
     },
     {
      "slot": "IL",
@@ -2035,9 +2035,11 @@
     },
     {
      "slot": "SG",
-     "name": "Ayo Dosunmu",
-     "nba": "MIN",
-     "pos": "PG,SG"
+     "name": "Jaime Jaquez Jr.",
+     "nba": "MIL",
+     "pos": "SG,SF,PF",
+     "game": "vs GSW 8:00 pm",
+     "status": "O"
     },
     {
      "slot": "G",
@@ -2085,18 +2087,12 @@
     },
     {
      "slot": "Util",
-     "name": "Tristan da Silva",
-     "nba": "ORL",
-     "pos": "SF,PF"
-    },
-    {
-     "slot": "Util",
      "name": "Jalen Brunson",
      "nba": "NYK",
      "pos": "PG"
     },
     {
-     "slot": "BN",
+     "slot": "Util",
      "name": "Kelly Oubre Jr.",
      "nba": "IND",
      "pos": "SF,PF",
@@ -2104,17 +2100,21 @@
     },
     {
      "slot": "BN",
-     "name": "K. Caldwell-Pope",
-     "nba": "PHI",
-     "pos": "SG,SF"
+     "name": "Ayo Dosunmu",
+     "nba": "MIN",
+     "pos": "PG,SG"
     },
     {
      "slot": "BN",
-     "name": "Jaime Jaquez Jr.",
-     "nba": "MIL",
-     "pos": "SG,SF,PF",
-     "game": "vs GSW 8:00 pm",
-     "status": "O"
+     "name": "Tristan da Silva",
+     "nba": "ORL",
+     "pos": "SF,PF"
+    },
+    {
+     "slot": "BN",
+     "name": "K. Caldwell-Pope",
+     "nba": "PHI",
+     "pos": "SG,SF"
     },
     {
      "slot": "IL",
@@ -3129,10 +3129,10 @@
     },
     {
      "slot": "G",
-     "name": "Meleek Thomas",
-     "nba": "CLE",
-     "pos": "SG",
-     "game": "vs UTA 6:00 pm"
+     "name": "N. Alexander-Walker",
+     "nba": "ATL",
+     "pos": "PG,SG",
+     "game": "vs OKC 7:00 pm"
     },
     {
      "slot": "SF",
@@ -3163,29 +3163,29 @@
     },
     {
      "slot": "Util",
-     "name": "Brook Lopez",
-     "nba": "LAC",
-     "pos": "C",
-     "game": "vs IND 10:00 pm"
-    },
-    {
-     "slot": "Util",
      "name": "Grayson Allen",
      "nba": "CHA",
      "pos": "SG,SF"
     },
     {
-     "slot": "BN",
+     "slot": "Util",
      "name": "Cooper Flagg",
      "nba": "DAL",
      "pos": "SG,SF,PF"
     },
     {
      "slot": "BN",
-     "name": "N. Alexander-Walker",
-     "nba": "ATL",
-     "pos": "PG,SG",
-     "game": "vs OKC 7:00 pm"
+     "name": "Meleek Thomas",
+     "nba": "CLE",
+     "pos": "SG",
+     "game": "vs UTA 6:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Brook Lopez",
+     "nba": "LAC",
+     "pos": "C",
+     "game": "vs IND 10:00 pm"
     },
     {
      "slot": "IL",
@@ -3739,10 +3739,11 @@
     },
     {
      "slot": "SG",
-     "name": "Ayo Dosunmu",
-     "nba": "MIN",
-     "pos": "PG,SG",
-     "game": "vs PHX 8:00 pm"
+     "name": "Jaime Jaquez Jr.",
+     "nba": "MIL",
+     "pos": "SG,SF,PF",
+     "game": "@ SAS 8:00 pm",
+     "status": "O"
     },
     {
      "slot": "G",
@@ -3787,20 +3788,13 @@
     },
     {
      "slot": "Util",
-     "name": "Tristan da Silva",
-     "nba": "ORL",
-     "pos": "SF,PF",
-     "game": "vs SAC 7:00 pm"
-    },
-    {
-     "slot": "Util",
      "name": "Jalen Brunson",
      "nba": "NYK",
      "pos": "PG",
      "game": "@ CLE 7:00 pm"
     },
     {
-     "slot": "BN",
+     "slot": "Util",
      "name": "Kelly Oubre Jr.",
      "nba": "IND",
      "pos": "SF,PF",
@@ -3808,18 +3802,24 @@
     },
     {
      "slot": "BN",
+     "name": "Ayo Dosunmu",
+     "nba": "MIN",
+     "pos": "PG,SG",
+     "game": "vs PHX 8:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Tristan da Silva",
+     "nba": "ORL",
+     "pos": "SF,PF",
+     "game": "vs SAC 7:00 pm"
+    },
+    {
+     "slot": "BN",
      "name": "K. Caldwell-Pope",
      "nba": "PHI",
      "pos": "SG,SF",
      "game": "@ CHA 7:00 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Jaime Jaquez Jr.",
-     "nba": "MIL",
-     "pos": "SG,SF,PF",
-     "game": "@ SAS 8:00 pm",
-     "status": "O"
     },
     {
      "slot": "IL",
@@ -4833,10 +4833,9 @@
     },
     {
      "slot": "G",
-     "name": "Meleek Thomas",
-     "nba": "CLE",
-     "pos": "SG",
-     "game": "vs NYK 7:00 pm"
+     "name": "N. Alexander-Walker",
+     "nba": "ATL",
+     "pos": "PG,SG"
     },
     {
      "slot": "SF",
@@ -4868,29 +4867,30 @@
     },
     {
      "slot": "Util",
-     "name": "Brook Lopez",
-     "nba": "LAC",
-     "pos": "C",
-     "game": "vs DEN 10:30 pm"
-    },
-    {
-     "slot": "Util",
      "name": "Grayson Allen",
      "nba": "CHA",
      "pos": "SG,SF",
      "game": "vs PHI 7:00 pm"
     },
     {
-     "slot": "BN",
+     "slot": "Util",
      "name": "Cooper Flagg",
      "nba": "DAL",
      "pos": "SG,SF,PF"
     },
     {
      "slot": "BN",
-     "name": "N. Alexander-Walker",
-     "nba": "ATL",
-     "pos": "PG,SG"
+     "name": "Meleek Thomas",
+     "nba": "CLE",
+     "pos": "SG",
+     "game": "vs NYK 7:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Brook Lopez",
+     "nba": "LAC",
+     "pos": "C",
+     "game": "vs DEN 10:30 pm"
     },
     {
      "slot": "IL",
@@ -5408,9 +5408,10 @@
     },
     {
      "slot": "SG",
-     "name": "Ayo Dosunmu",
-     "nba": "MIN",
-     "pos": "PG,SG"
+     "name": "Jaime Jaquez Jr.",
+     "nba": "MIL",
+     "pos": "SG,SF,PF",
+     "status": "O"
     },
     {
      "slot": "G",
@@ -5453,20 +5454,26 @@
     },
     {
      "slot": "Util",
-     "name": "Tristan da Silva",
-     "nba": "ORL",
-     "pos": "SF,PF"
-    },
-    {
-     "slot": "Util",
      "name": "Jalen Brunson",
      "nba": "NYK",
      "pos": "PG"
     },
     {
-     "slot": "BN",
+     "slot": "Util",
      "name": "Kelly Oubre Jr.",
      "nba": "IND",
+     "pos": "SF,PF"
+    },
+    {
+     "slot": "BN",
+     "name": "Ayo Dosunmu",
+     "nba": "MIN",
+     "pos": "PG,SG"
+    },
+    {
+     "slot": "BN",
+     "name": "Tristan da Silva",
+     "nba": "ORL",
      "pos": "SF,PF"
     },
     {
@@ -5474,13 +5481,6 @@
      "name": "K. Caldwell-Pope",
      "nba": "PHI",
      "pos": "SG,SF"
-    },
-    {
-     "slot": "BN",
-     "name": "Jaime Jaquez Jr.",
-     "nba": "MIL",
-     "pos": "SG,SF,PF",
-     "status": "O"
     },
     {
      "slot": "IL",
@@ -6435,9 +6435,9 @@
     },
     {
      "slot": "G",
-     "name": "Meleek Thomas",
-     "nba": "CLE",
-     "pos": "SG"
+     "name": "N. Alexander-Walker",
+     "nba": "ATL",
+     "pos": "PG,SG"
     },
     {
      "slot": "SF",
@@ -6466,18 +6466,12 @@
     },
     {
      "slot": "Util",
-     "name": "Brook Lopez",
-     "nba": "LAC",
-     "pos": "C"
-    },
-    {
-     "slot": "Util",
      "name": "Grayson Allen",
      "nba": "CHA",
      "pos": "SG,SF"
     },
     {
-     "slot": "BN",
+     "slot": "Util",
      "name": "Cooper Flagg",
      "nba": "DAL",
      "pos": "SG,SF,PF",
@@ -6485,9 +6479,15 @@
     },
     {
      "slot": "BN",
-     "name": "N. Alexander-Walker",
-     "nba": "ATL",
-     "pos": "PG,SG"
+     "name": "Meleek Thomas",
+     "nba": "CLE",
+     "pos": "SG"
+    },
+    {
+     "slot": "BN",
+     "name": "Brook Lopez",
+     "nba": "LAC",
+     "pos": "C"
     },
     {
      "slot": "IL",
