@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 10:01",
+ "updated": "2026-12-20 20:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -109,20 +109,20 @@
     "draft": 48
    },
    {
-    "name": "Norman Powell",
+    "name": "Obi Toppin",
     "slot": "SF",
-    "id": 5506,
-    "nba": "CHI",
-    "pos": "SG,SF",
-    "draft": 10
-   },
-   {
-    "name": "Caleb Martin",
-    "slot": "PF",
-    "id": 6275,
-    "nba": "DAL",
+    "id": 6400,
+    "nba": "IND",
     "pos": "SF,PF",
     "draft": "FA"
+   },
+   {
+    "name": "Miles Bridges",
+    "slot": "PF",
+    "id": 6023,
+    "nba": "PHX",
+    "pos": "PF",
+    "draft": 10
    },
    {
     "name": "Rui Hachimura",
@@ -133,20 +133,20 @@
     "draft": 4
    },
    {
-    "name": "Rudy Gobert",
-    "slot": "C",
-    "id": 5197,
-    "nba": "MIN",
-    "pos": "C",
-    "draft": 14
-   },
-   {
     "name": "Aday Mara",
     "slot": "C",
     "id": 10579,
     "nba": "OKC",
     "pos": "C",
     "draft": "FA"
+   },
+   {
+    "name": "Evan Mobley",
+    "slot": "C",
+    "id": 6514,
+    "nba": "CLE",
+    "pos": "PF,C",
+    "draft": 35
    },
    {
     "name": "Keyonte George",
@@ -165,28 +165,28 @@
     "draft": 29
    },
    {
-    "name": "Miles Bridges",
+    "name": "Norman Powell",
     "slot": "BN",
-    "id": 6023,
-    "nba": "PHX",
-    "pos": "PF",
+    "id": 5506,
+    "nba": "CHI",
+    "pos": "SG,SF",
     "draft": 10
    },
    {
-    "name": "Evan Mobley",
+    "name": "Caleb Martin",
     "slot": "BN",
-    "id": 6514,
-    "nba": "CLE",
-    "pos": "PF,C",
-    "draft": 35
-   },
-   {
-    "name": "Obi Toppin",
-    "slot": "BN",
-    "id": 6400,
-    "nba": "IND",
+    "id": 6275,
+    "nba": "DAL",
     "pos": "SF,PF",
     "draft": "FA"
+   },
+   {
+    "name": "Rudy Gobert",
+    "slot": "BN",
+    "id": 5197,
+    "nba": "MIN",
+    "pos": "C",
+    "draft": 14
    },
    {
     "name": "Caleb Wilson",
@@ -226,12 +226,12 @@
     "draft": "FA"
    },
    {
-    "name": "Ziaire Williams",
+    "name": "James Harden",
     "slot": "SG",
-    "id": 6552,
-    "nba": "LAL",
-    "pos": "SG,SF",
-    "draft": "FA"
+    "id": 4563,
+    "nba": "CLE",
+    "pos": "PG,SG",
+    "draft": 37
    },
    {
     "name": "Jamal Shead",
@@ -251,20 +251,21 @@
     "draft": 1
    },
    {
-    "name": "Brandon Miller",
+    "name": "Andrew Wiggins",
     "slot": "PF",
-    "id": 10104,
-    "nba": "CHA",
-    "pos": "SF,PF",
-    "draft": 32
+    "id": 5292,
+    "nba": "MIA",
+    "pos": "SG,SF,PF",
+    "status": "Q",
+    "draft": 5
    },
    {
-    "name": "Desmond Bane",
+    "name": "Max Strus",
     "slot": "F",
-    "id": 6422,
-    "nba": "ORL",
-    "pos": "SG,SF",
-    "draft": 26
+    "id": 6267,
+    "nba": "LAC",
+    "pos": "SF,PF",
+    "draft": "FA"
    },
    {
     "name": "Kel'el Ware",
@@ -275,12 +276,12 @@
     "draft": 18
    },
    {
-    "name": "Marvin Bagley III",
+    "name": "Mitchell Robinson",
     "slot": "C",
-    "id": 5959,
-    "nba": "DEN",
-    "pos": "PF,C",
-    "draft": "FA"
+    "id": 6047,
+    "nba": "BOS",
+    "pos": "C",
+    "draft": 1
    },
    {
     "name": "Dejounte Murray",
@@ -299,29 +300,28 @@
     "draft": "FA"
    },
    {
-    "name": "James Harden",
+    "name": "Desmond Bane",
     "slot": "BN",
-    "id": 4563,
-    "nba": "CLE",
-    "pos": "PG,SG",
-    "draft": 37
+    "id": 6422,
+    "nba": "ORL",
+    "pos": "SG,SF",
+    "draft": 26
    },
    {
-    "name": "Andrew Wiggins",
+    "name": "Ziaire Williams",
     "slot": "BN",
-    "id": 5292,
-    "nba": "MIA",
-    "pos": "SG,SF,PF",
-    "status": "Q",
-    "draft": 5
+    "id": 6552,
+    "nba": "LAL",
+    "pos": "SG,SF",
+    "draft": "FA"
    },
    {
-    "name": "Mitchell Robinson",
+    "name": "Brandon Miller",
     "slot": "BN",
-    "id": 6047,
-    "nba": "BOS",
-    "pos": "C",
-    "draft": 1
+    "id": 10104,
+    "nba": "CHA",
+    "pos": "SF,PF",
+    "draft": 32
    },
    {
     "name": "Luka Dončić",
@@ -329,7 +329,7 @@
     "id": 6014,
     "nba": "LAL",
     "pos": "PG,SG",
-    "status": "O",
+    "status": "Q",
     "draft": 73
    }
   ],
@@ -359,12 +359,12 @@
     "draft": 11
    },
    {
-    "name": "Josh Hart",
+    "name": "Dylan Harper",
     "slot": "SF",
-    "id": 5843,
-    "nba": "NYK",
-    "pos": "SG,SF,PF",
-    "draft": 16
+    "id": 10467,
+    "nba": "SAS",
+    "pos": "PG,SG,SF",
+    "draft": 11
    },
    {
     "name": "Julius Randle",
@@ -415,38 +415,39 @@
     "draft": 16
    },
    {
-    "name": "Jaylen Brown",
-    "slot": "BN",
-    "id": 5602,
-    "nba": "PHI",
-    "pos": "SG,SF,PF",
-    "draft": 31
-   },
-   {
-    "name": "Dylan Harper",
-    "slot": "BN",
-    "id": 10467,
-    "nba": "SAS",
-    "pos": "PG,SG,SF",
-    "draft": 11
-   },
-   {
     "name": "Isaiah Joe",
     "slot": "BN",
     "id": 6441,
     "nba": "DET",
     "pos": "SG,SF",
     "draft": "FA"
+   },
+   {
+    "name": "Josh Hart",
+    "slot": "BN",
+    "id": 5843,
+    "nba": "NYK",
+    "pos": "SG,SF,PF",
+    "draft": 16
+   },
+   {
+    "name": "Jaylen Brown",
+    "slot": "BN",
+    "id": 5602,
+    "nba": "PHI",
+    "pos": "SG,SF,PF",
+    "draft": 31
    }
   ],
   "EAH Seniors": [
    {
-    "name": "Jrue Holiday",
+    "name": "Stephen Curry",
     "slot": "PG",
-    "id": 4622,
-    "nba": "POR",
-    "pos": "PG,SG",
-    "draft": 2
+    "id": 4612,
+    "nba": "GSW",
+    "pos": "PG",
+    "status": "Q",
+    "draft": 34
    },
    {
     "name": "Kevin Porter Jr.",
@@ -465,12 +466,12 @@
     "draft": 56
    },
    {
-    "name": "Jaden McDaniels",
+    "name": "Sam Hauser",
     "slot": "SF",
-    "id": 6420,
-    "nba": "MIN",
-    "pos": "SF",
-    "draft": 8
+    "id": 6619,
+    "nba": "BOS",
+    "pos": "SF,PF",
+    "draft": "FA"
    },
    {
     "name": "Toumani Camara",
@@ -522,21 +523,20 @@
     "draft": "FA"
    },
    {
-    "name": "Stephen Curry",
+    "name": "Jaden McDaniels",
     "slot": "BN",
-    "id": 4612,
-    "nba": "GSW",
-    "pos": "PG",
-    "status": "Q",
-    "draft": 34
+    "id": 6420,
+    "nba": "MIN",
+    "pos": "SF",
+    "draft": 8
    },
    {
-    "name": "Sam Hauser",
+    "name": "Jrue Holiday",
     "slot": "BN",
-    "id": 6619,
-    "nba": "BOS",
-    "pos": "SF,PF",
-    "draft": "FA"
+    "id": 4622,
+    "nba": "POR",
+    "pos": "PG,SG",
+    "draft": 2
    },
    {
     "name": "LeBron James",
@@ -575,11 +575,12 @@
     "draft": 4
    },
    {
-    "name": "Ayo Dosunmu",
+    "name": "Jaime Jaquez Jr.",
     "slot": "SG",
-    "id": 6580,
-    "nba": "MIN",
-    "pos": "PG,SG",
+    "id": 10092,
+    "nba": "MIL",
+    "pos": "SG,SF,PF",
+    "status": "O",
     "draft": 5
    },
    {
@@ -633,14 +634,6 @@
     "draft": 4
    },
    {
-    "name": "Tristan da Silva",
-    "slot": "Util",
-    "id": 10275,
-    "nba": "ORL",
-    "pos": "SF,PF",
-    "draft": "FA"
-   },
-   {
     "name": "Jalen Brunson",
     "slot": "Util",
     "id": 6044,
@@ -650,11 +643,27 @@
    },
    {
     "name": "Kelly Oubre Jr.",
-    "slot": "BN",
+    "slot": "Util",
     "id": 5475,
     "nba": "IND",
     "pos": "SF,PF",
     "draft": 1
+   },
+   {
+    "name": "Ayo Dosunmu",
+    "slot": "BN",
+    "id": 6580,
+    "nba": "MIN",
+    "pos": "PG,SG",
+    "draft": 5
+   },
+   {
+    "name": "Tristan da Silva",
+    "slot": "BN",
+    "id": 10275,
+    "nba": "ORL",
+    "pos": "SF,PF",
+    "draft": "FA"
    },
    {
     "name": "K. Caldwell-Pope",
@@ -663,15 +672,6 @@
     "nba": "PHI",
     "pos": "SG,SF",
     "draft": "FA"
-   },
-   {
-    "name": "Jaime Jaquez Jr.",
-    "slot": "BN",
-    "id": 10092,
-    "nba": "MIL",
-    "pos": "SG,SF,PF",
-    "status": "O",
-    "draft": 5
    },
    {
     "name": "Joan Beringer",
@@ -702,12 +702,12 @@
   ],
   "Kalidou Koulibaly": [
    {
-    "name": "Collin Sexton",
+    "name": "Egor Dëmin",
     "slot": "PG",
-    "id": 6019,
-    "nba": "LAL",
+    "id": 10445,
+    "nba": "BKN",
     "pos": "PG,SG",
-    "draft": 1
+    "draft": 3
    },
    {
     "name": "Dyson Daniels",
@@ -718,12 +718,12 @@
     "draft": 26
    },
    {
-    "name": "Julian Strawther",
+    "name": "Ryan Rollins",
     "slot": "G",
-    "id": 10112,
-    "nba": "DEN",
-    "pos": "SG,SF",
-    "draft": "FA"
+    "id": 6734,
+    "nba": "MIL",
+    "pos": "PG,SG",
+    "draft": 22
    },
    {
     "name": "Kevin Huerter",
@@ -758,12 +758,12 @@
     "draft": 1
    },
    {
-    "name": "Nikola Vučević",
+    "name": "Jabari Smith Jr.",
     "slot": "C",
-    "id": 4897,
-    "nba": "ORL",
-    "pos": "C",
-    "draft": 3
+    "id": 6693,
+    "nba": "HOU",
+    "pos": "PF,C",
+    "draft": 10
    },
    {
     "name": "Amen Thompson",
@@ -782,28 +782,28 @@
     "draft": 6
    },
    {
-    "name": "Jabari Smith Jr.",
+    "name": "Julian Strawther",
     "slot": "BN",
-    "id": 6693,
-    "nba": "HOU",
-    "pos": "PF,C",
-    "draft": 10
+    "id": 10112,
+    "nba": "DEN",
+    "pos": "SG,SF",
+    "draft": "FA"
    },
    {
-    "name": "Ryan Rollins",
+    "name": "Nikola Vučević",
     "slot": "BN",
-    "id": 6734,
-    "nba": "MIL",
-    "pos": "PG,SG",
-    "draft": 22
-   },
-   {
-    "name": "Egor Dëmin",
-    "slot": "BN",
-    "id": 10445,
-    "nba": "BKN",
-    "pos": "PG,SG",
+    "id": 4897,
+    "nba": "ORL",
+    "pos": "C",
     "draft": 3
+   },
+   {
+    "name": "Collin Sexton",
+    "slot": "BN",
+    "id": 6019,
+    "nba": "LAL",
+    "pos": "PG,SG",
+    "draft": 1
    },
    {
     "name": "Scottie Barnes",
@@ -867,12 +867,13 @@
     "draft": 1
    },
    {
-    "name": "Santi Aldama",
+    "name": "Draymond Green",
     "slot": "PF",
-    "id": 6572,
-    "nba": "DAL",
-    "pos": "PF",
-    "draft": "FA"
+    "id": 5069,
+    "nba": "GSW",
+    "pos": "PF,C",
+    "status": "Q",
+    "draft": 1
    },
    {
     "name": "Kyle Kuzma",
@@ -896,7 +897,7 @@
     "id": 6402,
     "nba": "CHI",
     "pos": "PF,C",
-    "status": "O",
+    "status": "Q",
     "draft": 1
    },
    {
@@ -917,6 +918,14 @@
     "draft": 90
    },
    {
+    "name": "Santi Aldama",
+    "slot": "BN",
+    "id": 6572,
+    "nba": "DAL",
+    "pos": "PF",
+    "draft": "FA"
+   },
+   {
     "name": "Trey Lyles",
     "slot": "BN",
     "id": 5472,
@@ -931,15 +940,6 @@
     "nba": "PHI",
     "pos": "PG,SG",
     "draft": 13
-   },
-   {
-    "name": "Draymond Green",
-    "slot": "BN",
-    "id": 5069,
-    "nba": "GSW",
-    "pos": "PF,C",
-    "status": "Q",
-    "draft": 1
    },
    {
     "name": "Tyrese Haliburton",
@@ -971,11 +971,11 @@
   ],
   "Kreuzberg Boys": [
    {
-    "name": "Scoot Henderson",
+    "name": "Jared McCain",
     "slot": "PG",
-    "id": 10048,
-    "nba": "POR",
-    "pos": "PG",
+    "id": 10276,
+    "nba": "OKC",
+    "pos": "PG,SG",
     "draft": 1
    },
    {
@@ -995,12 +995,12 @@
     "draft": "FA"
    },
    {
-    "name": "DeMar DeRozan",
+    "name": "Jalen Green",
     "slot": "SF",
-    "id": 4614,
-    "nba": "DEN",
-    "pos": "SF,PF",
-    "draft": 16
+    "id": 6513,
+    "nba": "NOP",
+    "pos": "SG,SF",
+    "draft": 5
    },
    {
     "name": "Noah Clowney",
@@ -1011,8 +1011,16 @@
     "draft": "FA"
    },
    {
-    "name": "Giannis Antetokounmpo",
+    "name": "Svi Mykhailiuk",
     "slot": "F",
+    "id": 6058,
+    "nba": "UTA",
+    "pos": "SG,SF",
+    "draft": "FA"
+   },
+   {
+    "name": "Giannis Antetokounmpo",
+    "slot": "C",
     "id": 5185,
     "nba": "MIA",
     "pos": "PF,C",
@@ -1025,14 +1033,6 @@
     "nba": "GSW",
     "pos": "C",
     "draft": "FA"
-   },
-   {
-    "name": "Moussa Diabaté",
-    "slot": "C",
-    "id": 6733,
-    "nba": "CHA",
-    "pos": "PF,C",
-    "draft": 1
    },
    {
     "name": "Jusuf Nurkić",
@@ -1051,28 +1051,28 @@
     "draft": "FA"
    },
    {
-    "name": "Jared McCain",
+    "name": "Scoot Henderson",
     "slot": "BN",
-    "id": 10276,
-    "nba": "OKC",
-    "pos": "PG,SG",
+    "id": 10048,
+    "nba": "POR",
+    "pos": "PG",
     "draft": 1
    },
    {
-    "name": "Jalen Green",
+    "name": "DeMar DeRozan",
     "slot": "BN",
-    "id": 6513,
-    "nba": "NOP",
-    "pos": "SG,SF",
-    "draft": 5
+    "id": 4614,
+    "nba": "DEN",
+    "pos": "SF,PF",
+    "draft": 16
    },
    {
-    "name": "Svi Mykhailiuk",
+    "name": "Moussa Diabaté",
     "slot": "BN",
-    "id": 6058,
-    "nba": "UTA",
-    "pos": "SG,SF",
-    "draft": "FA"
+    "id": 6733,
+    "nba": "CHA",
+    "pos": "PF,C",
+    "draft": 1
    },
    {
     "name": "Cade Cunningham",
@@ -1104,12 +1104,12 @@
   ],
   "Kyojins on Rumbling": [
    {
-    "name": "Coby White",
+    "name": "Trae Young",
     "slot": "PG",
-    "id": 6169,
-    "nba": "CHA",
-    "pos": "PG,SG",
-    "draft": 8
+    "id": 6016,
+    "nba": "WAS",
+    "pos": "PG",
+    "draft": 37
    },
    {
     "name": "Zach LaVine",
@@ -1120,12 +1120,12 @@
     "draft": 9
    },
    {
-    "name": "Christian Braun",
+    "name": "Payton Pritchard",
     "slot": "G",
-    "id": 6711,
-    "nba": "DEN",
-    "pos": "SG,SF,PF",
-    "draft": 1
+    "id": 6418,
+    "nba": "BOS",
+    "pos": "PG",
+    "draft": 12
    },
    {
     "name": "Jayson Kent",
@@ -1136,20 +1136,20 @@
     "draft": "FA"
    },
    {
-    "name": "Zaccharie Risacher",
+    "name": "Alperen Şengün",
     "slot": "PF",
-    "id": 10296,
-    "nba": "DAL",
-    "pos": "SF,PF",
-    "draft": "FA"
+    "id": 6558,
+    "nba": "HOU",
+    "pos": "PF,C",
+    "draft": 45
    },
    {
-    "name": "Matas Buzelis",
+    "name": "Allen Graves",
     "slot": "F",
-    "id": 10265,
-    "nba": "CHI",
-    "pos": "SF,PF",
-    "draft": 23
+    "id": 10570,
+    "nba": "TOR",
+    "pos": "PF",
+    "draft": "FA"
    },
    {
     "name": "Onyeka Okongwu",
@@ -1160,52 +1160,52 @@
     "draft": 28
    },
    {
-    "name": "Wendell Carter Jr.",
-    "slot": "C",
-    "id": 6018,
-    "nba": "ORL",
-    "pos": "C",
-    "draft": 3
-   },
-   {
     "name": "Alex Sarr",
-    "slot": "Util",
+    "slot": "C",
     "id": 10294,
     "nba": "WAS",
     "pos": "C",
     "draft": 19
    },
    {
-    "name": "Alperen Şengün",
+    "name": "Wendell Carter Jr.",
     "slot": "Util",
-    "id": 6558,
-    "nba": "HOU",
-    "pos": "PF,C",
-    "draft": 45
+    "id": 6018,
+    "nba": "ORL",
+    "pos": "C",
+    "draft": 3
    },
    {
-    "name": "Trae Young",
-    "slot": "BN",
-    "id": 6016,
-    "nba": "WAS",
-    "pos": "PG",
-    "draft": 37
-   },
-   {
-    "name": "Allen Graves",
-    "slot": "BN",
-    "id": 10570,
-    "nba": "TOR",
-    "pos": "PF",
+    "name": "Zaccharie Risacher",
+    "slot": "Util",
+    "id": 10296,
+    "nba": "DAL",
+    "pos": "SF,PF",
     "draft": "FA"
    },
    {
-    "name": "Payton Pritchard",
+    "name": "Coby White",
     "slot": "BN",
-    "id": 6418,
-    "nba": "BOS",
-    "pos": "PG",
-    "draft": 12
+    "id": 6169,
+    "nba": "CHA",
+    "pos": "PG,SG",
+    "draft": 8
+   },
+   {
+    "name": "Matas Buzelis",
+    "slot": "BN",
+    "id": 10265,
+    "nba": "CHI",
+    "pos": "SF,PF",
+    "draft": 23
+   },
+   {
+    "name": "Christian Braun",
+    "slot": "BN",
+    "id": 6711,
+    "nba": "DEN",
+    "pos": "SG,SF,PF",
+    "draft": 1
    },
    {
     "name": "Franz Wagner",
@@ -1227,12 +1227,12 @@
     "draft": 5
    },
    {
-    "name": "LaMelo Ball",
+    "name": "Andrew Nembhard",
     "slot": "G",
-    "id": 6395,
-    "nba": "MIN",
-    "pos": "PG",
-    "draft": 39
+    "id": 6721,
+    "nba": "IND",
+    "pos": "PG,SG",
+    "draft": 6
    },
    {
     "name": "Julian Champagnie",
@@ -1259,20 +1259,20 @@
     "draft": 1
    },
    {
-    "name": "Nic Claxton",
+    "name": "Taylor Hendricks",
     "slot": "C",
-    "id": 6219,
-    "nba": "CHI",
-    "pos": "C",
-    "draft": 4
+    "id": 10110,
+    "nba": "MEM",
+    "pos": "PF,C",
+    "draft": "FA"
    },
    {
-    "name": "Nikola Jokić",
+    "name": "Mo Bamba",
     "slot": "C",
-    "id": 5352,
-    "nba": "DEN",
+    "id": 6017,
+    "nba": "UTA",
     "pos": "C",
-    "draft": 90
+    "draft": "FA"
    },
    {
     "name": "Bones Hyland",
@@ -1291,28 +1291,28 @@
     "draft": 25
    },
    {
-    "name": "Taylor Hendricks",
+    "name": "LaMelo Ball",
     "slot": "BN",
-    "id": 10110,
-    "nba": "MEM",
-    "pos": "PF,C",
-    "draft": "FA"
+    "id": 6395,
+    "nba": "MIN",
+    "pos": "PG",
+    "draft": 39
    },
    {
-    "name": "Mo Bamba",
+    "name": "Nic Claxton",
     "slot": "BN",
-    "id": 6017,
-    "nba": "UTA",
+    "id": 6219,
+    "nba": "CHI",
     "pos": "C",
-    "draft": "FA"
+    "draft": 4
    },
    {
-    "name": "Andrew Nembhard",
+    "name": "Nikola Jokić",
     "slot": "BN",
-    "id": 6721,
-    "nba": "IND",
-    "pos": "PG,SG",
-    "draft": 6
+    "id": 5352,
+    "nba": "DEN",
+    "pos": "C",
+    "draft": 90
    },
    {
     "name": "Dennis Schröder",
@@ -1334,12 +1334,12 @@
   ],
   "M. Sucks": [
    {
-    "name": "Josh Giddey",
+    "name": "Jeremiah Fears",
     "slot": "PG",
-    "id": 6548,
-    "nba": "CHI",
+    "id": 10440,
+    "nba": "NOP",
     "pos": "PG,SG",
-    "draft": 42
+    "draft": 3
    },
    {
     "name": "Devin Vassell",
@@ -1350,12 +1350,12 @@
     "draft": 1
    },
    {
-    "name": "Jamal Murray",
+    "name": "Ryan Conwell",
     "slot": "G",
-    "id": 5638,
-    "nba": "DEN",
-    "pos": "PG",
-    "draft": 47
+    "id": 10622,
+    "nba": "MIA",
+    "pos": "SG",
+    "draft": "FA"
    },
    {
     "name": "Paul George",
@@ -1390,12 +1390,12 @@
     "draft": "FA"
    },
    {
-    "name": "Daniel Gafford",
+    "name": "Khaman Maluach",
     "slot": "C",
-    "id": 6226,
-    "nba": "DAL",
+    "id": 10447,
+    "nba": "PHX",
     "pos": "C",
-    "draft": 3
+    "draft": 4
    },
    {
     "name": "Cam Spencer",
@@ -1414,20 +1414,28 @@
     "draft": 1
    },
    {
-    "name": "Jeremiah Fears",
+    "name": "Josh Giddey",
     "slot": "BN",
-    "id": 10440,
-    "nba": "NOP",
+    "id": 6548,
+    "nba": "CHI",
     "pos": "PG,SG",
+    "draft": 42
+   },
+   {
+    "name": "Daniel Gafford",
+    "slot": "BN",
+    "id": 6226,
+    "nba": "DAL",
+    "pos": "C",
     "draft": 3
    },
    {
-    "name": "Ryan Conwell",
+    "name": "Jamal Murray",
     "slot": "BN",
-    "id": 10622,
-    "nba": "MIA",
-    "pos": "SG",
-    "draft": "FA"
+    "id": 5638,
+    "nba": "DEN",
+    "pos": "PG",
+    "draft": 47
    },
    {
     "name": "Aaron Gordon",
@@ -1482,37 +1490,29 @@
     "draft": 11
    },
    {
-    "name": "Precious Achiuwa",
-    "slot": "PF",
-    "id": 6412,
-    "nba": "SAC",
-    "pos": "PF,C",
-    "draft": "FA"
-   },
-   {
     "name": "Zuby Ejiofor",
-    "slot": "F",
+    "slot": "PF",
     "id": 10596,
     "nba": "ATL",
     "pos": "PF",
     "draft": "FA"
    },
    {
-    "name": "Goga Bitadze",
+    "name": "Precious Achiuwa",
     "slot": "C",
-    "id": 6206,
-    "nba": "ORL",
-    "pos": "C",
-    "status": "O",
+    "id": 6412,
+    "nba": "SAC",
+    "pos": "PF,C",
     "draft": "FA"
    },
    {
-    "name": "Ryan Kalkbrenner",
+    "name": "Jalen Duren",
     "slot": "C",
-    "id": 10476,
-    "nba": "CHA",
+    "id": 6703,
+    "nba": "DET",
     "pos": "C",
-    "draft": "FA"
+    "status": "Q",
+    "draft": 29
    },
    {
     "name": "Kris Dunn",
@@ -1523,21 +1523,37 @@
     "draft": "FA"
    },
    {
-    "name": "Sandro Mamukelashvili",
+    "name": "T.J. McConnell",
     "slot": "Util",
+    "id": 5582,
+    "nba": "IND",
+    "pos": "PG",
+    "draft": "FA"
+   },
+   {
+    "name": "Ryan Kalkbrenner",
+    "slot": "BN",
+    "id": 10476,
+    "nba": "CHA",
+    "pos": "C",
+    "draft": "FA"
+   },
+   {
+    "name": "Sandro Mamukelashvili",
+    "slot": "BN",
     "id": 6596,
     "nba": "LAL",
     "pos": "PF,C",
     "draft": 1
    },
    {
-    "name": "Tobias Harris",
+    "name": "Goga Bitadze",
     "slot": "BN",
-    "id": 4901,
-    "nba": "SAS",
-    "pos": "PF",
-    "status": "O",
-    "draft": 1
+    "id": 6206,
+    "nba": "ORL",
+    "pos": "C",
+    "status": "Q",
+    "draft": "FA"
    },
    {
     "name": "Joel Embiid",
@@ -1548,21 +1564,13 @@
     "draft": 20
    },
    {
-    "name": "T.J. McConnell",
-    "slot": "BN",
-    "id": 5582,
-    "nba": "IND",
-    "pos": "PG",
-    "draft": "FA"
-   },
-   {
-    "name": "Jalen Duren",
+    "name": "Tobias Harris",
     "slot": "IL",
-    "id": 6703,
-    "nba": "DET",
-    "pos": "C",
-    "status": "Q",
-    "draft": 29
+    "id": 4901,
+    "nba": "SAS",
+    "pos": "PF",
+    "status": "O",
+    "draft": 1
    },
    {
     "name": "Jalen Johnson",
@@ -1585,20 +1593,20 @@
   ],
   "Splash Brothers": [
    {
-    "name": "Christian Anderson",
+    "name": "Darius Acuff Jr.",
     "slot": "PG",
-    "id": 10575,
-    "nba": "CHA",
+    "id": 10582,
+    "nba": "SAC",
     "pos": "PG",
-    "draft": "FA"
+    "draft": 3
    },
    {
-    "name": "Deni Avdija",
+    "name": "Duncan Robinson",
     "slot": "SG",
-    "id": 6401,
-    "nba": "POR",
-    "pos": "SG,SF,PF",
-    "draft": 27
+    "id": 6073,
+    "nba": "DET",
+    "pos": "SG,SF",
+    "draft": "FA"
    },
    {
     "name": "Ja'Kobe Walter",
@@ -1609,16 +1617,8 @@
     "draft": "FA"
    },
    {
-    "name": "Jake LaRavia",
-    "slot": "SF",
-    "id": 6709,
-    "nba": "LAL",
-    "pos": "SF,PF",
-    "draft": 1
-   },
-   {
     "name": "Dillon Brooks",
-    "slot": "PF",
+    "slot": "SF",
     "id": 5858,
     "nba": "PHX",
     "pos": "SF,PF",
@@ -1626,12 +1626,28 @@
     "draft": 2
    },
    {
-    "name": "Anthony Black",
+    "name": "Isaiah Stewart",
+    "slot": "PF",
+    "id": 6408,
+    "nba": "MEM",
+    "pos": "PF,C",
+    "draft": 1
+   },
+   {
+    "name": "Bam Adebayo",
     "slot": "F",
-    "id": 10095,
-    "nba": "ORL",
-    "pos": "PG,SG,SF",
-    "draft": 2
+    "id": 5827,
+    "nba": "MIA",
+    "pos": "PF,C",
+    "draft": 35
+   },
+   {
+    "name": "Pascal Siakam",
+    "slot": "C",
+    "id": 5658,
+    "nba": "IND",
+    "pos": "PF,C",
+    "draft": 19
    },
    {
     "name": "Naz Reid",
@@ -1642,12 +1658,12 @@
     "draft": 18
    },
    {
-    "name": "Jock Landale",
-    "slot": "C",
-    "id": 6614,
-    "nba": "ATL",
-    "pos": "C",
-    "draft": "FA"
+    "name": "Anthony Black",
+    "slot": "Util",
+    "id": 10095,
+    "nba": "ORL",
+    "pos": "PG,SG,SF",
+    "draft": 2
    },
    {
     "name": "Ivica Zubac",
@@ -1658,40 +1674,24 @@
     "draft": 19
    },
    {
-    "name": "Darius Acuff Jr.",
-    "slot": "Util",
-    "id": 10582,
-    "nba": "SAC",
-    "pos": "PG",
-    "draft": 3
+    "name": "Jake LaRavia",
+    "slot": "BN",
+    "id": 6709,
+    "nba": "LAL",
+    "pos": "SF,PF",
+    "draft": 1
    },
    {
-    "name": "Duncan Robinson",
+    "name": "Deni Avdija",
     "slot": "BN",
-    "id": 6073,
-    "nba": "DET",
-    "pos": "SG,SF",
-    "draft": "FA"
-   },
-   {
-    "name": "Bam Adebayo",
-    "slot": "BN",
-    "id": 5827,
-    "nba": "MIA",
-    "pos": "PF,C",
-    "draft": 35
-   },
-   {
-    "name": "Pascal Siakam",
-    "slot": "BN",
-    "id": 5658,
-    "nba": "IND",
-    "pos": "PF,C",
-    "draft": 19
+    "id": 6401,
+    "nba": "POR",
+    "pos": "SG,SF,PF",
+    "draft": 27
    },
    {
     "name": "Landry Shamet",
-    "slot": "IL",
+    "slot": "BN",
     "id": 6037,
     "nba": "NYK",
     "pos": "SG,SF",
@@ -1727,20 +1727,29 @@
     "draft": 39
    },
    {
-    "name": "Naji Marshall",
+    "name": "Tyler Herro",
     "slot": "SG",
-    "id": 6499,
-    "nba": "DAL",
-    "pos": "SG,SF,PF",
-    "draft": 1
+    "id": 6175,
+    "nba": "MIL",
+    "pos": "PG,SG",
+    "draft": 17
    },
    {
-    "name": "Ja Morant",
+    "name": "Davion Mitchell",
     "slot": "G",
-    "id": 6164,
-    "nba": "POR",
+    "id": 6551,
+    "nba": "MIA",
     "pos": "PG",
-    "draft": 12
+    "status": "P",
+    "draft": 5
+   },
+   {
+    "name": "Michael Porter Jr.",
+    "slot": "SF",
+    "id": 6025,
+    "nba": "NOP",
+    "pos": "SG,SF,PF",
+    "draft": 25
    },
    {
     "name": "Morez Johnson Jr.",
@@ -1751,12 +1760,12 @@
     "draft": "FA"
    },
    {
-    "name": "Mikal Bridges",
+    "name": "Trey Murphy III",
     "slot": "F",
-    "id": 6021,
-    "nba": "NYK",
-    "pos": "SF,PF",
-    "draft": 19
+    "id": 6559,
+    "nba": "BKN",
+    "pos": "SG,SF",
+    "draft": 38
    },
    {
     "name": "John Collins",
@@ -1783,37 +1792,36 @@
     "draft": 23
    },
    {
-    "name": "Trey Murphy III",
+    "name": "Baylor Scheierman",
     "slot": "Util",
-    "id": 6559,
-    "nba": "BKN",
+    "id": 10277,
+    "nba": "BOS",
     "pos": "SG,SF",
-    "draft": 38
+    "draft": "FA"
    },
    {
-    "name": "Michael Porter Jr.",
+    "name": "Mikal Bridges",
     "slot": "BN",
-    "id": 6025,
-    "nba": "NOP",
+    "id": 6021,
+    "nba": "NYK",
+    "pos": "SF,PF",
+    "draft": 19
+   },
+   {
+    "name": "Naji Marshall",
+    "slot": "BN",
+    "id": 6499,
+    "nba": "DAL",
     "pos": "SG,SF,PF",
-    "draft": 25
+    "draft": 1
    },
    {
-    "name": "Tyler Herro",
+    "name": "Ja Morant",
     "slot": "BN",
-    "id": 6175,
-    "nba": "MIL",
-    "pos": "PG,SG",
-    "draft": 17
-   },
-   {
-    "name": "Davion Mitchell",
-    "slot": "BN",
-    "id": 6551,
-    "nba": "MIA",
+    "id": 6164,
+    "nba": "POR",
     "pos": "PG",
-    "status": "P",
-    "draft": 5
+    "draft": 12
    },
    {
     "name": "Terrence Shannon Jr.",
@@ -1881,7 +1889,7 @@
     "id": 6208,
     "nba": "LAL",
     "pos": "SG,SF",
-    "status": "O",
+    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1947,7 +1955,7 @@
     "id": 4840,
     "nba": "DAL",
     "pos": "PG,SG",
-    "status": "O",
+    "status": "Q",
     "draft": 28
    }
   ],
@@ -1969,13 +1977,12 @@
     "draft": 1
    },
    {
-    "name": "Aaron Wiggins",
+    "name": "Derrick White",
     "slot": "G",
-    "id": 6597,
-    "nba": "ATL",
-    "pos": "SG,SF",
-    "status": "O",
-    "draft": 1
+    "id": 5842,
+    "nba": "BOS",
+    "pos": "PG,SG",
+    "draft": 33
    },
    {
     "name": "Jayson Tatum",
@@ -1986,16 +1993,25 @@
     "draft": 61
    },
    {
-    "name": "Cameron Johnson",
+    "name": "Jordan Walsh",
     "slot": "PF",
-    "id": 6173,
-    "nba": "DEN",
+    "id": 10075,
+    "nba": "BOS",
     "pos": "SF,PF",
-    "draft": 2
+    "draft": "FA"
+   },
+   {
+    "name": "Keegan Murray",
+    "slot": "F",
+    "id": 6694,
+    "nba": "SAC",
+    "pos": "SF,PF",
+    "status": "O",
+    "draft": 4
    },
    {
     "name": "Kenrich Williams",
-    "slot": "F",
+    "slot": "C",
     "id": 6076,
     "nba": "OKC",
     "pos": "PF,C",
@@ -2010,14 +2026,6 @@
     "draft": 2
    },
    {
-    "name": "Karl-Anthony Towns",
-    "slot": "C",
-    "id": 5432,
-    "nba": "NYK",
-    "pos": "PF,C",
-    "draft": 47
-   },
-   {
     "name": "Yaxel Lendeborg",
     "slot": "Util",
     "id": 10571,
@@ -2026,37 +2034,37 @@
     "draft": 5
    },
    {
-    "name": "Keegan Murray",
-    "slot": "Util",
-    "id": 6694,
-    "nba": "SAC",
-    "pos": "SF,PF",
-    "status": "O",
-    "draft": 4
-   },
-   {
     "name": "Kris Murray",
-    "slot": "BN",
+    "slot": "Util",
     "id": 10119,
     "nba": "MEM",
     "pos": "SG,SF",
     "draft": "FA"
    },
    {
-    "name": "Derrick White",
+    "name": "Karl-Anthony Towns",
     "slot": "BN",
-    "id": 5842,
-    "nba": "BOS",
-    "pos": "PG,SG",
-    "draft": 33
+    "id": 5432,
+    "nba": "NYK",
+    "pos": "PF,C",
+    "draft": 47
    },
    {
-    "name": "Jordan Walsh",
+    "name": "Aaron Wiggins",
     "slot": "BN",
-    "id": 10075,
-    "nba": "BOS",
+    "id": 6597,
+    "nba": "ATL",
+    "pos": "SG,SF",
+    "status": "O",
+    "draft": 1
+   },
+   {
+    "name": "Cameron Johnson",
+    "slot": "BN",
+    "id": 6173,
+    "nba": "DEN",
     "pos": "SF,PF",
-    "draft": "FA"
+    "draft": 2
    },
    {
     "name": "Darryn Peterson",
