@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20 14:07",
+"updated": "2026-12-20 19:18",
 "source": "ESPN",
 "injuries": [
 {
@@ -86,8 +86,8 @@
 {
 "name": "Noa Essengue",
 "team": "Chicago Bulls",
-"status": "Out",
-"date": "2026-12-19T23:46Z",
+"status": "Day-To-Day",
+"date": "2026-12-20T15:27Z",
 "return": "2026-12-21",
 "type": "Pelvis",
 "note": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports."
@@ -95,8 +95,8 @@
 {
 "name": "Jalen Smith",
 "team": "Chicago Bulls",
-"status": "Out",
-"date": "2026-12-19T23:44Z",
+"status": "Day-To-Day",
+"date": "2026-12-20T15:26Z",
 "return": "2026-12-21",
 "type": "Calf",
 "note": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports."
@@ -118,6 +118,15 @@
 "return": "2027-01-06",
 "type": "Back",
 "note": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs."
+},
+{
+"name": "Kyrie Irving",
+"team": "Dallas Mavericks",
+"status": "Day-To-Day",
+"date": "2026-12-20T15:28Z",
+"return": "2026-12-22",
+"type": "Knee",
+"note": "Irving (knee) has been ruled out for Saturday's game against the Bulls."
 },
 {
 "name": "Sergio de Larrea",
@@ -147,15 +156,6 @@
 "note": "Howard (knee) has been ruled out for Saturday's game against the Bulls."
 },
 {
-"name": "Kyrie Irving",
-"team": "Dallas Mavericks",
-"status": "Out",
-"date": "2026-12-18T22:56Z",
-"return": "2026-12-22",
-"type": "Knee",
-"note": "Irving (knee) has been ruled out for Saturday's game against the Bulls."
-},
-{
 "name": "P.J. Washington",
 "team": "Dallas Mavericks",
 "status": "Out",
@@ -176,8 +176,8 @@
 {
 "name": "Trevon Brazile",
 "team": "Denver Nuggets",
-"status": "Out",
-"date": "2026-12-19T00:20Z",
+"status": "Day-To-Day",
+"date": "2026-12-20T15:30Z",
 "return": "2026-12-21",
 "type": "Thumb",
 "note": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain."
@@ -399,22 +399,31 @@
 "note": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
 },
 {
+"name": "Adou Thiero",
+"team": "Los Angeles Lakers",
+"status": "Day-To-Day",
+"date": "2026-12-20T15:30Z",
+"return": "2026-12-21",
+"type": "Face",
+"note": "Thiero (face) is out for Saturday's game against the Nuggets."
+},
+{
 "name": "Matisse Thybulle",
 "team": "Los Angeles Lakers",
-"status": "Out",
-"date": "2026-12-20T00:41Z",
+"status": "Day-To-Day",
+"date": "2026-12-20T15:29Z",
 "return": "2026-12-21",
 "type": "Knee",
 "note": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports."
 },
 {
-"name": "Adou Thiero",
+"name": "Luka Doncic",
 "team": "Los Angeles Lakers",
-"status": "Out",
-"date": "2026-12-20T00:37Z",
+"status": "Day-To-Day",
+"date": "2026-12-20T15:29Z",
 "return": "2026-12-21",
-"type": "Face",
-"note": "Thiero (face) is out for Saturday's game against the Nuggets."
+"type": "Calf",
+"note": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports."
 },
 {
 "name": "Bronny James",
@@ -426,13 +435,13 @@
 "note": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports."
 },
 {
-"name": "Luka Doncic",
-"team": "Los Angeles Lakers",
+"name": "Cameron Boozer",
+"team": "Memphis Grizzlies",
 "status": "Out",
-"date": "2026-12-19T20:10Z",
+"date": "2026-12-20T16:03Z",
 "return": "2026-12-21",
-"type": "Calf",
-"note": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports."
+"type": "Ankle",
+"note": "Boozer (ankle) has been ruled out for Sunday's game against the Suns."
 },
 {
 "name": "Karim Lopez",
@@ -453,20 +462,11 @@
 "note": "Post (ankle) has been ruled out for Sunday's game against the Suns."
 },
 {
-"name": "Cameron Boozer",
-"team": "Memphis Grizzlies",
-"status": "Out",
-"date": "2026-12-19T23:26Z",
-"return": "2026-12-20",
-"type": "Ankle",
-"note": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns."
-},
-{
 "name": "Lawson Lovering",
 "team": "Memphis Grizzlies",
 "status": "Day-To-Day",
 "date": "2026-12-15T15:22Z",
-"return": "2026-12-19",
+"return": "2026-12-21",
 "type": "Toe",
 "note": "Lovering will come off the bench in Tuesday's tilt with the 76ers."
 },
@@ -734,8 +734,8 @@
 {
 "name": "Goga Bitadze",
 "team": "Orlando Magic",
-"status": "Out",
-"date": "2026-12-20T02:47Z",
+"status": "Day-To-Day",
+"date": "2026-12-20T15:25Z",
 "return": "2026-12-21",
 "type": "Shoulder",
 "note": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes."
@@ -807,7 +807,7 @@
 "name": "Luke Kennard",
 "team": "Phoenix Suns",
 "status": "Out",
-"date": "2026-12-20T10:01Z",
+"date": "2026-12-20T16:02Z",
 "return": "2026-12-20",
 "type": "Back",
 "note": "Kennard (back) is questionable to play Sunday against the Grizzlies."
