@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 01:01",
+ "updated": "2026-12-20 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -114,7 +114,6 @@
     "id": 5506,
     "nba": "CHI",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": 10
    },
    {
@@ -227,13 +226,12 @@
     "draft": "FA"
    },
    {
-    "name": "Luka Dončić",
+    "name": "Ziaire Williams",
     "slot": "SG",
-    "id": 6014,
+    "id": 6552,
     "nba": "LAL",
-    "pos": "PG,SG",
-    "status": "O",
-    "draft": 73
+    "pos": "SG,SF",
+    "draft": "FA"
    },
    {
     "name": "Jamal Shead",
@@ -277,12 +275,11 @@
     "draft": 18
    },
    {
-    "name": "Steven Adams",
+    "name": "Marvin Bagley III",
     "slot": "C",
-    "id": 5163,
-    "nba": "HOU",
-    "pos": "C",
-    "status": "Q",
+    "id": 5959,
+    "nba": "DEN",
+    "pos": "PF,C",
     "draft": "FA"
    },
    {
@@ -325,6 +322,15 @@
     "nba": "BOS",
     "pos": "C",
     "draft": 1
+   },
+   {
+    "name": "Luka Dončić",
+    "slot": "IL",
+    "id": 6014,
+    "nba": "LAL",
+    "pos": "PG,SG",
+    "status": "O",
+    "draft": 73
    }
   ],
   "BÇ": [
@@ -435,12 +441,12 @@
   ],
   "EAH Seniors": [
    {
-    "name": "Stephen Curry",
+    "name": "Jrue Holiday",
     "slot": "PG",
-    "id": 4612,
-    "nba": "GSW",
-    "pos": "PG",
-    "draft": 34
+    "id": 4622,
+    "nba": "POR",
+    "pos": "PG,SG",
+    "draft": 2
    },
    {
     "name": "Kevin Porter Jr.",
@@ -516,6 +522,15 @@
     "draft": "FA"
    },
    {
+    "name": "Stephen Curry",
+    "slot": "BN",
+    "id": 4612,
+    "nba": "GSW",
+    "pos": "PG",
+    "status": "Q",
+    "draft": 34
+   },
+   {
     "name": "Sam Hauser",
     "slot": "BN",
     "id": 6619,
@@ -524,29 +539,12 @@
     "draft": "FA"
    },
    {
-    "name": "Isaiah Jackson",
-    "slot": "BN",
-    "id": 6564,
-    "nba": "LAC",
-    "pos": "C",
-    "status": "Q",
-    "draft": 1
-   },
-   {
     "name": "LeBron James",
     "slot": "BN",
     "id": 3704,
     "nba": "PHI",
     "pos": "SF,PF",
     "draft": 27
-   },
-   {
-    "name": "Jrue Holiday",
-    "slot": "IL",
-    "id": 4622,
-    "nba": "POR",
-    "pos": "PG,SG",
-    "draft": 2
    },
    {
     "name": "Myles Turner",
@@ -752,20 +750,20 @@
     "draft": 7
    },
    {
-    "name": "Jabari Smith Jr.",
-    "slot": "C",
-    "id": 6693,
-    "nba": "HOU",
-    "pos": "PF,C",
-    "draft": 10
-   },
-   {
     "name": "Yves Missi",
     "slot": "C",
     "id": 10289,
     "nba": "NOP",
     "pos": "C",
     "draft": 1
+   },
+   {
+    "name": "Nikola Vučević",
+    "slot": "C",
+    "id": 4897,
+    "nba": "ORL",
+    "pos": "C",
+    "draft": 3
    },
    {
     "name": "Amen Thompson",
@@ -784,6 +782,14 @@
     "draft": 6
    },
    {
+    "name": "Jabari Smith Jr.",
+    "slot": "BN",
+    "id": 6693,
+    "nba": "HOU",
+    "pos": "PF,C",
+    "draft": 10
+   },
+   {
     "name": "Ryan Rollins",
     "slot": "BN",
     "id": 6734,
@@ -792,30 +798,21 @@
     "draft": 22
    },
    {
-    "name": "Scottie Barnes",
+    "name": "Egor Dëmin",
     "slot": "BN",
+    "id": 10445,
+    "nba": "BKN",
+    "pos": "PG,SG",
+    "draft": 3
+   },
+   {
+    "name": "Scottie Barnes",
+    "slot": "IL",
     "id": 6515,
     "nba": "TOR",
     "pos": "SF,PF,C",
     "status": "O",
     "draft": 58
-   },
-   {
-    "name": "Justin Champagnie",
-    "slot": "BN",
-    "id": 6632,
-    "nba": "WAS",
-    "pos": "SF,PF",
-    "status": "O",
-    "draft": "FA"
-   },
-   {
-    "name": "Egor Dëmin",
-    "slot": "IL",
-    "id": 10445,
-    "nba": "BKN",
-    "pos": "PG,SG",
-    "draft": 3
    },
    {
     "name": "Keldon Johnson",
@@ -843,7 +840,6 @@
     "id": 6433,
     "nba": "CHI",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -900,7 +896,7 @@
     "id": 6402,
     "nba": "CHI",
     "pos": "PF,C",
-    "status": "D",
+    "status": "O",
     "draft": 1
    },
    {
@@ -960,7 +956,7 @@
     "id": 5754,
     "nba": "OKC",
     "pos": "SG,SF",
-    "status": "Q",
+    "status": "O",
     "draft": 1
    },
    {
@@ -1116,12 +1112,12 @@
     "draft": 8
    },
    {
-    "name": "Corey Kispert",
+    "name": "Zach LaVine",
     "slot": "SG",
-    "id": 6557,
-    "nba": "ATL",
-    "pos": "SG,SF",
-    "draft": "FA"
+    "id": 5324,
+    "nba": "SAC",
+    "pos": "PG,SG,SF",
+    "draft": 9
    },
    {
     "name": "Christian Braun",
@@ -1164,20 +1160,20 @@
     "draft": 28
    },
    {
-    "name": "Alex Sarr",
+    "name": "Wendell Carter Jr.",
     "slot": "C",
+    "id": 6018,
+    "nba": "ORL",
+    "pos": "C",
+    "draft": 3
+   },
+   {
+    "name": "Alex Sarr",
+    "slot": "Util",
     "id": 10294,
     "nba": "WAS",
     "pos": "C",
     "draft": 19
-   },
-   {
-    "name": "Zach LaVine",
-    "slot": "Util",
-    "id": 5324,
-    "nba": "SAC",
-    "pos": "PG,SG,SF",
-    "draft": 9
    },
    {
     "name": "Alperen Şengün",
@@ -1219,15 +1215,6 @@
     "pos": "SF,PF",
     "status": "O",
     "draft": 24
-   },
-   {
-    "name": "Wendell Carter Jr.",
-    "slot": "IL",
-    "id": 6018,
-    "nba": "ORL",
-    "pos": "C",
-    "status": "Q",
-    "draft": 3
    }
   ],
   "Los Gerseii": [
@@ -1341,7 +1328,7 @@
     "id": 6751,
     "nba": "PHX",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": 2
    }
   ],
@@ -1352,7 +1339,6 @@
     "id": 6548,
     "nba": "CHI",
     "pos": "PG,SG",
-    "status": "P",
     "draft": 42
    },
    {
@@ -1449,7 +1435,7 @@
     "id": 5295,
     "nba": "LAC",
     "pos": "PF,C",
-    "status": "P",
+    "status": "O",
     "draft": 6
    },
    {
@@ -1517,6 +1503,7 @@
     "id": 6206,
     "nba": "ORL",
     "pos": "C",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1549,6 +1536,7 @@
     "id": 4901,
     "nba": "SAS",
     "pos": "PF",
+    "status": "O",
     "draft": 1
    },
    {
@@ -1597,7 +1585,7 @@
   ],
   "Splash Brothers": [
    {
-    "name": "Christian Anderson Jr.",
+    "name": "Christian Anderson",
     "slot": "PG",
     "id": 10575,
     "nba": "CHA",
@@ -1634,7 +1622,7 @@
     "id": 5858,
     "nba": "PHX",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "D",
     "draft": 2
    },
    {
@@ -1816,7 +1804,6 @@
     "id": 6175,
     "nba": "MIL",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": 17
    },
    {
@@ -1894,7 +1881,7 @@
     "id": 6208,
     "nba": "LAL",
     "pos": "SG,SF",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -2044,7 +2031,7 @@
     "id": 6694,
     "nba": "SAC",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 4
    },
    {
