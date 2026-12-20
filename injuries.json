@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20 01:01",
+"updated": "2026-12-20 03:00",
 "source": "ESPN",
 "injuries": [
 {
@@ -84,13 +84,22 @@
 "note": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports."
 },
 {
-"name": "Norman Powell",
+"name": "Noa Essengue",
 "team": "Chicago Bulls",
-"status": "Day-To-Day",
-"date": "2026-12-19T19:47Z",
-"return": "2026-12-19",
-"type": "Illness",
-"note": "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks."
+"status": "Out",
+"date": "2026-12-19T23:46Z",
+"return": "2026-12-21",
+"type": "Pelvis",
+"note": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports."
+},
+{
+"name": "Jalen Smith",
+"team": "Chicago Bulls",
+"status": "Out",
+"date": "2026-12-19T23:44Z",
+"return": "2026-12-21",
+"type": "Calf",
+"note": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports."
 },
 {
 "name": "Patrick Williams",
@@ -100,33 +109,6 @@
 "return": "2026-12-19",
 "type": "Hamstring",
 "note": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks."
-},
-{
-"name": "Jalen Smith",
-"team": "Chicago Bulls",
-"status": "Day-To-Day",
-"date": "2026-12-19T19:43Z",
-"return": "2026-12-19",
-"type": "Calf",
-"note": "Smith (calf) is listed as doubtful for Saturday's game versus Dallas."
-},
-{
-"name": "Tre Jones",
-"team": "Chicago Bulls",
-"status": "Day-To-Day",
-"date": "2026-12-19T19:40Z",
-"return": "2026-12-19",
-"type": "Illness",
-"note": "Jones is questionable for Saturday's game against Dallas due to an illness."
-},
-{
-"name": "Noa Essengue",
-"team": "Chicago Bulls",
-"status": "Day-To-Day",
-"date": "2026-12-19T19:36Z",
-"return": "2026-12-19",
-"type": "Pelvis",
-"note": "Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion."
 },
 {
 "name": "Josh Giddey",
@@ -159,10 +141,10 @@
 "name": "Sergio de Larrea",
 "team": "Dallas Mavericks",
 "status": "Out",
-"date": "2026-12-19T19:30Z",
-"return": "2026-12-19",
+"date": "2026-12-19T23:24Z",
+"return": "2026-12-22",
 "type": "Knee",
-"note": "De Larrea (knee) is listed as doubtful for Saturday's game against the Bulls."
+"note": "De Larrea (knee) won't play Saturday versus the Bulls."
 },
 {
 "name": "Tarik Biberovic",
@@ -219,31 +201,31 @@
 "note": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain."
 },
 {
-"name": "Jalen Duren",
-"team": "Detroit Pistons",
-"status": "Day-To-Day",
-"date": "2026-12-19T03:37Z",
-"return": "2026-12-20",
-"type": "Hamstring",
-"note": "Duren (hamstring) won't play in Friday's game against Cleveland, Hunter Patterson of The Athletic reports."
-},
-{
 "name": "Javonte Green",
 "team": "Detroit Pistons",
 "status": "Out",
-"date": "2026-12-18T18:12Z",
+"date": "2026-12-19T22:36Z",
 "return": "2026-12-20",
 "type": "Groin",
-"note": "Green (adductor) has been ruled out for Friday's game against the Cavaliers."
+"note": "Green (adductor) is questionable for Sunday's game against the Celtics."
 },
 {
 "name": "Paul Reed",
 "team": "Detroit Pistons",
 "status": "Out",
-"date": "2026-12-18T18:00Z",
+"date": "2026-12-19T22:32Z",
 "return": "2026-12-20",
 "type": "Ankle",
-"note": "Reed (ankle) has been ruled out for Friday's game against the Cavaliers."
+"note": "Reed (ankle) is questionable to face the Celtics on Sunday."
+},
+{
+"name": "Jalen Duren",
+"team": "Detroit Pistons",
+"status": "Day-To-Day",
+"date": "2026-12-19T22:30Z",
+"return": "2026-12-20",
+"type": "Hamstring",
+"note": "Duren (hamstring) is questionable for Sunday's game in Boston."
 },
 {
 "name": "Cade Cunningham",
@@ -264,22 +246,40 @@
 "note": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
 },
 {
+"name": "Gui Santos",
+"team": "Golden State Warriors",
+"status": "Day-To-Day",
+"date": "2026-12-19T23:13Z",
+"return": "2026-12-20",
+"type": "Pelvis",
+"note": "Santos (pelvic contusion) is listed as questionable for Sunday's game versus Milwaukee."
+},
+{
 "name": "De'Anthony Melton",
 "team": "Golden State Warriors",
 "status": "Day-To-Day",
-"date": "2026-12-19T04:47Z",
+"date": "2026-12-19T23:09Z",
 "return": "2026-12-20",
 "type": "Knee",
-"note": "Melton (knee) has been ruled out for Friday's game at Toronto."
+"note": "Melton (knee) is listed as questionable for Sunday's game against the Bucks."
 },
 {
 "name": "Draymond Green",
 "team": "Golden State Warriors",
 "status": "Day-To-Day",
-"date": "2026-12-19T04:47Z",
+"date": "2026-12-19T23:00Z",
 "return": "2026-12-20",
 "type": "Abdomen",
-"note": "Green (abdomen) has been ruled out for Friday's game against the Raptors."
+"note": "Green (abdomen) is questionable to face the Bucks on Sunday."
+},
+{
+"name": "Stephen Curry",
+"team": "Golden State Warriors",
+"status": "Day-To-Day",
+"date": "2026-12-19T22:59Z",
+"return": "2026-12-20",
+"type": "Elbow",
+"note": "Curry (elbow) is questionable for Sunday's game against the Bucks."
 },
 {
 "name": "Moses Moody",
@@ -311,11 +311,11 @@
 {
 "name": "Steven Adams",
 "team": "Houston Rockets",
-"status": "Day-To-Day",
-"date": "2026-12-19T05:11Z",
-"return": "2026-12-20",
+"status": "Out",
+"date": "2026-12-19T22:26Z",
+"return": "2026-12-23",
 "type": "Back",
-"note": "Adams (back) has been ruled out for Friday's game at Memphis."
+"note": "Adams (back) won't play Sunday in Toronto."
 },
 {
 "name": "Tyrese Haliburton",
@@ -444,22 +444,31 @@
 "note": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports."
 },
 {
-"name": "Quinten Post",
-"team": "Memphis Grizzlies",
-"status": "Day-To-Day",
-"date": "2026-12-19T05:10Z",
-"return": "2026-12-20",
-"type": "Ankle",
-"note": "Post (ankle) has been ruled out for Friday's game against Houston."
-},
-{
 "name": "Karim Lopez",
 "team": "Memphis Grizzlies",
 "status": "Out",
-"date": "2026-12-15T23:20Z",
+"date": "2026-12-19T23:30Z",
 "return": "2026-12-21",
 "type": "Hamstring",
-"note": "Lopez (hamstring) has been ruled out for Wednesday's game against the Heat."
+"note": "Lopez (hamstring) has been ruled out for Sunday's game against Phoenix."
+},
+{
+"name": "Quinten Post",
+"team": "Memphis Grizzlies",
+"status": "Out",
+"date": "2026-12-19T23:29Z",
+"return": "2026-12-21",
+"type": "Ankle",
+"note": "Post (ankle) has been ruled out for Sunday's game against the Suns."
+},
+{
+"name": "Cameron Boozer",
+"team": "Memphis Grizzlies",
+"status": "Out",
+"date": "2026-12-19T23:26Z",
+"return": "2026-12-20",
+"type": "Ankle",
+"note": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns."
 },
 {
 "name": "Lawson Lovering",
@@ -478,15 +487,6 @@
 "return": "2027-01-03",
 "type": "Hamstring",
 "note": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
-},
-{
-"name": "Cameron Boozer",
-"team": "Memphis Grizzlies",
-"status": "Out",
-"date": "2026-11-23T23:07Z",
-"return": "2026-12-21",
-"type": "Ankle",
-"note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports."
 },
 {
 "name": "GG Jackson",
@@ -525,40 +525,31 @@
 "note": "Mitchell (hamstring) is probable for Sunday's game against the Kings."
 },
 {
-"name": "Tyler Herro",
-"team": "Milwaukee Bucks",
-"status": "Day-To-Day",
-"date": "2026-12-19T05:03Z",
-"return": "2026-12-20",
-"type": "Foot",
-"note": "Herro (foot) has been ruled out for Friday's game against the Suns."
-},
-{
 "name": "Nate Ament",
 "team": "Milwaukee Bucks",
 "status": "Day-To-Day",
-"date": "2026-12-19T05:03Z",
+"date": "2026-12-19T22:48Z",
 "return": "2026-12-20",
 "type": "Back",
-"note": "Ament (back) is listed as out for Friday's game against the Suns."
+"note": "Ament (back) is questionable for Sunday's game against Golden State."
 },
 {
 "name": "Caris LeVert",
 "team": "Milwaukee Bucks",
 "status": "Day-To-Day",
-"date": "2026-12-19T05:02Z",
+"date": "2026-12-19T22:47Z",
 "return": "2026-12-20",
 "type": "Knee",
-"note": "LeVert (knee) won't play Friday against the Suns."
+"note": "LeVert (knee) is questionable for Sunday's game versus the Warriors."
 },
 {
 "name": "Jaime Jaquez Jr.",
 "team": "Milwaukee Bucks",
 "status": "Out",
-"date": "2026-12-17T22:54Z",
-"return": "2026-12-20",
+"date": "2026-12-19T22:44Z",
+"return": "2026-12-21",
 "type": "Ankle",
-"note": "Jaquez (ankle) is listed as out for Friday's game versus Phoenix."
+"note": "Jaquez (ankle) won't play Sunday against the Warriors."
 },
 {
 "name": "Myles Turner",
@@ -606,31 +597,40 @@
 "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced."
 },
 {
-"name": "Bryce McGowens",
-"team": "New Orleans Pelicans",
-"status": "Day-To-Day",
-"date": "2026-12-19T05:09Z",
-"return": "2026-12-20",
-"type": "Illness",
-"note": "McGowens (illness) is out for Friday's game against the Kings."
-},
-{
 "name": "Bennedict Mathurin",
 "team": "New Orleans Pelicans",
 "status": "Out",
-"date": "2026-12-17T20:37Z",
+"date": "2026-12-19T22:31Z",
 "return": "2026-12-26",
 "type": "Foot",
-"note": "Mathurin (foot) has been ruled out for Friday's game against the Kings."
+"note": "Mathurin (foot) won't play in Sunday's game versus San Antonio."
 },
 {
 "name": "Karlo Matkovic",
 "team": "New Orleans Pelicans",
 "status": "Out",
-"date": "2026-12-17T20:34Z",
+"date": "2026-12-19T22:25Z",
 "return": "2026-12-26",
 "type": "Achilles",
-"note": "Matkovic (Achilles) has been ruled out for Friday's game against the Kings."
+"note": "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs."
+},
+{
+"name": "Bryce McGowens",
+"team": "New Orleans Pelicans",
+"status": "Day-To-Day",
+"date": "2026-12-19T22:23Z",
+"return": "2026-12-20",
+"type": "Illness",
+"note": "McGowens (illness) is probable to face the Spurs on Sunday."
+},
+{
+"name": "Trendon Watford",
+"team": "New Orleans Pelicans",
+"status": "Day-To-Day",
+"date": "2026-12-19T22:23Z",
+"return": "2026-12-20",
+"type": "Ankle",
+"note": "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain."
 },
 {
 "name": "AJ Johnson",
@@ -678,6 +678,24 @@
 "note": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports."
 },
 {
+"name": "Alex Caruso",
+"team": "Oklahoma City Thunder",
+"status": "Out",
+"date": "2026-12-19T22:54Z",
+"return": "2026-12-22",
+"type": "Ankle",
+"note": "Caruso (ankle) is out for Sunday's game in Atlanta."
+},
+{
+"name": "Jaylin Williams",
+"team": "Oklahoma City Thunder",
+"status": "Day-To-Day",
+"date": "2026-12-19T22:52Z",
+"return": "2026-12-20",
+"type": "Back",
+"note": "Williams (back) is listed as questionable for Sunday's game against the Hawks."
+},
+{
 "name": "Ajay Mitchell",
 "team": "Oklahoma City Thunder",
 "status": "Out",
@@ -685,24 +703,6 @@
 "return": "2027-10-01",
 "type": "Knee",
 "note": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
-},
-{
-"name": "Alex Caruso",
-"team": "Oklahoma City Thunder",
-"status": "Day-To-Day",
-"date": "2026-12-19T04:50Z",
-"return": "2026-12-20",
-"type": "Ankle",
-"note": "Caruso (ankle) won't play in Friday's game against the Hornets."
-},
-{
-"name": "Jaylin Williams",
-"team": "Oklahoma City Thunder",
-"status": "Day-To-Day",
-"date": "2026-12-19T02:35Z",
-"return": "2026-12-20",
-"type": "Back",
-"note": "Williams exited Friday's 121-109 loss to the Hornets in the third quarter due to an apparent back injury and didn't return, finishing with three points (1-5 FG, 1-4 3Pt), five rebounds and an assist across 16 minutes."
 },
 {
 "name": "Jalen Williams",
@@ -739,15 +739,6 @@
 "return": "2027-01-02",
 "type": "Knee",
 "note": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
-},
-{
-"name": "Wendell Carter Jr.",
-"team": "Orlando Magic",
-"status": "Day-To-Day",
-"date": "2026-12-19T18:22Z",
-"return": "2026-12-19",
-"type": "Ankle",
-"note": "Carter (ankle) is listed as questionable for Saturday's game in Atlanta."
 },
 {
 "name": "Noah Penda",
@@ -816,17 +807,17 @@
 "name": "Luke Kennard",
 "team": "Phoenix Suns",
 "status": "Out",
-"date": "2026-12-19T21:51Z",
+"date": "2026-12-19T23:53Z",
 "return": "2026-12-20",
 "type": "Back",
-"note": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports."
+"note": "Kennard (back) is questionable to play Sunday against the Grizzlies."
 },
 {
 "name": "Collin Gillespie",
 "team": "Phoenix Suns",
-"status": "Day-To-Day",
-"date": "2026-12-19T05:00Z",
-"return": "2026-12-20",
+"status": "Out",
+"date": "2026-12-19T23:53Z",
+"return": "2026-12-21",
 "type": "Ankle",
 "note": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks."
 },
@@ -887,11 +878,11 @@
 {
 "name": "Keegan Murray",
 "team": "Sacramento Kings",
-"status": "Day-To-Day",
-"date": "2026-12-19T05:09Z",
-"return": "2026-12-20",
+"status": "Out",
+"date": "2026-12-19T22:22Z",
+"return": "2026-12-21",
 "type": "Ankle",
-"note": "Murray (ankle) is listed as out for Friday's game against New Orleans."
+"note": "Murray (ankle) has been ruled out for Sunday's game against the Heat."
 },
 {
 "name": "Ben Simmons",
@@ -1011,13 +1002,22 @@
 "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports."
 },
 {
+"name": "Tre Johnson",
+"team": "Washington Wizards",
+"status": "Day-To-Day",
+"date": "2026-12-19T21:56Z",
+"return": "2026-12-20",
+"type": "Knee",
+"note": "Johnson is questionable for Sunday's game against the Nets with a right knee contusion."
+},
+{
 "name": "Anthony Davis",
 "team": "Washington Wizards",
 "status": "Day-To-Day",
-"date": "2026-12-19T04:49Z",
+"date": "2026-12-19T21:50Z",
 "return": "2026-12-20",
 "type": "Back",
-"note": "Davis (back) has been ruled out for Friday's game against the Knicks."
+"note": "Davis (back) is questionable for Sunday's game in Brooklyn."
 },
 {
 "name": "Tristan Vukcevic",
