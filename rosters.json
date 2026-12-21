@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 20:01",
+ "updated": "2026-12-22 01:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -332,12 +332,12 @@
   ],
   "BÇ": [
    {
-    "name": "Mikel Brown Jr.",
+    "name": "Dylan Harper",
     "slot": "PG",
-    "id": 10588,
-    "nba": "BKN",
-    "pos": "PG",
-    "draft": 1
+    "id": 10467,
+    "nba": "SAS",
+    "pos": "PG,SG,SF",
+    "draft": 11
    },
    {
     "name": "Donovan Mitchell",
@@ -356,12 +356,12 @@
     "draft": 11
    },
    {
-    "name": "Dylan Harper",
+    "name": "Ousmane Dieng",
     "slot": "SF",
-    "id": 10467,
-    "nba": "SAS",
-    "pos": "PG,SG,SF",
-    "draft": 11
+    "id": 6701,
+    "nba": "MIL",
+    "pos": "SF,PF",
+    "draft": "FA"
    },
    {
     "name": "Julius Randle",
@@ -380,20 +380,20 @@
     "draft": 1
    },
    {
+    "name": "Nikola Jović",
+    "slot": "C",
+    "id": 6717,
+    "nba": "MIA",
+    "pos": "PF,C",
+    "draft": "FA"
+   },
+   {
     "name": "Isaiah Hartenstein",
     "slot": "C",
     "id": 5856,
     "nba": "OKC",
     "pos": "C",
     "draft": 9
-   },
-   {
-    "name": "Day'Ron Sharpe",
-    "slot": "C",
-    "id": 6571,
-    "nba": "BKN",
-    "pos": "C",
-    "draft": 8
    },
    {
     "name": "Josh Hart",
@@ -412,6 +412,14 @@
     "draft": 31
    },
    {
+    "name": "Isaiah Joe",
+    "slot": "BN",
+    "id": 6441,
+    "nba": "DET",
+    "pos": "SG,SF",
+    "draft": "FA"
+   },
+   {
     "name": "Jaren Jackson Jr.",
     "slot": "BN",
     "id": 6015,
@@ -428,12 +436,22 @@
     "draft": 16
    },
    {
-    "name": "Isaiah Joe",
-    "slot": "BN",
-    "id": 6441,
-    "nba": "DET",
-    "pos": "SG,SF",
-    "draft": "FA"
+    "name": "Day'Ron Sharpe",
+    "slot": "IL",
+    "id": 6571,
+    "nba": "BKN",
+    "pos": "C",
+    "status": "O",
+    "draft": 8
+   },
+   {
+    "name": "Mikel Brown Jr.",
+    "slot": "IL",
+    "id": 10588,
+    "nba": "BKN",
+    "pos": "PG",
+    "status": "O",
+    "draft": 1
    }
   ],
   "EAH Seniors": [
@@ -712,6 +730,7 @@
     "id": 10445,
     "nba": "BKN",
     "pos": "PG,SG",
+    "status": "P",
     "draft": 3
    },
    {
@@ -886,6 +905,7 @@
     "id": 5840,
     "nba": "MIL",
     "pos": "SF,PF",
+    "status": "O",
     "draft": 1
    },
    {
@@ -911,6 +931,7 @@
     "id": 10094,
     "nba": "SAS",
     "pos": "C",
+    "status": "O",
     "draft": 90
    },
    {
@@ -1158,6 +1179,14 @@
     "draft": "FA"
    },
    {
+    "name": "Wendell Carter Jr.",
+    "slot": "C",
+    "id": 6018,
+    "nba": "ORL",
+    "pos": "C",
+    "draft": 3
+   },
+   {
     "name": "Onyeka Okongwu",
     "slot": "C",
     "id": 6398,
@@ -1167,19 +1196,11 @@
    },
    {
     "name": "Alex Sarr",
-    "slot": "C",
+    "slot": "Util",
     "id": 10294,
     "nba": "WAS",
     "pos": "C",
     "draft": 19
-   },
-   {
-    "name": "Wendell Carter Jr.",
-    "slot": "Util",
-    "id": 6018,
-    "nba": "ORL",
-    "pos": "C",
-    "draft": 3
    },
    {
     "name": "Zaccharie Risacher",
@@ -1287,7 +1308,7 @@
     "id": 6568,
     "nba": "MIN",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1371,6 +1392,7 @@
     "id": 6403,
     "nba": "SAS",
     "pos": "SG,SF",
+    "status": "O",
     "draft": 1
    },
    {
@@ -1379,6 +1401,7 @@
     "id": 6720,
     "nba": "CLE",
     "pos": "SF,PF",
+    "status": "Q",
     "draft": 6
    },
    {
@@ -1387,7 +1410,6 @@
     "id": 5295,
     "nba": "LAC",
     "pos": "PF,C",
-    "status": "O",
     "draft": 6
    },
    {
@@ -1629,6 +1651,7 @@
     "id": 6408,
     "nba": "MEM",
     "pos": "PF,C",
+    "status": "Q",
     "draft": 1
    },
    {
@@ -1677,7 +1700,7 @@
     "id": 5858,
     "nba": "PHX",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 2
    },
    {
@@ -1731,6 +1754,7 @@
     "id": 6167,
     "nba": "LAC",
     "pos": "PG",
+    "status": "O",
     "draft": 23
    },
    {
@@ -1764,6 +1788,7 @@
     "id": 6025,
     "nba": "NOP",
     "pos": "SG,SF,PF",
+    "status": "Q",
     "draft": 25
    },
    {
@@ -1772,6 +1797,7 @@
     "id": 6559,
     "nba": "BKN",
     "pos": "SG,SF",
+    "status": "O",
     "draft": 38
    },
    {
@@ -1828,7 +1854,7 @@
     "id": 6175,
     "nba": "MIL",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": 17
    },
    {
@@ -1953,7 +1979,7 @@
     "id": 4840,
     "nba": "DAL",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": 28
    }
   ],
@@ -2004,7 +2030,7 @@
     "id": 6694,
     "nba": "SAC",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 4
    },
    {
