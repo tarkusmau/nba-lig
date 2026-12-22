@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 01:01",
+ "updated": "2026-12-22 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -326,7 +326,6 @@
     "id": 5292,
     "nba": "MIA",
     "pos": "SG,SF,PF",
-    "status": "Q",
     "draft": 5
    }
   ],
@@ -469,7 +468,6 @@
     "id": 4622,
     "nba": "POR",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": 2
    },
    {
@@ -518,6 +516,7 @@
     "id": 6038,
     "nba": "POR",
     "pos": "C",
+    "status": "Q",
     "draft": "FA"
    },
    {
@@ -542,6 +541,7 @@
     "id": 10340,
     "nba": "MEM",
     "pos": "SG,SF",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -730,7 +730,6 @@
     "id": 10445,
     "nba": "BKN",
     "pos": "PG,SG",
-    "status": "P",
     "draft": 3
    },
    {
@@ -854,7 +853,6 @@
     "id": 10592,
     "nba": "MEM",
     "pos": "PF,C",
-    "status": "O",
     "draft": 25
    }
   ],
@@ -983,7 +981,7 @@
     "id": 5754,
     "nba": "OKC",
     "pos": "SG,SF",
-    "status": "Q",
+    "status": "O",
     "draft": 1
    },
    {
@@ -1299,7 +1297,6 @@
     "id": 6219,
     "nba": "CHI",
     "pos": "C",
-    "status": "P",
     "draft": 4
    },
    {
@@ -1401,7 +1398,7 @@
     "id": 6720,
     "nba": "CLE",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 6
    },
    {
@@ -1581,7 +1578,7 @@
     "id": 6703,
     "nba": "DET",
     "pos": "C",
-    "status": "Q",
+    "status": "O",
     "draft": 29
    },
    {
@@ -1651,7 +1648,6 @@
     "id": 6408,
     "nba": "MEM",
     "pos": "PF,C",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -1763,7 +1759,6 @@
     "id": 10280,
     "nba": "MIN",
     "pos": "SG,SF",
-    "status": "O",
     "draft": "FA"
    },
    {
@@ -1784,21 +1779,11 @@
    },
    {
     "name": "Michael Porter Jr.",
-    "slot": "PF",
+    "slot": "F",
     "id": 6025,
     "nba": "NOP",
     "pos": "SG,SF,PF",
-    "status": "Q",
     "draft": 25
-   },
-   {
-    "name": "Trey Murphy III",
-    "slot": "F",
-    "id": 6559,
-    "nba": "BKN",
-    "pos": "SG,SF",
-    "status": "O",
-    "draft": 38
    },
    {
     "name": "John Collins",
@@ -1822,6 +1807,7 @@
     "id": 6164,
     "nba": "POR",
     "pos": "PG",
+    "status": "O",
     "draft": 12
    },
    {
@@ -1846,7 +1832,17 @@
     "id": 6499,
     "nba": "DAL",
     "pos": "SG,SF,PF",
+    "status": "Q",
     "draft": 1
+   },
+   {
+    "name": "Trey Murphy III",
+    "slot": "IL",
+    "id": 6559,
+    "nba": "BKN",
+    "pos": "SG,SF",
+    "status": "O",
+    "draft": 38
    },
    {
     "name": "Tyler Herro",
@@ -1914,7 +1910,6 @@
     "id": 6208,
     "nba": "LAL",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": "FA"
    },
    {
