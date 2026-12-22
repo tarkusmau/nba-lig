@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 20:01",
+ "updated": "2026-12-23 01:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -452,7 +452,7 @@
     "id": 4612,
     "nba": "GSW",
     "pos": "PG",
-    "status": "Q",
+    "status": "O",
     "draft": 34
    },
    {
@@ -636,7 +636,7 @@
     "id": 6581,
     "nba": "BOS",
     "pos": "C",
-    "status": "Q",
+    "status": "P",
     "draft": 4
    },
    {
@@ -805,21 +805,21 @@
     "draft": 6
    },
    {
-    "name": "Jabari Smith Jr.",
-    "slot": "BN",
-    "id": 6693,
-    "nba": "HOU",
-    "pos": "PF,C",
-    "status": "Q",
-    "draft": 10
-   },
-   {
     "name": "Corey Kispert",
     "slot": "BN",
     "id": 6557,
     "nba": "ATL",
     "pos": "SG,SF",
     "draft": "FA"
+   },
+   {
+    "name": "Jabari Smith Jr.",
+    "slot": "IL",
+    "id": 6693,
+    "nba": "HOU",
+    "pos": "PF,C",
+    "status": "O",
+    "draft": 10
    },
    {
     "name": "Scottie Barnes",
@@ -896,7 +896,7 @@
     "id": 5069,
     "nba": "GSW",
     "pos": "PF,C",
-    "status": "Q",
+    "status": "O",
     "draft": 1
    },
    {
@@ -914,7 +914,6 @@
     "id": 10094,
     "nba": "SAS",
     "pos": "C",
-    "status": "P",
     "draft": 90
    },
    {
@@ -947,7 +946,7 @@
     "id": 6402,
     "nba": "CHI",
     "pos": "PF,C",
-    "status": "Q",
+    "status": "O",
     "draft": 1
    },
    {
@@ -1041,6 +1040,7 @@
     "id": 6595,
     "nba": "GSW",
     "pos": "C",
+    "status": "P",
     "draft": "FA"
    },
    {
@@ -1373,7 +1373,6 @@
     "id": 6403,
     "nba": "SAS",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -1777,6 +1776,7 @@
     "id": 5832,
     "nba": "DET",
     "pos": "PF,C",
+    "status": "Q",
     "draft": 8
    },
    {
@@ -1894,6 +1894,7 @@
     "id": 6707,
     "nba": "HOU",
     "pos": "SG,SF,PF",
+    "status": "Q",
     "draft": 2
    },
    {

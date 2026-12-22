@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 20:01",
+ "updated": "2026-12-23 01:01",
  "note": "Yahoo tarihleri (ABD saati)",
  "days": {
   "2026-12-22": {
@@ -292,7 +292,7 @@
      "nba": "GSW",
      "pos": "PG",
      "game": "vs DAL 10:30 pm",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "SG",
@@ -436,7 +436,7 @@
      "name": "Neemias Queta",
      "nba": "BOS",
      "pos": "C",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "C",
@@ -568,16 +568,16 @@
     },
     {
      "slot": "BN",
-     "name": "Jabari Smith Jr.",
-     "nba": "HOU",
-     "pos": "PF,C",
-     "status": "Q"
-    },
-    {
-     "slot": "BN",
      "name": "Corey Kispert",
      "nba": "ATL",
      "pos": "SG,SF"
+    },
+    {
+     "slot": "IL",
+     "name": "Jabari Smith Jr.",
+     "nba": "HOU",
+     "pos": "PF,C",
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -640,7 +640,7 @@
      "nba": "GSW",
      "pos": "PF,C",
      "game": "vs DAL 10:30 pm",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "C",
@@ -654,8 +654,7 @@
      "slot": "Util",
      "name": "Victor Wembanyama",
      "nba": "SAS",
-     "pos": "C",
-     "status": "P"
+     "pos": "C"
     },
     {
      "slot": "Util",
@@ -680,7 +679,7 @@
      "name": "Jalen Smith",
      "nba": "CHI",
      "pos": "PF,C",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -754,7 +753,8 @@
      "name": "Charles Bassey",
      "nba": "GSW",
      "pos": "C",
-     "game": "vs DAL 10:30 pm"
+     "game": "vs DAL 10:30 pm",
+     "status": "P"
     },
     {
      "slot": "Util",
@@ -1014,8 +1014,7 @@
      "slot": "SF",
      "name": "Devin Vassell",
      "nba": "SAS",
-     "pos": "SG,SF",
-     "status": "Q"
+     "pos": "SG,SF"
     },
     {
      "slot": "PF",
@@ -1335,7 +1334,8 @@
      "name": "John Collins",
      "nba": "DET",
      "pos": "PF,C",
-     "game": "@ OKC 8:00 pm"
+     "game": "@ OKC 8:00 pm",
+     "status": "Q"
     },
     {
      "slot": "Util",
@@ -1427,7 +1427,8 @@
      "slot": "PF",
      "name": "Tari Eason",
      "nba": "HOU",
-     "pos": "SG,SF,PF"
+     "pos": "SG,SF,PF",
+     "status": "Q"
     },
     {
      "slot": "F",
@@ -1921,7 +1922,7 @@
      "nba": "GSW",
      "pos": "PG",
      "game": "@ LAC 10:30 pm",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "SG",
@@ -2083,7 +2084,7 @@
      "nba": "BOS",
      "pos": "C",
      "game": "vs POR 7:30 pm",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "C",
@@ -2232,18 +2233,18 @@
     },
     {
      "slot": "BN",
-     "name": "Jabari Smith Jr.",
-     "nba": "HOU",
-     "pos": "PF,C",
-     "game": "@ PHI 7:30 pm",
-     "status": "Q"
-    },
-    {
-     "slot": "BN",
      "name": "Corey Kispert",
      "nba": "ATL",
      "pos": "SG,SF",
      "game": "vs DET 7:00 pm"
+    },
+    {
+     "slot": "IL",
+     "name": "Jabari Smith Jr.",
+     "nba": "HOU",
+     "pos": "PF,C",
+     "game": "@ PHI 7:30 pm",
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -2312,7 +2313,7 @@
      "nba": "GSW",
      "pos": "PF,C",
      "game": "@ LAC 10:30 pm",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "C",
@@ -2327,8 +2328,7 @@
      "name": "Victor Wembanyama",
      "nba": "SAS",
      "pos": "C",
-     "game": "@ BKN 7:30 pm",
-     "status": "P"
+     "game": "@ BKN 7:30 pm"
     },
     {
      "slot": "Util",
@@ -2357,7 +2357,7 @@
      "nba": "CHI",
      "pos": "PF,C",
      "game": "@ MIA 7:30 pm",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -2439,7 +2439,8 @@
      "name": "Charles Bassey",
      "nba": "GSW",
      "pos": "C",
-     "game": "@ LAC 10:30 pm"
+     "game": "@ LAC 10:30 pm",
+     "status": "P"
     },
     {
      "slot": "Util",
@@ -2731,8 +2732,7 @@
      "name": "Devin Vassell",
      "nba": "SAS",
      "pos": "SG,SF",
-     "game": "@ BKN 7:30 pm",
-     "status": "Q"
+     "game": "@ BKN 7:30 pm"
     },
     {
      "slot": "PF",
@@ -3087,7 +3087,8 @@
      "name": "John Collins",
      "nba": "DET",
      "pos": "PF,C",
-     "game": "@ ATL 7:00 pm"
+     "game": "@ ATL 7:00 pm",
+     "status": "Q"
     },
     {
      "slot": "Util",
@@ -3190,7 +3191,8 @@
      "name": "Tari Eason",
      "nba": "HOU",
      "pos": "SG,SF,PF",
-     "game": "@ PHI 7:30 pm"
+     "game": "@ PHI 7:30 pm",
+     "status": "Q"
     },
     {
      "slot": "F",
@@ -3658,7 +3660,7 @@
      "name": "Stephen Curry",
      "nba": "GSW",
      "pos": "PG",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "SG",
@@ -3798,7 +3800,7 @@
      "name": "Neemias Queta",
      "nba": "BOS",
      "pos": "C",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "C",
@@ -3927,16 +3929,16 @@
     },
     {
      "slot": "BN",
-     "name": "Jabari Smith Jr.",
-     "nba": "HOU",
-     "pos": "PF,C",
-     "status": "Q"
-    },
-    {
-     "slot": "BN",
      "name": "Corey Kispert",
      "nba": "ATL",
      "pos": "SG,SF"
+    },
+    {
+     "slot": "IL",
+     "name": "Jabari Smith Jr.",
+     "nba": "HOU",
+     "pos": "PF,C",
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -3996,7 +3998,7 @@
      "name": "Draymond Green",
      "nba": "GSW",
      "pos": "PF,C",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "C",
@@ -4009,8 +4011,7 @@
      "slot": "Util",
      "name": "Victor Wembanyama",
      "nba": "SAS",
-     "pos": "C",
-     "status": "P"
+     "pos": "C"
     },
     {
      "slot": "Util",
@@ -4035,7 +4036,7 @@
      "name": "Jalen Smith",
      "nba": "CHI",
      "pos": "PF,C",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -4106,7 +4107,8 @@
      "slot": "C",
      "name": "Charles Bassey",
      "nba": "GSW",
-     "pos": "C"
+     "pos": "C",
+     "status": "P"
     },
     {
      "slot": "Util",
@@ -4358,8 +4360,7 @@
      "slot": "SF",
      "name": "Devin Vassell",
      "nba": "SAS",
-     "pos": "SG,SF",
-     "status": "Q"
+     "pos": "SG,SF"
     },
     {
      "slot": "PF",
@@ -4666,7 +4667,8 @@
      "slot": "C",
      "name": "John Collins",
      "nba": "DET",
-     "pos": "PF,C"
+     "pos": "PF,C",
+     "status": "Q"
     },
     {
      "slot": "Util",
@@ -4755,7 +4757,8 @@
      "slot": "PF",
      "name": "Tari Eason",
      "nba": "HOU",
-     "pos": "SG,SF,PF"
+     "pos": "SG,SF,PF",
+     "status": "Q"
     },
     {
      "slot": "F",
@@ -5019,9 +5022,10 @@
    "Bomonti Sınırsız": [
     {
      "slot": "PG",
-     "name": "Jamal Shead",
-     "nba": "TOR",
-     "pos": "PG"
+     "name": "Luka Dončić",
+     "nba": "LAL",
+     "pos": "PG,SG",
+     "game": "vs PHI 5:00 pm"
     },
     {
      "slot": "SG",
@@ -5083,10 +5087,9 @@
     },
     {
      "slot": "BN",
-     "name": "Luka Dončić",
-     "nba": "LAL",
-     "pos": "PG,SG",
-     "game": "vs PHI 5:00 pm"
+     "name": "Jamal Shead",
+     "nba": "TOR",
+     "pos": "PG"
     },
     {
      "slot": "BN",
@@ -5215,7 +5218,7 @@
      "nba": "GSW",
      "pos": "PG",
      "game": "vs DEN 10:30 pm",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "SG",
@@ -5366,7 +5369,7 @@
      "nba": "BOS",
      "pos": "C",
      "game": "vs MIA 2:30 pm",
-     "status": "Q"
+     "status": "P"
     },
     {
      "slot": "C",
@@ -5498,16 +5501,16 @@
     },
     {
      "slot": "BN",
-     "name": "Jabari Smith Jr.",
-     "nba": "HOU",
-     "pos": "PF,C",
-     "status": "Q"
-    },
-    {
-     "slot": "BN",
      "name": "Corey Kispert",
      "nba": "ATL",
      "pos": "SG,SF"
+    },
+    {
+     "slot": "IL",
+     "name": "Jabari Smith Jr.",
+     "nba": "HOU",
+     "pos": "PF,C",
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -5571,7 +5574,7 @@
      "nba": "GSW",
      "pos": "PF,C",
      "game": "vs DEN 10:30 pm",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "C",
@@ -5585,8 +5588,7 @@
      "name": "Victor Wembanyama",
      "nba": "SAS",
      "pos": "C",
-     "game": "@ NYK 12:00 pm",
-     "status": "P"
+     "game": "@ NYK 12:00 pm"
     },
     {
      "slot": "Util",
@@ -5612,7 +5614,7 @@
      "name": "Jalen Smith",
      "nba": "CHI",
      "pos": "PF,C",
-     "status": "Q"
+     "status": "O"
     },
     {
      "slot": "IL",
@@ -5689,7 +5691,8 @@
      "name": "Charles Bassey",
      "nba": "GSW",
      "pos": "C",
-     "game": "vs DEN 10:30 pm"
+     "game": "vs DEN 10:30 pm",
+     "status": "P"
     },
     {
      "slot": "Util",
@@ -5951,8 +5954,7 @@
      "name": "Devin Vassell",
      "nba": "SAS",
      "pos": "SG,SF",
-     "game": "@ NYK 12:00 pm",
-     "status": "Q"
+     "game": "@ NYK 12:00 pm"
     },
     {
      "slot": "PF",
@@ -6272,7 +6274,8 @@
      "slot": "C",
      "name": "John Collins",
      "nba": "DET",
-     "pos": "PF,C"
+     "pos": "PF,C",
+     "status": "Q"
     },
     {
      "slot": "Util",
@@ -6366,7 +6369,8 @@
      "slot": "PF",
      "name": "Tari Eason",
      "nba": "HOU",
-     "pos": "SG,SF,PF"
+     "pos": "SG,SF,PF",
+     "status": "Q"
     },
     {
      "slot": "F",
