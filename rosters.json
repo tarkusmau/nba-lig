@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 20:01",
+ "updated": "2026-12-24 01:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -157,11 +157,20 @@
     "draft": 29
    },
    {
-    "name": "Miles Bridges",
+    "name": "Rui Hachimura",
     "slot": "Util",
+    "id": 6171,
+    "nba": "DEN",
+    "pos": "SF,PF",
+    "draft": 4
+   },
+   {
+    "name": "Miles Bridges",
+    "slot": "BN",
     "id": 6023,
     "nba": "PHX",
     "pos": "PF",
+    "status": "Q",
     "draft": 10
    },
    {
@@ -171,14 +180,6 @@
     "nba": "DAL",
     "pos": "SF,PF",
     "draft": "FA"
-   },
-   {
-    "name": "Rui Hachimura",
-    "slot": "BN",
-    "id": 6171,
-    "nba": "DEN",
-    "pos": "SF,PF",
-    "draft": 4
    },
    {
     "name": "Obi Toppin",
@@ -526,7 +527,7 @@
     "id": 10340,
     "nba": "MEM",
     "pos": "SG,SF",
-    "status": "D",
+    "status": "Q",
     "draft": "FA"
    },
    {
@@ -637,6 +638,7 @@
     "id": 5475,
     "nba": "IND",
     "pos": "SF,PF",
+    "status": "Q",
     "draft": 1
    },
    {
@@ -661,7 +663,6 @@
     "id": 5642,
     "nba": "SAC",
     "pos": "PF,C",
-    "status": "Q",
     "draft": 34
    },
    {
@@ -883,20 +884,21 @@
     "draft": "FA"
    },
    {
-    "name": "Zion Williamson",
-    "slot": "C",
-    "id": 6163,
-    "nba": "NOP",
-    "pos": "PF,C",
-    "draft": 17
-   },
-   {
     "name": "Victor Wembanyama",
     "slot": "C",
     "id": 10094,
     "nba": "SAS",
     "pos": "C",
     "draft": 90
+   },
+   {
+    "name": "Jakob Poeltl",
+    "slot": "C",
+    "id": 5640,
+    "nba": "TOR",
+    "pos": "C",
+    "status": "Q",
+    "draft": 3
    },
    {
     "name": "VJ Edgecombe",
@@ -915,6 +917,15 @@
     "draft": 1
    },
    {
+    "name": "Zion Williamson",
+    "slot": "BN",
+    "id": 6163,
+    "nba": "NOP",
+    "pos": "PF,C",
+    "status": "O",
+    "draft": 17
+   },
+   {
     "name": "Draymond Green",
     "slot": "BN",
     "id": 5069,
@@ -922,15 +933,6 @@
     "pos": "PF,C",
     "status": "O",
     "draft": 1
-   },
-   {
-    "name": "Jakob Poeltl",
-    "slot": "BN",
-    "id": 5640,
-    "nba": "TOR",
-    "pos": "C",
-    "status": "Q",
-    "draft": 3
    },
    {
     "name": "Jalen Smith",
@@ -1024,6 +1026,7 @@
     "id": 6595,
     "nba": "GSW",
     "pos": "C",
+    "status": "P",
     "draft": "FA"
    },
    {
@@ -1681,6 +1684,7 @@
     "id": 10391,
     "nba": "TOR",
     "pos": "SF,PF",
+    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1807,25 +1811,35 @@
     "id": 6499,
     "nba": "DAL",
     "pos": "SG,SF,PF",
+    "status": "Q",
     "draft": 1
    },
    {
-    "name": "Terrence Shannon Jr.",
+    "name": "Tyler Herro",
     "slot": "BN",
-    "id": 10280,
-    "nba": "MIN",
-    "pos": "SG,SF",
-    "status": "Q",
-    "draft": "FA"
+    "id": 6175,
+    "nba": "MIL",
+    "pos": "PG,SG",
+    "status": "O",
+    "draft": 17
    },
    {
     "name": "Ja Morant",
-    "slot": "BN",
+    "slot": "IL",
     "id": 6164,
     "nba": "POR",
     "pos": "PG",
-    "status": "D",
+    "status": "O",
     "draft": 12
+   },
+   {
+    "name": "Terrence Shannon Jr.",
+    "slot": "IL",
+    "id": 10280,
+    "nba": "MIN",
+    "pos": "SG,SF",
+    "status": "O",
+    "draft": "FA"
    },
    {
     "name": "P.J. Washington",
@@ -1835,15 +1849,6 @@
     "pos": "PF,C",
     "status": "O",
     "draft": 1
-   },
-   {
-    "name": "Tyler Herro",
-    "slot": "IL",
-    "id": 6175,
-    "nba": "MIL",
-    "pos": "PG,SG",
-    "status": "O",
-    "draft": 17
    }
   ],
   "tarkus maurelius": [
@@ -1886,6 +1891,7 @@
     "id": 5007,
     "nba": "WAS",
     "pos": "PF,C",
+    "status": "Q",
     "draft": 30
    },
    {

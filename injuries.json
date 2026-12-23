@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23 23:10",
+"updated": "2026-12-24 01:01",
 "source": "ESPN",
 "injuries": [
 {
@@ -25,7 +25,7 @@
 "team": "Atlanta Hawks",
 "status": "Out",
 "date": "2026-12-15T18:49Z",
-"return": "2026-12-26",
+"return": "2026-12-29",
 "type": "Calf",
 "note": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days."
 },
@@ -168,19 +168,28 @@
 "name": "Tarik Biberovic",
 "team": "Dallas Mavericks",
 "status": "Out",
-"date": "2026-12-22T20:43Z",
+"date": "2026-12-23T21:08Z",
 "return": "2026-12-23",
 "type": "Heel",
-"note": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors."
+"note": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings."
 },
 {
 "name": "Jett Howard",
 "team": "Dallas Mavericks",
 "status": "Out",
-"date": "2026-12-22T00:36Z",
-"return": "2026-12-23",
+"date": "2026-12-23T21:07Z",
+"return": "2026-12-29",
 "type": "Knee",
-"note": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
+"note": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
+},
+{
+"name": "Naji Marshall",
+"team": "Dallas Mavericks",
+"status": "Day-To-Day",
+"date": "2026-12-23T20:56Z",
+"return": "2026-12-23",
+"type": "Shoulder",
+"note": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings."
 },
 {
 "name": "Kyrie Irving",
@@ -196,7 +205,7 @@
 "team": "Dallas Mavericks",
 "status": "Out",
 "date": "2026-12-21T15:08Z",
-"return": "2026-12-26",
+"return": "2026-12-29",
 "type": "Foot",
 "note": "Lively (foot) has been cleared for full-contact practices and scrimmages."
 },
@@ -205,7 +214,7 @@
 "team": "Dallas Mavericks",
 "status": "Out",
 "date": "2026-12-16T23:07Z",
-"return": "2026-12-26",
+"return": "2026-12-29",
 "type": "Finger",
 "note": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
 },
@@ -246,40 +255,40 @@
 "note": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
 },
 {
-"name": "Al Horford",
+"name": "Charles Bassey",
 "team": "Golden State Warriors",
 "status": "Day-To-Day",
-"date": "2026-12-23T15:01Z",
+"date": "2026-12-23T21:03Z",
 "return": "2026-12-23",
-"type": "Back",
-"note": "Horford (back) is out for Tuesday's game against the Mavericks."
-},
-{
-"name": "Stephen Curry",
-"team": "Golden State Warriors",
-"status": "Day-To-Day",
-"date": "2026-12-23T15:01Z",
-"return": "2026-12-23",
-"type": "Elbow",
-"note": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
+"type": "Illness",
+"note": "Bassey (illness) is probable for Wednesday's game against the Clippers."
 },
 {
 "name": "De'Anthony Melton",
 "team": "Golden State Warriors",
 "status": "Out",
-"date": "2026-12-23T02:39Z",
-"return": "2026-12-23",
+"date": "2026-12-23T20:54Z",
+"return": "2026-12-25",
 "type": "Knee",
-"note": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks."
+"note": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
 },
 {
 "name": "Draymond Green",
 "team": "Golden State Warriors",
 "status": "Out",
-"date": "2026-12-22T20:23Z",
+"date": "2026-12-23T20:52Z",
 "return": "2026-12-23",
 "type": "Abdomen",
-"note": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks."
+"note": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers"
+},
+{
+"name": "Stephen Curry",
+"team": "Golden State Warriors",
+"status": "Day-To-Day",
+"date": "2026-12-23T20:50Z",
+"return": "2026-12-23",
+"type": "Elbow",
+"note": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers."
 },
 {
 "name": "Moses Moody",
@@ -941,20 +950,11 @@
 {
 "name": "Leaky Black",
 "team": "Sacramento Kings",
-"status": "Day-To-Day",
-"date": "2026-12-23T01:25Z",
-"return": "2026-12-23",
+"status": "Out",
+"date": "2026-12-23T21:22Z",
+"return": "2026-12-27",
 "type": "Ankle",
-"note": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas."
-},
-{
-"name": "Domantas Sabonis",
-"team": "Sacramento Kings",
-"status": "Day-To-Day",
-"date": "2026-12-23T01:21Z",
-"return": "2026-12-23",
-"type": "Thigh",
-"note": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas."
+"note": "Black (ankle) is listed as out for Wednesday's game against Dallas."
 },
 {
 "name": "Keegan Murray",
@@ -964,15 +964,6 @@
 "return": "2026-12-27",
 "type": "Ankle",
 "note": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks."
-},
-{
-"name": "Daeqwon Plowden",
-"team": "Sacramento Kings",
-"status": "Day-To-Day",
-"date": "2026-12-23T01:20Z",
-"return": "2026-12-23",
-"type": "Shoulder",
-"note": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness."
 },
 {
 "name": "Ben Simmons",
@@ -1069,7 +1060,7 @@
 "team": "Utah Jazz",
 "status": "Out",
 "date": "2026-12-22T18:34Z",
-"return": "2026-12-26",
+"return": "2026-12-30",
 "type": "Ankle",
 "note": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune."
 },
@@ -1078,7 +1069,7 @@
 "team": "Utah Jazz",
 "status": "Out",
 "date": "2026-12-15T17:32Z",
-"return": "2026-12-26",
+"return": "2026-12-30",
 "type": "Groin",
 "note": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports."
 },
