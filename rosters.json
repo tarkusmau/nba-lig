@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 01:01",
+ "updated": "2026-12-23 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -344,6 +344,7 @@
     "id": 10465,
     "nba": "MEM",
     "pos": "SG,SF",
+    "status": "Q",
     "draft": 11
    },
    {
@@ -441,7 +442,6 @@
     "id": 10588,
     "nba": "BKN",
     "pos": "PG",
-    "status": "P",
     "draft": 1
    }
   ],
@@ -518,6 +518,7 @@
     "id": 3704,
     "nba": "PHI",
     "pos": "SF,PF",
+    "status": "O",
     "draft": 27
    },
    {
@@ -542,7 +543,7 @@
     "id": 10340,
     "nba": "MEM",
     "pos": "SG,SF",
-    "status": "Q",
+    "status": "D",
     "draft": "FA"
    },
    {
@@ -669,6 +670,7 @@
     "id": 5642,
     "nba": "SAC",
     "pos": "PF,C",
+    "status": "Q",
     "draft": 34
    },
    {
@@ -733,12 +735,12 @@
     "draft": "FA"
    },
    {
-    "name": "Ryan Rollins",
+    "name": "Gary Payton II",
     "slot": "G",
-    "id": 6734,
-    "nba": "MIL",
-    "pos": "PG,SG",
-    "draft": 22
+    "id": 5739,
+    "nba": "GSW",
+    "pos": "SG,SF",
+    "draft": "FA"
    },
    {
     "name": "Amen Thompson",
@@ -795,6 +797,14 @@
     "nba": "MEM",
     "pos": "PF,C",
     "draft": 25
+   },
+   {
+    "name": "Ryan Rollins",
+    "slot": "BN",
+    "id": 6734,
+    "nba": "MIL",
+    "pos": "PG,SG",
+    "draft": 22
    },
    {
     "name": "Fred VanVleet",
@@ -887,7 +897,6 @@
     "id": 5840,
     "nba": "MIL",
     "pos": "SF,PF",
-    "status": "O",
     "draft": 1
    },
    {
@@ -905,7 +914,7 @@
     "id": 5640,
     "nba": "TOR",
     "pos": "C",
-    "status": "Q",
+    "status": "O",
     "draft": 3
    },
    {
@@ -1032,6 +1041,7 @@
     "id": 6733,
     "nba": "CHA",
     "pos": "PF,C",
+    "status": "O",
     "draft": 1
    },
    {
@@ -1040,7 +1050,6 @@
     "id": 6595,
     "nba": "GSW",
     "pos": "C",
-    "status": "P",
     "draft": "FA"
    },
    {
@@ -1422,6 +1431,7 @@
     "id": 10585,
     "nba": "LAC",
     "pos": "SG",
+    "status": "O",
     "draft": 1
    },
    {
@@ -1663,6 +1673,7 @@
     "id": 5663,
     "nba": "IND",
     "pos": "C",
+    "status": "Q",
     "draft": 19
    },
    {
@@ -1671,7 +1682,7 @@
     "id": 6037,
     "nba": "NYK",
     "pos": "SG,SF",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1704,7 +1715,7 @@
     "id": 5858,
     "nba": "PHX",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 2
    },
    {
@@ -1733,7 +1744,6 @@
     "id": 6167,
     "nba": "LAC",
     "pos": "PG",
-    "status": "P",
     "draft": 23
    },
    {
@@ -1742,6 +1752,7 @@
     "id": 10280,
     "nba": "MIN",
     "pos": "SG,SF",
+    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1750,7 +1761,6 @@
     "id": 6499,
     "nba": "DAL",
     "pos": "SG,SF,PF",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -1776,7 +1786,6 @@
     "id": 5832,
     "nba": "DET",
     "pos": "PF,C",
-    "status": "Q",
     "draft": 8
    },
    {
@@ -1833,7 +1842,7 @@
     "id": 6164,
     "nba": "POR",
     "pos": "PG",
-    "status": "Q",
+    "status": "D",
     "draft": 12
    },
    {
@@ -1842,7 +1851,6 @@
     "id": 6559,
     "nba": "BKN",
     "pos": "SG,SF",
-    "status": "P",
     "draft": 38
    },
    {
