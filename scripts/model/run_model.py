@@ -26,9 +26,11 @@ def patch(path, txt):
     if b == "inseason.py":
         # form: Yahoo'nun son 14 gunu yerine mac kayitlarindan son FORM_DAYS gun (kaydi bulunmayan oyuncuda Yahoo 14 gun)
         txt = txt.replace("S14=load('son14_ort')\n", "S14=load('son14_ort')\n" + FORM, 1)
+        # form payi: caylaklarda (NBA'de ilk sezon) %20, digerlerinde %10
+        txt = txt.replace("base=0.9*base+0.1*v11(S14[n])", "base=(1-FW(n))*base+FW(n)*v11(S14[n])", 1)
     if b == "allv3.py":
         # On sezon listesinde olmayan oyuncular (caylaklar, sonradan yukselenler): kalan agirlik yedek oyuncu
-        # istatistigine degil, kurala gore gecen sezon : projeksiyon = 25:30'a gider; +%10 son 21 gun formu.
+        # istatistigine degil, kurala gore gecen sezon : projeksiyon = 25:30'a gider; + son 21 gun formu (caylak %20, diger %10).
         txt = txt.replace("EX={};RAWX={}\n", EX_PRE + "EX={};RAWX={}\n", 1)
         txt = txt.replace("  x=ws*b+(1-ws)*repl\n", EX_BLEND + "  XP.setdefault(n,x)\n")
     return txt
@@ -45,10 +47,11 @@ FORM = (
     "    r=[x for x in v if lo<=x[0]<'" + TODAY + "' and x[0]!='2026-12-11' and len(x)>5 and x[4]>0]\n"  # 11 Aralik: NBA Cup finali, istatistige sayilmaz
     "    if len(r)>=5:S14[n]=dict({c:sum(x[i] for x in r)/len(r) for c,i in ix.items()},g=float(len(r)),nba=BU[n].get('nba'))\n"
     "    else:S14.pop(n,None)\n"
-    "_form()\n")
+    "_form()\n"
+    "def FW(n):return 0.20 if AG.get(n,[28,8])[1]==1 else 0.10\n")
 
 EX_PRE = (
-    "ROOKF=float(__import__('os').environ.get('ROOKF','0.10'))\n"
+    "ROOKF=float(__import__('os').environ.get('ROOKF','0.20'))\n"
     "_PJT=load('projeksiyon_kalan');PJX={}\n"
     "for _k,_d in _PJT.items():\n"
     "  _g=_d['g']\n"
@@ -61,7 +64,7 @@ EX_BLEND = (
     "  else:_wb,_wl,_wp=ws+(1-ws)*25/110,0.0,(1-ws)*30/55+(1-ws)*25/110\n"
     "  _wf=0.0;_s=S14.get(n);_rk=_lv is None and n not in L\n"
     "  if _s and _s['g']>=3:\n"
-    "    _wf=(ROOKF if _rk else 0.10);_wp=max(0,_wp-0.05);_wb=max(0,_wb-(0.03 if _lv is not None else 0.05))\n"
+    "    _wf=(ROOKF if _rk else 0.10);_wp=max(0,_wp-_wf/2);_wb=max(0,_wb-_wf*(0.3 if _lv is not None else 0.5))\n"
     "    if _lv is not None:_wl=max(0,_wl-0.02)\n"
     "  _t=_wb+_wl+_wp+_wf\n"
     "  x=(_wb*b+_wp*_pv+(_wl*_lv if _lv is not None else 0)+(_wf*v11(_s) if _wf else 0))/_t\n"
