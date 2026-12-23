@@ -24,8 +24,31 @@ def patch(path, txt):
         txt = txt[:i] + ("src=src.replace(\"  if x is None:continue\\n  team=BU.get(n,{}).get('nba');tg\","
                          "\"  if x is None:continue\\n  XP[n]=x\\n  team=BU.get(n,{}).get('nba');tg\",1)\n") + txt[i:]
     if b == "allv3.py":
-        txt = txt.replace("  x=ws*b+(1-ws)*repl\n", "  x=ws*b+(1-ws)*repl\n  XP.setdefault(n,x)\n")
+        # On sezon listesinde olmayan oyuncular (caylaklar, sonradan yukselenler): kalan agirlik yedek oyuncu
+        # istatistigine degil, kurala gore gecen sezon : projeksiyon = 25:30'a gider; +%10 son 14 gun formu.
+        txt = txt.replace("EX={};RAWX={}\n", EX_PRE + "EX={};RAWX={}\n", 1)
+        txt = txt.replace("  x=ws*b+(1-ws)*repl\n", EX_BLEND + "  XP.setdefault(n,x)\n")
     return txt
+
+EX_PRE = (
+    "ROOKF=float(__import__('os').environ.get('ROOKF','0.25'))\n"
+    "_PJT=load('projeksiyon_kalan');PJX={}\n"
+    "for _k,_d in _PJT.items():\n"
+    "  _g=_d['g']\n"
+    "  if _g>=5:PJX[_k]={kk:(_d[kk]/_g if kk in K11 else _d[kk]) for kk in _d}\n"
+    "LSX=load('gecen_sezon_ort')\n")
+EX_BLEND = (
+    "  _pv=v11(PJX[n]) if n in PJX else repl\n"
+    "  _lv=v11(LSX[n]) if n in LSX and LSX[n]['g']>=10 else None\n"
+    "  if _lv is not None:_wb,_wl,_wp=ws,(1-ws)*25/55,(1-ws)*30/55\n"
+    "  else:_wb,_wl,_wp=ws+(1-ws)*25/110,0.0,(1-ws)*30/55+(1-ws)*25/110\n"
+    "  _wf=0.0;_s=S14.get(n);_rk=_lv is None and n not in L\n"
+    "  if _s and _s['g']>=3:\n"
+    "    _wf=(ROOKF if _rk else 0.10);_wp=max(0,_wp-0.05);_wb=max(0,_wb-(0.03 if _lv is not None else 0.05))\n"
+    "    if _lv is not None:_wl=max(0,_wl-0.02)\n"
+    "  _t=_wb+_wl+_wp+_wf\n"
+    "  x=(_wb*b+_wp*_pv+(_wl*_lv if _lv is not None else 0)+(_wf*v11(_s) if _wf else 0))/_t\n"
+    "  if _rk:x=x*(1+GR1)\n")
 
 class _PF:
     def __init__(self, f, path): self._f, self._p = f, path
