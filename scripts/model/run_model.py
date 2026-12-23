@@ -23,15 +23,32 @@ def patch(path, txt):
         i = txt.rindex("exec(src)")
         txt = txt[:i] + ("src=src.replace(\"  if x is None:continue\\n  team=BU.get(n,{}).get('nba');tg\","
                          "\"  if x is None:continue\\n  XP[n]=x\\n  team=BU.get(n,{}).get('nba');tg\",1)\n") + txt[i:]
+    if b == "inseason.py":
+        # form: Yahoo'nun son 14 gunu yerine mac kayitlarindan son FORM_DAYS gun (kaydi bulunmayan oyuncuda Yahoo 14 gun)
+        txt = txt.replace("S14=load('son14_ort')\n", "S14=load('son14_ort')\n" + FORM, 1)
     if b == "allv3.py":
         # On sezon listesinde olmayan oyuncular (caylaklar, sonradan yukselenler): kalan agirlik yedek oyuncu
-        # istatistigine degil, kurala gore gecen sezon : projeksiyon = 25:30'a gider; +%10 son 14 gun formu.
+        # istatistigine degil, kurala gore gecen sezon : projeksiyon = 25:30'a gider; +%10 son 21 gun formu.
         txt = txt.replace("EX={};RAWX={}\n", EX_PRE + "EX={};RAWX={}\n", 1)
         txt = txt.replace("  x=ws*b+(1-ws)*repl\n", EX_BLEND + "  XP.setdefault(n,x)\n")
     return txt
 
+FORM_DAYS = int(os.environ.get("FORM_DAYS", "21"))
+FORM = (
+    "def _form():\n"
+    "  import datetime as _dt\n"
+    "  ix=dict(pts=5,reb=6,ast=7,st=8,blk=9,to=10,tpm=11,fgm=12,fga=13,ftm=14,fta=15)\n"
+    "  lo=(_dt.date.fromisoformat('" + TODAY + "')-_dt.timedelta(days=" + str(FORM_DAYS) + ")).isoformat()\n"
+    "  for k,v in json.load(open(RPX+'gamelog.json'))['p'].items():\n"
+    "    n=nm(k)\n"
+    "    if n not in BU:continue\n"
+    "    r=[x for x in v if lo<=x[0]<'" + TODAY + "' and x[0]!='2026-12-11' and len(x)>5 and x[4]>0]\n"  # 11 Aralik: NBA Cup finali, istatistige sayilmaz
+    "    if len(r)>=5:S14[n]=dict({c:sum(x[i] for x in r)/len(r) for c,i in ix.items()},g=float(len(r)),nba=BU[n].get('nba'))\n"
+    "    else:S14.pop(n,None)\n"
+    "_form()\n")
+
 EX_PRE = (
-    "ROOKF=float(__import__('os').environ.get('ROOKF','0.25'))\n"
+    "ROOKF=float(__import__('os').environ.get('ROOKF','0.10'))\n"
     "_PJT=load('projeksiyon_kalan');PJX={}\n"
     "for _k,_d in _PJT.items():\n"
     "  _g=_d['g']\n"
