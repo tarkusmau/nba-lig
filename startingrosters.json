@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 19:22",
+ "updated": "2026-12-23 20:01",
  "note": "Yahoo tarihleri (ABD saati)",
  "days": {
   "2026-12-23": {
@@ -222,10 +222,10 @@
     },
     {
      "slot": "SG",
-     "name": "Isaiah Joe",
-     "nba": "DET",
-     "pos": "SG,SF",
-     "game": "@ ATL 7:00 pm"
+     "name": "Josh Hart",
+     "nba": "NYK",
+     "pos": "SG,SF,PF",
+     "game": "vs UTA 7:30 pm"
     },
     {
      "slot": "G",
@@ -236,24 +236,24 @@
     },
     {
      "slot": "SF",
-     "name": "Josh Hart",
-     "nba": "NYK",
-     "pos": "SG,SF,PF",
-     "game": "vs UTA 7:30 pm"
-    },
-    {
-     "slot": "PF",
      "name": "Ausar Thompson",
      "nba": "DET",
      "pos": "SG,SF,PF",
      "game": "@ ATL 7:00 pm"
     },
     {
-     "slot": "F",
+     "slot": "PF",
      "name": "Julius Randle",
      "nba": "BKN",
      "pos": "PF",
      "game": "vs SAS 7:30 pm"
+    },
+    {
+     "slot": "F",
+     "name": "Jaren Jackson Jr.",
+     "nba": "UTA",
+     "pos": "PF,C",
+     "game": "@ NYK 7:30 pm"
     },
     {
      "slot": "C",
@@ -264,10 +264,10 @@
     },
     {
      "slot": "C",
-     "name": "Jaren Jackson Jr.",
-     "nba": "UTA",
-     "pos": "PF,C",
-     "game": "@ NYK 7:30 pm"
+     "name": "Day'Ron Sharpe",
+     "nba": "BKN",
+     "pos": "C",
+     "game": "vs SAS 7:30 pm"
     },
     {
      "slot": "Util",
@@ -285,6 +285,13 @@
     },
     {
      "slot": "BN",
+     "name": "Isaiah Joe",
+     "nba": "DET",
+     "pos": "SG,SF",
+     "game": "@ ATL 7:00 pm"
+    },
+    {
+     "slot": "BN",
      "name": "Cedric Coward",
      "nba": "MEM",
      "pos": "SG,SF",
@@ -297,21 +304,6 @@
      "nba": "MIA",
      "pos": "SG,SF",
      "game": "vs CHI 7:30 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Nikola Jović",
-     "nba": "MIA",
-     "pos": "PF,C",
-     "game": "vs CHI 7:30 pm"
-    },
-    {
-     "slot": "IL",
-     "name": "Day'Ron Sharpe",
-     "nba": "BKN",
-     "pos": "C",
-     "game": "vs SAS 7:30 pm",
-     "status": "Q"
     }
    ],
    "EAH Seniors": [
@@ -1975,9 +1967,9 @@
     },
     {
      "slot": "SG",
-     "name": "Isaiah Joe",
-     "nba": "DET",
-     "pos": "SG,SF"
+     "name": "Josh Hart",
+     "nba": "NYK",
+     "pos": "SG,SF,PF"
     },
     {
      "slot": "G",
@@ -1987,21 +1979,21 @@
     },
     {
      "slot": "SF",
-     "name": "Josh Hart",
-     "nba": "NYK",
-     "pos": "SG,SF,PF"
-    },
-    {
-     "slot": "PF",
      "name": "Ausar Thompson",
      "nba": "DET",
      "pos": "SG,SF,PF"
     },
     {
-     "slot": "F",
+     "slot": "PF",
      "name": "Julius Randle",
      "nba": "BKN",
      "pos": "PF"
+    },
+    {
+     "slot": "F",
+     "name": "Jaren Jackson Jr.",
+     "nba": "UTA",
+     "pos": "PF,C"
     },
     {
      "slot": "C",
@@ -2011,9 +2003,9 @@
     },
     {
      "slot": "C",
-     "name": "Jaren Jackson Jr.",
-     "nba": "UTA",
-     "pos": "PF,C"
+     "name": "Day'Ron Sharpe",
+     "nba": "BKN",
+     "pos": "C"
     },
     {
      "slot": "Util",
@@ -2029,6 +2021,12 @@
     },
     {
      "slot": "BN",
+     "name": "Isaiah Joe",
+     "nba": "DET",
+     "pos": "SG,SF"
+    },
+    {
+     "slot": "BN",
      "name": "Cedric Coward",
      "nba": "MEM",
      "pos": "SG,SF",
@@ -2039,19 +2037,6 @@
      "name": "Pelle Larsson",
      "nba": "MIA",
      "pos": "SG,SF"
-    },
-    {
-     "slot": "BN",
-     "name": "Nikola Jović",
-     "nba": "MIA",
-     "pos": "PF,C"
-    },
-    {
-     "slot": "IL",
-     "name": "Day'Ron Sharpe",
-     "nba": "BKN",
-     "pos": "C",
-     "status": "Q"
     }
    ],
    "EAH Seniors": [
@@ -3527,9 +3512,10 @@
     },
     {
      "slot": "SG",
-     "name": "Isaiah Joe",
-     "nba": "DET",
-     "pos": "SG,SF"
+     "name": "Josh Hart",
+     "nba": "NYK",
+     "pos": "SG,SF,PF",
+     "game": "vs SAS 12:00 pm"
     },
     {
      "slot": "G",
@@ -3539,22 +3525,21 @@
     },
     {
      "slot": "SF",
-     "name": "Josh Hart",
-     "nba": "NYK",
-     "pos": "SG,SF,PF",
-     "game": "vs SAS 12:00 pm"
-    },
-    {
-     "slot": "PF",
      "name": "Ausar Thompson",
      "nba": "DET",
      "pos": "SG,SF,PF"
     },
     {
-     "slot": "F",
+     "slot": "PF",
      "name": "Julius Randle",
      "nba": "BKN",
      "pos": "PF"
+    },
+    {
+     "slot": "F",
+     "name": "Jaren Jackson Jr.",
+     "nba": "UTA",
+     "pos": "PF,C"
     },
     {
      "slot": "C",
@@ -3565,9 +3550,9 @@
     },
     {
      "slot": "C",
-     "name": "Jaren Jackson Jr.",
-     "nba": "UTA",
-     "pos": "PF,C"
+     "name": "Day'Ron Sharpe",
+     "nba": "BKN",
+     "pos": "C"
     },
     {
      "slot": "Util",
@@ -3584,6 +3569,12 @@
     },
     {
      "slot": "BN",
+     "name": "Isaiah Joe",
+     "nba": "DET",
+     "pos": "SG,SF"
+    },
+    {
+     "slot": "BN",
      "name": "Cedric Coward",
      "nba": "MEM",
      "pos": "SG,SF",
@@ -3595,20 +3586,6 @@
      "nba": "MIA",
      "pos": "SG,SF",
      "game": "@ BOS 2:30 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Nikola Jović",
-     "nba": "MIA",
-     "pos": "PF,C",
-     "game": "@ BOS 2:30 pm"
-    },
-    {
-     "slot": "IL",
-     "name": "Day'Ron Sharpe",
-     "nba": "BKN",
-     "pos": "C",
-     "status": "Q"
     }
    ],
    "EAH Seniors": [
@@ -5154,10 +5131,9 @@
     },
     {
      "slot": "SG",
-     "name": "Isaiah Joe",
-     "nba": "DET",
-     "pos": "SG,SF",
-     "game": "@ CHI 8:00 pm"
+     "name": "Josh Hart",
+     "nba": "NYK",
+     "pos": "SG,SF,PF"
     },
     {
      "slot": "G",
@@ -5168,23 +5144,24 @@
     },
     {
      "slot": "SF",
-     "name": "Josh Hart",
-     "nba": "NYK",
-     "pos": "SG,SF,PF"
-    },
-    {
-     "slot": "PF",
      "name": "Ausar Thompson",
      "nba": "DET",
      "pos": "SG,SF,PF",
      "game": "@ CHI 8:00 pm"
     },
     {
-     "slot": "F",
+     "slot": "PF",
      "name": "Julius Randle",
      "nba": "BKN",
      "pos": "PF",
      "game": "vs NOP 6:00 pm"
+    },
+    {
+     "slot": "F",
+     "name": "Jaren Jackson Jr.",
+     "nba": "UTA",
+     "pos": "PF,C",
+     "game": "vs IND 5:00 pm"
     },
     {
      "slot": "C",
@@ -5194,10 +5171,10 @@
     },
     {
      "slot": "C",
-     "name": "Jaren Jackson Jr.",
-     "nba": "UTA",
-     "pos": "PF,C",
-     "game": "vs IND 5:00 pm"
+     "name": "Day'Ron Sharpe",
+     "nba": "BKN",
+     "pos": "C",
+     "game": "vs NOP 6:00 pm"
     },
     {
      "slot": "Util",
@@ -5213,6 +5190,13 @@
     },
     {
      "slot": "BN",
+     "name": "Isaiah Joe",
+     "nba": "DET",
+     "pos": "SG,SF",
+     "game": "@ CHI 8:00 pm"
+    },
+    {
+     "slot": "BN",
      "name": "Cedric Coward",
      "nba": "MEM",
      "pos": "SG,SF",
@@ -5224,20 +5208,6 @@
      "name": "Pelle Larsson",
      "nba": "MIA",
      "pos": "SG,SF"
-    },
-    {
-     "slot": "BN",
-     "name": "Nikola Jović",
-     "nba": "MIA",
-     "pos": "PF,C"
-    },
-    {
-     "slot": "IL",
-     "name": "Day'Ron Sharpe",
-     "nba": "BKN",
-     "pos": "C",
-     "game": "vs NOP 6:00 pm",
-     "status": "Q"
     }
    ],
    "EAH Seniors": [

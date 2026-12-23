@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 19:22",
+ "updated": "2026-12-23 20:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -331,12 +331,12 @@
     "draft": 11
    },
    {
-    "name": "Isaiah Joe",
+    "name": "Josh Hart",
     "slot": "SG",
-    "id": 6441,
-    "nba": "DET",
-    "pos": "SG,SF",
-    "draft": "FA"
+    "id": 5843,
+    "nba": "NYK",
+    "pos": "SG,SF,PF",
+    "draft": 16
    },
    {
     "name": "Mikel Brown Jr.",
@@ -347,16 +347,8 @@
     "draft": 1
    },
    {
-    "name": "Josh Hart",
-    "slot": "SF",
-    "id": 5843,
-    "nba": "NYK",
-    "pos": "SG,SF,PF",
-    "draft": 16
-   },
-   {
     "name": "Ausar Thompson",
-    "slot": "PF",
+    "slot": "SF",
     "id": 10096,
     "nba": "DET",
     "pos": "SG,SF,PF",
@@ -364,11 +356,19 @@
    },
    {
     "name": "Julius Randle",
-    "slot": "F",
+    "slot": "PF",
     "id": 5318,
     "nba": "BKN",
     "pos": "PF",
     "draft": 16
+   },
+   {
+    "name": "Jaren Jackson Jr.",
+    "slot": "F",
+    "id": 6015,
+    "nba": "UTA",
+    "pos": "PF,C",
+    "draft": 30
    },
    {
     "name": "Isaiah Hartenstein",
@@ -379,12 +379,12 @@
     "draft": 9
    },
    {
-    "name": "Jaren Jackson Jr.",
+    "name": "Day'Ron Sharpe",
     "slot": "C",
-    "id": 6015,
-    "nba": "UTA",
-    "pos": "PF,C",
-    "draft": 30
+    "id": 6571,
+    "nba": "BKN",
+    "pos": "C",
+    "draft": 8
    },
    {
     "name": "Jaylen Brown",
@@ -403,6 +403,14 @@
     "draft": 49
    },
    {
+    "name": "Isaiah Joe",
+    "slot": "BN",
+    "id": 6441,
+    "nba": "DET",
+    "pos": "SG,SF",
+    "draft": "FA"
+   },
+   {
     "name": "Cedric Coward",
     "slot": "BN",
     "id": 10465,
@@ -418,23 +426,6 @@
     "nba": "MIA",
     "pos": "SG,SF",
     "draft": 1
-   },
-   {
-    "name": "Nikola Jović",
-    "slot": "BN",
-    "id": 6717,
-    "nba": "MIA",
-    "pos": "PF,C",
-    "draft": "FA"
-   },
-   {
-    "name": "Day'Ron Sharpe",
-    "slot": "IL",
-    "id": 6571,
-    "nba": "BKN",
-    "pos": "C",
-    "status": "Q",
-    "draft": 8
    }
   ],
   "EAH Seniors": [
