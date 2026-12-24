@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 08:01",
+ "updated": "2026-12-24 10:01",
  "note": "Yahoo tarihleri (ABD saati)",
  "days": {
   "2026-12-24": {
@@ -162,7 +162,8 @@
      "slot": "BN",
      "name": "Luka Dončić",
      "nba": "LAL",
-     "pos": "PG,SG"
+     "pos": "PG,SG",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -1140,9 +1141,9 @@
    "Splash Brothers": [
     {
      "slot": "PG",
-     "name": "Ja'Kobe Walter",
-     "nba": "TOR",
-     "pos": "PG,SG"
+     "name": "Davion Mitchell",
+     "nba": "MIA",
+     "pos": "PG"
     },
     {
      "slot": "SG",
@@ -1152,9 +1153,9 @@
     },
     {
      "slot": "G",
-     "name": "Deni Avdija",
-     "nba": "POR",
-     "pos": "SG,SF,PF"
+     "name": "Darius Acuff Jr.",
+     "nba": "SAC",
+     "pos": "PG"
     },
     {
      "slot": "SF",
@@ -1164,10 +1165,9 @@
     },
     {
      "slot": "PF",
-     "name": "Jamison Battle",
-     "nba": "TOR",
-     "pos": "SF,PF",
-     "status": "O"
+     "name": "Deni Avdija",
+     "nba": "POR",
+     "pos": "SG,SF,PF"
     },
     {
      "slot": "F",
@@ -1189,27 +1189,21 @@
     },
     {
      "slot": "Util",
-     "name": "Ivica Zubac",
-     "nba": "IND",
-     "pos": "C"
-    },
-    {
-     "slot": "Util",
-     "name": "Darius Acuff Jr.",
-     "nba": "SAC",
-     "pos": "PG"
-    },
-    {
-     "slot": "BN",
      "name": "Jake LaRavia",
      "nba": "LAL",
      "pos": "SF,PF"
     },
     {
+     "slot": "Util",
+     "name": "Ivica Zubac",
+     "nba": "IND",
+     "pos": "C"
+    },
+    {
      "slot": "BN",
-     "name": "Davion Mitchell",
-     "nba": "MIA",
-     "pos": "PG"
+     "name": "Ja'Kobe Walter",
+     "nba": "TOR",
+     "pos": "PG,SG"
     },
     {
      "slot": "BN",
@@ -1217,6 +1211,12 @@
      "nba": "NYK",
      "pos": "SG,SF",
      "status": "O"
+    },
+    {
+     "slot": "BN",
+     "name": "Max Strus",
+     "nba": "LAC",
+     "pos": "SF,PF"
     },
     {
      "slot": "IL",
@@ -1635,7 +1635,8 @@
      "name": "Luka Dončić",
      "nba": "LAL",
      "pos": "PG,SG",
-     "game": "vs PHI 5:00 pm"
+     "game": "vs PHI 5:00 pm",
+     "status": "Q"
     },
     {
      "slot": "SG",
@@ -2744,9 +2745,9 @@
     },
     {
      "slot": "G",
-     "name": "Deni Avdija",
-     "nba": "POR",
-     "pos": "SG,SF,PF"
+     "name": "Darius Acuff Jr.",
+     "nba": "SAC",
+     "pos": "PG"
     },
     {
      "slot": "SF",
@@ -2756,10 +2757,9 @@
     },
     {
      "slot": "PF",
-     "name": "Jake LaRavia",
-     "nba": "LAL",
-     "pos": "SF,PF",
-     "game": "vs PHI 5:00 pm"
+     "name": "Deni Avdija",
+     "nba": "POR",
+     "pos": "SG,SF,PF"
     },
     {
      "slot": "F",
@@ -2782,15 +2782,16 @@
     },
     {
      "slot": "Util",
-     "name": "Ivica Zubac",
-     "nba": "IND",
-     "pos": "C"
+     "name": "Jake LaRavia",
+     "nba": "LAL",
+     "pos": "SF,PF",
+     "game": "vs PHI 5:00 pm"
     },
     {
      "slot": "Util",
-     "name": "Darius Acuff Jr.",
-     "nba": "SAC",
-     "pos": "PG"
+     "name": "Ivica Zubac",
+     "nba": "IND",
+     "pos": "C"
     },
     {
      "slot": "BN",
@@ -2806,10 +2807,9 @@
     },
     {
      "slot": "BN",
-     "name": "Jamison Battle",
-     "nba": "TOR",
-     "pos": "SF,PF",
-     "status": "O"
+     "name": "Max Strus",
+     "nba": "LAC",
+     "pos": "SF,PF"
     },
     {
      "slot": "IL",
@@ -3314,7 +3314,8 @@
      "slot": "BN",
      "name": "Luka Dončić",
      "nba": "LAL",
-     "pos": "PG,SG"
+     "pos": "PG,SG",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -4389,10 +4390,9 @@
     },
     {
      "slot": "G",
-     "name": "Deni Avdija",
-     "nba": "POR",
-     "pos": "SG,SF,PF",
-     "game": "@ WAS 1:00 pm"
+     "name": "Darius Acuff Jr.",
+     "nba": "SAC",
+     "pos": "PG"
     },
     {
      "slot": "SF",
@@ -4403,17 +4403,17 @@
     },
     {
      "slot": "PF",
-     "name": "Jamison Battle",
-     "nba": "TOR",
-     "pos": "SF,PF",
-     "game": "@ ORL 7:00 pm",
-     "status": "O"
+     "name": "Deni Avdija",
+     "nba": "POR",
+     "pos": "SG,SF,PF",
+     "game": "@ WAS 1:00 pm"
     },
     {
      "slot": "F",
-     "name": "Bam Adebayo",
-     "nba": "MIA",
-     "pos": "PF,C"
+     "name": "Max Strus",
+     "nba": "LAC",
+     "pos": "SF,PF",
+     "game": "vs MEM 10:30 pm"
     },
     {
      "slot": "C",
@@ -4431,27 +4431,21 @@
     },
     {
      "slot": "Util",
+     "name": "Jake LaRavia",
+     "nba": "LAL",
+     "pos": "SF,PF"
+    },
+    {
+     "slot": "Util",
      "name": "Ivica Zubac",
      "nba": "IND",
      "pos": "C",
      "game": "@ UTA 5:00 pm"
     },
     {
-     "slot": "Util",
+     "slot": "BN",
      "name": "Davion Mitchell",
      "nba": "MIA",
-     "pos": "PG"
-    },
-    {
-     "slot": "BN",
-     "name": "Jake LaRavia",
-     "nba": "LAL",
-     "pos": "SF,PF"
-    },
-    {
-     "slot": "BN",
-     "name": "Darius Acuff Jr.",
-     "nba": "SAC",
      "pos": "PG"
     },
     {
@@ -4460,6 +4454,12 @@
      "nba": "NYK",
      "pos": "SG,SF",
      "status": "O"
+    },
+    {
+     "slot": "BN",
+     "name": "Bam Adebayo",
+     "nba": "MIA",
+     "pos": "PF,C"
     },
     {
      "slot": "IL",
@@ -4973,7 +4973,8 @@
      "name": "Luka Dončić",
      "nba": "LAL",
      "pos": "PG,SG",
-     "game": "vs MEM 9:00 pm"
+     "game": "vs MEM 9:00 pm",
+     "status": "Q"
     },
     {
      "slot": "BN",
@@ -6093,10 +6094,10 @@
     },
     {
      "slot": "G",
-     "name": "Deni Avdija",
-     "nba": "POR",
-     "pos": "SG,SF,PF",
-     "game": "@ DET 7:00 pm"
+     "name": "Darius Acuff Jr.",
+     "nba": "SAC",
+     "pos": "PG",
+     "game": "vs UTA 6:00 pm"
     },
     {
      "slot": "SF",
@@ -6107,17 +6108,17 @@
     },
     {
      "slot": "PF",
-     "name": "Jake LaRavia",
-     "nba": "LAL",
-     "pos": "SF,PF",
-     "game": "vs MEM 9:00 pm"
+     "name": "Deni Avdija",
+     "nba": "POR",
+     "pos": "SG,SF,PF",
+     "game": "@ DET 7:00 pm"
     },
     {
      "slot": "F",
-     "name": "Bam Adebayo",
-     "nba": "MIA",
-     "pos": "PF,C",
-     "game": "vs CHA 6:00 pm"
+     "name": "Max Strus",
+     "nba": "LAC",
+     "pos": "SF,PF",
+     "game": "vs PHI 9:00 pm"
     },
     {
      "slot": "C",
@@ -6142,23 +6143,23 @@
     },
     {
      "slot": "Util",
-     "name": "Darius Acuff Jr.",
-     "nba": "SAC",
-     "pos": "PG",
-     "game": "vs UTA 6:00 pm"
+     "name": "Bam Adebayo",
+     "nba": "MIA",
+     "pos": "PF,C",
+     "game": "vs CHA 6:00 pm"
+    },
+    {
+     "slot": "BN",
+     "name": "Jake LaRavia",
+     "nba": "LAL",
+     "pos": "SF,PF",
+     "game": "vs MEM 9:00 pm"
     },
     {
      "slot": "BN",
      "name": "Ja'Kobe Walter",
      "nba": "TOR",
      "pos": "PG,SG"
-    },
-    {
-     "slot": "BN",
-     "name": "Jamison Battle",
-     "nba": "TOR",
-     "pos": "SF,PF",
-     "status": "O"
     },
     {
      "slot": "BN",
