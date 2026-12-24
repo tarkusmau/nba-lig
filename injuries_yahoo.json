@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 10:01",
+ "updated": "2026-12-24 20:01",
  "injuries": [
   {
    "name": "Coby White",
@@ -9,11 +9,11 @@
    "pos": "PG,SG"
   },
   {
-   "name": "Grayson Allen",
-   "note": "Knee",
+   "name": "Darius Garland",
+   "note": "Ankle",
    "status": "Q",
-   "nba": "CHA",
-   "pos": "SG,SF"
+   "nba": "LAC",
+   "pos": "PG"
   },
   {
    "name": "Maliq Brown",
@@ -28,6 +28,13 @@
    "status": "Q",
    "nba": "LAL",
    "pos": "PG,SG"
+  },
+  {
+   "name": "Grayson Allen",
+   "note": "Knee",
+   "status": "Q",
+   "nba": "CHA",
+   "pos": "SG,SF"
   },
   {
    "name": "Ajay Mitchell",
@@ -63,6 +70,13 @@
    "status": "OFS",
    "nba": "ATL",
    "pos": "C"
+  },
+  {
+   "name": "Bennedict Mathurin",
+   "note": "Foot",
+   "status": "O",
+   "nba": "NOP",
+   "pos": "SG,SF"
   },
   {
    "name": "Aaron Wiggins",
@@ -114,24 +128,17 @@
    "pos": "PG,SG"
   },
   {
-   "name": "Shaedon Sharpe",
-   "note": "Knee",
-   "status": "O",
-   "nba": "POR",
-   "pos": "PG,SG"
-  },
-  {
-   "name": "Bennedict Mathurin",
-   "note": "Foot",
-   "status": "O",
-   "nba": "NOP",
-   "pos": "SG,SF"
-  },
-  {
    "name": "Justin Champagnie",
    "note": "Foot",
    "status": "O",
    "nba": "WAS",
+   "pos": "SF,PF"
+  },
+  {
+   "name": "Keegan Murray",
+   "note": "Ankle",
+   "status": "O",
+   "nba": "SAC",
    "pos": "SF,PF"
   },
   {
@@ -140,6 +147,13 @@
    "status": "O",
    "nba": "ORL",
    "pos": "PF"
+  },
+  {
+   "name": "Chet Holmgren",
+   "note": "Knee",
+   "status": "O",
+   "nba": "OKC",
+   "pos": "PF,C"
   },
   {
    "name": "Jalen Williams",
@@ -156,11 +170,11 @@
    "pos": "SF,PF,C"
   },
   {
-   "name": "Chet Holmgren",
+   "name": "Shaedon Sharpe",
    "note": "Knee",
    "status": "O",
-   "nba": "OKC",
-   "pos": "PF,C"
+   "nba": "POR",
+   "pos": "PG,SG"
   },
   {
    "name": "Jabari Smith Jr.",
@@ -168,13 +182,6 @@
    "status": "O",
    "nba": "HOU",
    "pos": "PF,C"
-  },
-  {
-   "name": "Keegan Murray",
-   "note": "Ankle",
-   "status": "O",
-   "nba": "SAC",
-   "pos": "SF,PF"
   },
   {
    "name": "LeBron James",
@@ -198,11 +205,11 @@
    "pos": "PG,SG"
   },
   {
-   "name": "P.J. Washington",
-   "note": "Finger",
+   "name": "Tyler Herro",
+   "note": "Back",
    "status": "O",
-   "nba": "DAL",
-   "pos": "PF,C"
+   "nba": "MIL",
+   "pos": "PG,SG"
   },
   {
    "name": "Jonathan Isaac",
@@ -217,13 +224,6 @@
    "status": "O",
    "nba": "PHX",
    "pos": "SF,PF"
-  },
-  {
-   "name": "Donte DiVincenzo",
-   "note": "Achilles",
-   "status": "O",
-   "nba": "MIN",
-   "pos": "SG,SF"
   },
   {
    "name": "Landry Shamet",
@@ -254,10 +254,17 @@
    "pos": "PG"
   },
   {
-   "name": "Tyler Herro",
-   "note": "Back",
+   "name": "P.J. Washington",
+   "note": "Finger",
    "status": "O",
-   "nba": "MIL",
+   "nba": "DAL",
+   "pos": "PF,C"
+  },
+  {
+   "name": "Ty Jerome",
+   "note": "Hamstring",
+   "status": "O",
+   "nba": "MEM",
    "pos": "PG,SG"
   },
   {
@@ -266,13 +273,6 @@
    "status": "O",
    "nba": "DAL",
    "pos": "SG,SF,PF"
-  },
-  {
-   "name": "Ty Jerome",
-   "note": "Hamstring",
-   "status": "O",
-   "nba": "MEM",
-   "pos": "PG,SG"
   },
   {
    "name": "Keldon Johnson",
@@ -695,6 +695,13 @@
    "pos": "PG,SG"
   },
   {
+   "name": "Jakob Poeltl",
+   "note": "Oblique",
+   "status": "O",
+   "nba": "TOR",
+   "pos": "C"
+  },
+  {
    "name": "Joel Embiid",
    "note": "Ankle",
    "status": "O",
@@ -714,13 +721,6 @@
    "status": "O",
    "nba": "MIL",
    "pos": "SG,SF"
-  },
-  {
-   "name": "Jakob Poeltl",
-   "note": "Oblique",
-   "status": "O",
-   "nba": "TOR",
-   "pos": "C"
   },
   {
    "name": "Anthony Davis",
