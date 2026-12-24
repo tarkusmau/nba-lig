@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 01:01",
+ "updated": "2026-12-24 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -170,7 +170,6 @@
     "id": 6023,
     "nba": "PHX",
     "pos": "PF",
-    "status": "Q",
     "draft": 10
    },
    {
@@ -417,7 +416,6 @@
     "id": 10465,
     "nba": "MEM",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": 11
    },
    {
@@ -487,13 +485,12 @@
     "draft": 15
    },
    {
-    "name": "Robert Williams III",
+    "name": "Oso Ighodaro",
     "slot": "C",
-    "id": 6038,
-    "nba": "POR",
+    "id": 10313,
+    "nba": "PHX",
     "pos": "C",
-    "status": "Q",
-    "draft": "FA"
+    "draft": 1
    },
    {
     "name": "Stephen Curry",
@@ -501,7 +498,6 @@
     "id": 4612,
     "nba": "GSW",
     "pos": "PG",
-    "status": "Q",
     "draft": 34
    },
    {
@@ -527,7 +523,6 @@
     "id": 10340,
     "nba": "MEM",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": "FA"
    },
    {
@@ -621,7 +616,6 @@
     "id": 6581,
     "nba": "BOS",
     "pos": "C",
-    "status": "P",
     "draft": 4
    },
    {
@@ -638,7 +632,6 @@
     "id": 5475,
     "nba": "IND",
     "pos": "SF,PF",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -679,7 +672,6 @@
     "id": 6044,
     "nba": "NYK",
     "pos": "PG",
-    "status": "Q",
     "draft": 41
    },
    {
@@ -897,7 +889,7 @@
     "id": 5640,
     "nba": "TOR",
     "pos": "C",
-    "status": "Q",
+    "status": "O",
     "draft": 3
    },
    {
@@ -931,7 +923,6 @@
     "id": 5069,
     "nba": "GSW",
     "pos": "PF,C",
-    "status": "O",
     "draft": 1
    },
    {
@@ -1026,7 +1017,6 @@
     "id": 6595,
     "nba": "GSW",
     "pos": "C",
-    "status": "P",
     "draft": "FA"
    },
    {
@@ -1129,6 +1119,7 @@
     "id": 6169,
     "nba": "CHA",
     "pos": "PG,SG",
+    "status": "Q",
     "draft": 8
    },
    {
@@ -1292,7 +1283,6 @@
     "id": 6568,
     "nba": "MIN",
     "pos": "PG,SG",
-    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1433,7 +1423,6 @@
     "id": 6720,
     "nba": "CLE",
     "pos": "SF,PF",
-    "status": "Q",
     "draft": 6
    },
    {
@@ -1654,21 +1643,20 @@
     "draft": 1
    },
    {
-    "name": "Ivica Zubac",
-    "slot": "Util",
-    "id": 5663,
-    "nba": "IND",
-    "pos": "C",
-    "status": "Q",
-    "draft": 19
-   },
-   {
     "name": "Jake LaRavia",
     "slot": "Util",
     "id": 6709,
     "nba": "LAL",
     "pos": "SF,PF",
     "draft": 1
+   },
+   {
+    "name": "Ivica Zubac",
+    "slot": "Util",
+    "id": 5663,
+    "nba": "IND",
+    "pos": "C",
+    "draft": 19
    },
    {
     "name": "Ja'Kobe Walter",
@@ -1684,7 +1672,7 @@
     "id": 10391,
     "nba": "TOR",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1811,7 +1799,7 @@
     "id": 6499,
     "nba": "DAL",
     "pos": "SG,SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 1
    },
    {
@@ -1866,7 +1854,6 @@
     "id": 6707,
     "nba": "HOU",
     "pos": "SG,SF,PF",
-    "status": "Q",
     "draft": 2
    },
    {
@@ -1886,13 +1873,12 @@
     "draft": 20
    },
    {
-    "name": "Anthony Davis",
+    "name": "Cooper Flagg",
     "slot": "PF",
-    "id": 5007,
-    "nba": "WAS",
-    "pos": "PF,C",
-    "status": "Q",
-    "draft": 30
+    "id": 10468,
+    "nba": "DAL",
+    "pos": "SG,SF,PF",
+    "draft": 55
    },
    {
     "name": "Matisse Thybulle",
@@ -1924,15 +1910,25 @@
     "id": 6032,
     "nba": "CHA",
     "pos": "SG,SF",
+    "status": "Q",
     "draft": 2
    },
    {
-    "name": "Cooper Flagg",
+    "name": "Reed Sheppard",
     "slot": "Util",
-    "id": 10468,
-    "nba": "DAL",
-    "pos": "SG,SF,PF",
-    "draft": 55
+    "id": 10288,
+    "nba": "HOU",
+    "pos": "PG,SG",
+    "draft": 4
+   },
+   {
+    "name": "Anthony Davis",
+    "slot": "BN",
+    "id": 5007,
+    "nba": "WAS",
+    "pos": "PF,C",
+    "status": "O",
+    "draft": 30
    },
    {
     "name": "Walter Clayton Jr.",
@@ -1949,14 +1945,6 @@
     "nba": "CLE",
     "pos": "SG",
     "draft": "FA"
-   },
-   {
-    "name": "Reed Sheppard",
-    "slot": "BN",
-    "id": 10288,
-    "nba": "HOU",
-    "pos": "PG,SG",
-    "draft": 4
    },
    {
     "name": "Kyrie Irving",
