@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 20:01",
+ "updated": "2026-12-26 01:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -85,12 +85,12 @@
  "teams": {
   "Pickle Men": [
    {
-    "name": "Jalen Suggs",
+    "name": "Nikola Topić",
     "slot": "PG",
-    "id": 6516,
-    "nba": "ORL",
-    "pos": "PG,SG",
-    "draft": 7
+    "id": 10301,
+    "nba": "OKC",
+    "pos": "PG",
+    "draft": "FA"
    },
    {
     "name": "Kevin Durant",
@@ -125,12 +125,12 @@
     "draft": 1
    },
    {
-    "name": "Rui Hachimura",
+    "name": "Miles Bridges",
     "slot": "F",
-    "id": 6171,
-    "nba": "DEN",
-    "pos": "SF,PF",
-    "draft": 4
+    "id": 6023,
+    "nba": "PHX",
+    "pos": "PF",
+    "draft": 10
    },
    {
     "name": "Rudy Gobert",
@@ -165,12 +165,12 @@
     "draft": 29
    },
    {
-    "name": "Miles Bridges",
+    "name": "Jalen Suggs",
     "slot": "BN",
-    "id": 6023,
-    "nba": "PHX",
-    "pos": "PF",
-    "draft": 10
+    "id": 6516,
+    "nba": "ORL",
+    "pos": "PG,SG",
+    "draft": 7
    },
    {
     "name": "Obi Toppin",
@@ -187,6 +187,15 @@
     "nba": "CLE",
     "pos": "PF,C",
     "draft": 35
+   },
+   {
+    "name": "Rui Hachimura",
+    "slot": "IL",
+    "id": 6171,
+    "nba": "DEN",
+    "pos": "SF,PF",
+    "status": "O",
+    "draft": 4
    },
    {
     "name": "Caleb Wilson",
@@ -468,7 +477,6 @@
     "id": 3704,
     "nba": "PHI",
     "pos": "SF,PF",
-    "status": "P",
     "draft": 27
    },
    {
@@ -1221,6 +1229,7 @@
     "id": 10272,
     "nba": "WAS",
     "pos": "SG,SF,PF",
+    "status": "Q",
     "draft": 5
    },
    {
@@ -1245,7 +1254,7 @@
     "id": 6549,
     "nba": "MIN",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 2
    },
    {

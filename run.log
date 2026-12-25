@@ -1,20 +1,12 @@
+Uyari: / HTTP 302 yonlendirme dongusu; 30 sn sonra tekrar denenecek.
 Guncel hafta: 9
-Hafta 9 yazildi: Hafta 9 (21-27 Aralık) | 25 Aralık 2026, 20:01 (24 Aralık maçları dahil)
+Hafta 9 yazildi: Hafta 9 (21-27 Aralık) | 26 Aralık 2026, 01:01 (25 Aralık maçları dahil)
 Puan durumu: 16 takim hesaplandi.
-Islemler: 10 yeni kayit eklendi.
-  + {"time": "2026-12-25 19:38", "team": "Suhayy31", "type": "add", "add": ["A. Simons"], "drop": [], "pos": "PG,SG", "source": "FA"}
-  + {"time": "2026-12-25 19:37", "team": "Suhayy31", "type": "drop", "add": [], "drop": ["N. Marshall"], "pos": "SG,SF,PF"}
-  + {"time": "2026-12-25 18:44", "team": "Normal MAFIA", "type": "add/drop", "add": ["B. Portis"], "drop": ["A. Bona"], "pos": "PF,C / C", "source": "FA"}
-  + {"time": "2026-12-25 14:21", "team": "Yukatel Metin Akdülger", "type": "add/drop", "add": ["B. Scheierman"], "drop": ["T. Kolek"], "pos": "SG,SF / PG,SG", "source": "FA"}
-  + {"time": "2026-12-25 13:35", "team": "EAH Seniors", "type": "add/drop", "add": ["J. Alvarado"], "drop": ["S. Hauser"], "pos": "PG / SF,PF", "source": "FA"}
-  + {"time": "2026-12-25 12:25", "team": "HobaKumpo", "type": "drop", "add": [], "drop": ["R. Holland II"], "pos": "SF,PF"}
-  + {"time": "2026-12-25 11:58", "team": "Kreuzberg Boys", "type": "add/drop", "add": ["D. Wade"], "drop": ["D. DeRozan"], "pos": "SF,PF / SF,PF", "source": "FA"}
-  + {"time": "2026-12-25 11:50", "team": "Kreuzberg Boys", "type": "add/drop", "add": ["B. Miller"], "drop": ["S. Mykhailiuk"], "pos": "PF / SG,SF", "faab": 80, "source": "W"}
-  + {"time": "2026-12-25 11:37", "team": "Splash Brothers", "type": "add/drop", "add": ["T. McConnell"], "drop": ["L. Shamet"], "pos": "PG / SG,SF", "source": "FA"}
-  + {"time": "2026-12-25 11:05", "team": "Kassablancas", "type": "add/drop", "add": ["B. Coulibaly"], "drop": ["S. Aldama"], "pos": "SG,SF / PF", "source": "FA"}
+Islemler: 1 yeni kayit eklendi.
+  + {"time": "2026-12-26 00:23", "team": "Pickle Men", "type": "add", "add": ["N. Topić"], "drop": [], "pos": "PG", "source": "FA"}
 Kadrolar: 16 takim bulundu: {15: 'tarkus maurelius', 9: 'Kyojins on Rumbling', 1: 'Pickle Men', 13: 'Splash Brothers', 2: 'Bomonti Sınırsız', 12: 'Normal MAFIA', 3: 'BÇ', 11: 'M. Sucks', 4: 'EAH Seniors', 10: 'Los Gerseii', 5: 'HobaKumpo', 6: 'Kalidou Koulibaly', 7: 'Kassablancas', 16: 'Yukatel Metin Akdülger', 8: 'Kreuzberg Boys', 14: 'Suhayy31'}
 Draft: 208 secim (kayitli dosyadan, tekrar cekilmedi).
-Kadro Pickle Men: 15 oyuncu, IL: ['Caleb Wilson', 'Ty Jerome']
+Kadro Pickle Men: 16 oyuncu, IL: ['Rui Hachimura', 'Caleb Wilson', 'Ty Jerome']
 Kadro Bomonti Sınırsız: 14 oyuncu, IL: ['Luka Dončić']
 Kadro BÇ: 13 oyuncu, IL: []
 Kadro EAH Seniors: 16 oyuncu, IL: ["De'Anthony Melton", 'Myles Turner', 'Chet Holmgren']
@@ -35,9 +27,9 @@ takim kayitlari: 16 satir.
 takim toplamlari: 16 satir.
 Ayarlar: guncel (haftalik), atlandi.
 Yahoo sakatliklar: 113 kayit.
-Gunluk kadro 2026-12-25: 16 takim, 83 maci olan oyuncu.
+Gunluk kadro 2026-12-25: 16 takim, 55 maci olan oyuncu.
 Gunluk kadro 2026-12-26: 16 takim, 130 maci olan oyuncu.
-Gunluk kadro 2026-12-27: 16 takim, 194 maci olan oyuncu.
+Gunluk kadro 2026-12-27: 16 takim, 195 maci olan oyuncu.
 Gunluk kadro 2026-12-28: 16 takim, 66 maci olan oyuncu.
 Fikstur: {'9': None, '10': 'EAH Seniors', '11': 'Los Gerseii', '12': 'Pickle Men'}
 Oyuncular bu_sezon_ort: bugunku maclardan sonra zaten cekildi, atlandi.
@@ -49,10 +41,11 @@ Oyuncular son7_ort: bugunku maclardan sonra zaten cekildi, atlandi.
 Oyuncular projeksiyon_kalan: bugunku maclardan sonra zaten cekildi, atlandi.
 NBA takvimi (tum sezon) guncel, yeniden cekilmedi.
 ESPN aralik sorgusu olmadi (HTTP Error 400: Bad Request), gun gun cekiliyor
-NBA takvimi: yakin 3 hafta ESPN'den tazelendi (169 mac).
+NBA takvimi: yakin 3 hafta ESPN'den tazelendi (175 mac).
 NBA takvimi: 163 gun yazildi (tum sezon: True).
-Gamelog: 65 gun, 516 oyuncu.
+Box score 2026-12-25: 1 mac.
+Gamelog: 66 gun, 516 oyuncu.
 Sakatliklar: 114 kayit.
-bones hyland 3.44 -2.32 0.013 29.0 12.9
+bones hyland 3.47 -2.32 0.013 29.0 12.9
 tristan da silva 1.66 -2.45 0.001 27.0 14.0
-Deger modeli: 443 oyuncu, projeksiyon 443 oyuncu (2026-12-25). Ilk 5: [('Victor Wembanyama', 91), ('Nikola Jokić', 76), ('Cooper Flagg', 74), ('Luka Dončić', 71), ('Giannis Antetokounmpo', 60)]
+Deger modeli: 443 oyuncu, projeksiyon 443 oyuncu (2026-12-26). Ilk 5: [('Victor Wembanyama', 89), ('Nikola Jokić', 75), ('Cooper Flagg', 74), ('Luka Dončić', 72), ('Giannis Antetokounmpo', 59)]
