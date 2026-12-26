@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 20:01",
+ "updated": "2026-12-27 01:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -117,12 +117,13 @@
     "draft": "FA"
    },
    {
-    "name": "Paul Reed",
+    "name": "Caleb Wilson",
     "slot": "PF",
-    "id": 6450,
-    "nba": "DET",
-    "pos": "PF,C",
-    "draft": 1
+    "id": 10595,
+    "nba": "CHI",
+    "pos": "PF",
+    "status": "O",
+    "draft": 8
    },
    {
     "name": "Miles Bridges",
@@ -133,12 +134,12 @@
     "draft": 10
    },
    {
-    "name": "Rudy Gobert",
+    "name": "Paul Reed",
     "slot": "C",
-    "id": 5197,
-    "nba": "MIN",
-    "pos": "C",
-    "draft": 14
+    "id": 6450,
+    "nba": "DET",
+    "pos": "PF,C",
+    "draft": 1
    },
    {
     "name": "Aday Mara",
@@ -165,12 +166,12 @@
     "draft": "FA"
    },
    {
-    "name": "Nikola Topić",
+    "name": "Rudy Gobert",
     "slot": "BN",
-    "id": 10301,
-    "nba": "OKC",
-    "pos": "PG",
-    "draft": "FA"
+    "id": 5197,
+    "nba": "MIN",
+    "pos": "C",
+    "draft": 14
    },
    {
     "name": "Walker Kessler",
@@ -196,15 +197,6 @@
     "pos": "SF,PF",
     "status": "Q",
     "draft": 4
-   },
-   {
-    "name": "Caleb Wilson",
-    "slot": "IL",
-    "id": 10595,
-    "nba": "CHI",
-    "pos": "PF",
-    "status": "O",
-    "draft": 8
    },
    {
     "name": "Ty Jerome",
@@ -784,14 +776,6 @@
     "draft": 1
    },
    {
-    "name": "Gary Payton II",
-    "slot": "BN",
-    "id": 5739,
-    "nba": "GSW",
-    "pos": "SG,SF",
-    "draft": "FA"
-   },
-   {
     "name": "Ryan Rollins",
     "slot": "BN",
     "id": 6734,
@@ -801,11 +785,11 @@
    },
    {
     "name": "Jabari Smith Jr.",
-    "slot": "IL",
+    "slot": "BN",
     "id": 6693,
     "nba": "HOU",
     "pos": "PF,C",
-    "status": "Q",
+    "status": "P",
     "draft": 10
    },
    {
@@ -1033,7 +1017,7 @@
     "id": 5327,
     "nba": "UTA",
     "pos": "C",
-    "status": "Q",
+    "status": "O",
     "draft": 3
    },
    {
@@ -1222,12 +1206,20 @@
   ],
   "Los Gerseii": [
    {
+    "name": "Dennis Schröder",
+    "slot": "PG",
+    "id": 5187,
+    "nba": "CHA",
+    "pos": "PG,SG",
+    "draft": "FA"
+   },
+   {
     "name": "Kyshawn George",
     "slot": "SG",
     "id": 10272,
     "nba": "WAS",
     "pos": "SG,SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 5
    },
    {
@@ -1321,14 +1313,6 @@
     "draft": 90
    },
    {
-    "name": "Dennis Schröder",
-    "slot": "BN",
-    "id": 5187,
-    "nba": "CHA",
-    "pos": "PG,SG",
-    "draft": "FA"
-   },
-   {
     "name": "Collin Gillespie",
     "slot": "IL",
     "id": 6751,
@@ -1369,7 +1353,6 @@
     "id": 5769,
     "nba": "UTA",
     "pos": "SF,PF",
-    "status": "Q",
     "draft": 32
    },
    {
@@ -1723,6 +1706,14 @@
   ],
   "Suhayy31": [
    {
+    "name": "Ja Morant",
+    "slot": "PG",
+    "id": 6164,
+    "nba": "POR",
+    "pos": "PG",
+    "draft": 12
+   },
+   {
     "name": "Trey Murphy III",
     "slot": "SG",
     "id": 6559,
@@ -1785,14 +1776,6 @@
     "nba": "GSW",
     "pos": "SF,PF",
     "draft": 1
-   },
-   {
-    "name": "Ja Morant",
-    "slot": "Util",
-    "id": 6164,
-    "nba": "POR",
-    "pos": "PG",
-    "draft": 12
    },
    {
     "name": "Austin Reaves",
@@ -1889,12 +1872,12 @@
     "draft": 20
    },
    {
-    "name": "Tari Eason",
+    "name": "Will Riley",
     "slot": "PF",
-    "id": 6707,
-    "nba": "HOU",
-    "pos": "SG,SF,PF",
-    "draft": 2
+    "id": 10449,
+    "nba": "WAS",
+    "pos": "SF,PF",
+    "draft": "FA"
    },
    {
     "name": "Matisse Thybulle",
@@ -1921,15 +1904,6 @@
     "draft": 21
    },
    {
-    "name": "Grayson Allen",
-    "slot": "Util",
-    "id": 6032,
-    "nba": "CHA",
-    "pos": "SG,SF",
-    "status": "Q",
-    "draft": 2
-   },
-   {
     "name": "Cooper Flagg",
     "slot": "Util",
     "id": 10468,
@@ -1938,19 +1912,27 @@
     "draft": 55
    },
    {
+    "name": "Christian Anderson",
+    "slot": "Util",
+    "id": 10575,
+    "nba": "CHA",
+    "pos": "PG",
+    "draft": "FA"
+   },
+   {
+    "name": "Tari Eason",
+    "slot": "BN",
+    "id": 6707,
+    "nba": "HOU",
+    "pos": "SG,SF,PF",
+    "draft": 2
+   },
+   {
     "name": "Julian Strawther",
     "slot": "BN",
     "id": 10112,
     "nba": "DEN",
     "pos": "SG,SF",
-    "draft": "FA"
-   },
-   {
-    "name": "Meleek Thomas",
-    "slot": "BN",
-    "id": 10617,
-    "nba": "CLE",
-    "pos": "SG",
     "draft": "FA"
    },
    {
@@ -1962,12 +1944,21 @@
     "draft": 4
    },
    {
+    "name": "Grayson Allen",
+    "slot": "IL",
+    "id": 6032,
+    "nba": "CHA",
+    "pos": "SG,SF",
+    "status": "O",
+    "draft": 2
+   },
+   {
     "name": "Anthony Davis",
     "slot": "IL",
     "id": 5007,
     "nba": "WAS",
     "pos": "PF,C",
-    "status": "Q",
+    "status": "O",
     "draft": 30
    },
    {
