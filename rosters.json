@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 01:01",
+ "updated": "2026-12-26 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -444,7 +444,6 @@
     "id": 4612,
     "nba": "GSW",
     "pos": "PG",
-    "status": "Q",
     "draft": 34
    },
    {
@@ -509,6 +508,7 @@
     "id": 6048,
     "nba": "MIL",
     "pos": "SG,SF",
+    "status": "NA",
     "draft": "FA"
    },
    {
@@ -925,7 +925,6 @@
     "id": 6163,
     "nba": "NOP",
     "pos": "PF,C",
-    "status": "P",
     "draft": 17
    },
    {
@@ -1019,7 +1018,7 @@
     "id": 6733,
     "nba": "CHA",
     "pos": "PF,C",
-    "status": "Q",
+    "status": "O",
     "draft": 1
    },
    {
@@ -1036,6 +1035,7 @@
     "id": 5327,
     "nba": "UTA",
     "pos": "C",
+    "status": "Q",
     "draft": 3
    },
    {
@@ -1180,15 +1180,6 @@
     "draft": 37
    },
    {
-    "name": "Coby White",
-    "slot": "BN",
-    "id": 6169,
-    "nba": "CHA",
-    "pos": "PG,SG",
-    "status": "Q",
-    "draft": 8
-   },
-   {
     "name": "Alperen Şengün",
     "slot": "BN",
     "id": 6558,
@@ -1203,6 +1194,23 @@
     "nba": "TOR",
     "pos": "PG,SG",
     "draft": "FA"
+   },
+   {
+    "name": "Jerami Grant",
+    "slot": "BN",
+    "id": 5350,
+    "nba": "MEM",
+    "pos": "SF,PF",
+    "draft": 1
+   },
+   {
+    "name": "Coby White",
+    "slot": "IL",
+    "id": 6169,
+    "nba": "CHA",
+    "pos": "PG,SG",
+    "status": "O",
+    "draft": 8
    },
    {
     "name": "Franz Wagner",
@@ -1411,7 +1419,6 @@
     "id": 10585,
     "nba": "LAC",
     "pos": "SG",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -1436,6 +1443,7 @@
     "id": 5769,
     "nba": "UTA",
     "pos": "SF,PF",
+    "status": "Q",
     "draft": 32
    },
    {
@@ -1722,7 +1730,7 @@
     "id": 6167,
     "nba": "LAC",
     "pos": "PG",
-    "status": "Q",
+    "status": "O",
     "draft": 23
    },
    {
@@ -1795,7 +1803,6 @@
     "id": 6164,
     "nba": "POR",
     "pos": "PG",
-    "status": "Q",
     "draft": 12
    },
    {
@@ -2022,7 +2029,6 @@
     "id": 6028,
     "nba": "MIN",
     "pos": "SG,SF",
-    "status": "O",
     "draft": 1
    },
    {
