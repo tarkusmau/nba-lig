@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 01:01",
+ "updated": "2026-12-28 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -194,7 +194,7 @@
     "id": 6171,
     "nba": "DEN",
     "pos": "SF,PF",
-    "status": "D",
+    "status": "O",
     "draft": 4
    },
    {
@@ -318,7 +318,7 @@
     "id": 6014,
     "nba": "LAL",
     "pos": "PG,SG",
-    "status": "D",
+    "status": "O",
     "draft": 73
    }
   ],
@@ -436,7 +436,7 @@
     "id": 4612,
     "nba": "GSW",
     "pos": "PG",
-    "status": "P",
+    "status": "O",
     "draft": 34
    },
    {
@@ -504,8 +504,16 @@
     "draft": 56
    },
    {
-    "name": "Jose Alvarado",
+    "name": "Kevin Porter Jr.",
     "slot": "Util",
+    "id": 6218,
+    "nba": "ORL",
+    "pos": "PG,SG",
+    "draft": 5
+   },
+   {
+    "name": "Jose Alvarado",
+    "slot": "BN",
     "id": 6613,
     "nba": "NYK",
     "pos": "PG",
@@ -527,14 +535,6 @@
     "nba": "BKN",
     "pos": "PF",
     "draft": "FA"
-   },
-   {
-    "name": "Kevin Porter Jr.",
-    "slot": "BN",
-    "id": 6218,
-    "nba": "ORL",
-    "pos": "PG,SG",
-    "draft": 5
    },
    {
     "name": "De'Anthony Melton",
@@ -965,7 +965,6 @@
     "id": 10290,
     "nba": "SAS",
     "pos": "PG,SG,SF",
-    "status": "Q",
     "draft": 14
    },
    {
@@ -998,7 +997,7 @@
     "id": 10623,
     "nba": "LAC",
     "pos": "PF",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1161,13 +1160,12 @@
     "draft": 3
    },
    {
-    "name": "Franz Wagner",
+    "name": "Ja'Kobe Walter",
     "slot": "Util",
-    "id": 6550,
-    "nba": "ORL",
-    "pos": "SF,PF",
-    "status": "O",
-    "draft": 24
+    "id": 10278,
+    "nba": "TOR",
+    "pos": "PG,SG",
+    "draft": "FA"
    },
    {
     "name": "Allen Graves",
@@ -1186,12 +1184,13 @@
     "draft": 12
    },
    {
-    "name": "Ja'Kobe Walter",
-    "slot": "BN",
-    "id": 10278,
-    "nba": "TOR",
-    "pos": "PG,SG",
-    "draft": "FA"
+    "name": "Franz Wagner",
+    "slot": "IL",
+    "id": 6550,
+    "nba": "ORL",
+    "pos": "SF,PF",
+    "status": "O",
+    "draft": 24
    },
    {
     "name": "Robert Williams III",
@@ -1294,6 +1293,7 @@
     "id": 10285,
     "nba": "POR",
     "pos": "C",
+    "status": "Q",
     "draft": 25
    },
    {
@@ -1549,7 +1549,6 @@
     "id": 5294,
     "nba": "PHI",
     "pos": "C",
-    "status": "O",
     "draft": 20
    },
    {
@@ -1651,7 +1650,6 @@
     "id": 5582,
     "nba": "IND",
     "pos": "PG",
-    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1916,14 +1914,6 @@
     "draft": 21
    },
    {
-    "name": "Christian Anderson",
-    "slot": "Util",
-    "id": 10575,
-    "nba": "CHA",
-    "pos": "PG",
-    "draft": "FA"
-   },
-   {
     "name": "Tari Eason",
     "slot": "Util",
     "id": 6707,
@@ -1933,7 +1923,7 @@
    },
    {
     "name": "Will Riley",
-    "slot": "BN",
+    "slot": "Util",
     "id": 10449,
     "nba": "WAS",
     "pos": "SF,PF",
@@ -1957,6 +1947,15 @@
     "draft": 55
    },
    {
+    "name": "DeMar DeRozan",
+    "slot": "IL",
+    "id": 4614,
+    "nba": "DEN",
+    "pos": "SF,PF",
+    "status": "O",
+    "draft": 16
+   },
+   {
     "name": "Kyrie Irving",
     "slot": "IL",
     "id": 4840,
@@ -1973,7 +1972,6 @@
     "id": 6757,
     "nba": "MEM",
     "pos": "PG",
-    "status": "Q",
     "draft": 2
    },
    {
