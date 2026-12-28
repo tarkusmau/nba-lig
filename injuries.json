@@ -1,24 +1,33 @@
 {
-"updated": "2026-12-29 01:01",
+"updated": "2026-12-29 01:56",
 "source": "ESPN",
 "injuries": [
 {
-"name": "CJ McCollum",
+"name": "Jalen Johnson",
 "team": "Atlanta Hawks",
 "status": "Out",
-"date": "2026-12-28T15:34Z",
-"return": "2026-12-29",
-"type": "Calf",
-"note": "Atlanta recalled McCollum (calf) from the G League's College Park Skyhawks on Sunday."
+"date": "2026-12-28T22:30Z",
+"return": "2026-12-31",
+"type": "Ankle",
+"note": "Johnson (ankle) has been ruled out for Tuesday's game against the Bulls."
 },
 {
 "name": "Corey Kispert",
 "team": "Atlanta Hawks",
 "status": "Day-To-Day",
-"date": "2026-12-28T15:27Z",
+"date": "2026-12-28T22:20Z",
 "return": "2026-12-29",
 "type": "Personal",
-"note": "Kispert (personal) has been ruled out for Sunday's game against the Spurs."
+"note": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago."
+},
+{
+"name": "CJ McCollum",
+"team": "Atlanta Hawks",
+"status": "Out",
+"date": "2026-12-28T22:17Z",
+"return": "2026-12-29",
+"type": "Calf",
+"note": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls."
 },
 {
 "name": "Mouhamed Gueye",
@@ -37,15 +46,6 @@
 "return": "2027-01-10",
 "type": "Achilles",
 "note": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports."
-},
-{
-"name": "Jalen Johnson",
-"team": "Atlanta Hawks",
-"status": "Out",
-"date": "2026-12-14T23:24Z",
-"return": "2026-12-29",
-"type": "Ankle",
-"note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
 },
 {
 "name": "Asa Newell",
@@ -75,31 +75,31 @@
 "note": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
 },
 {
+"name": "Moussa Diabate",
+"team": "Charlotte Hornets",
+"status": "Out",
+"date": "2026-12-28T22:34Z",
+"return": "2026-12-29",
+"type": "Concussion",
+"note": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando."
+},
+{
 "name": "Coby White",
 "team": "Charlotte Hornets",
-"status": "Day-To-Day",
-"date": "2026-12-28T15:18Z",
-"return": "2026-12-29",
+"status": "Out",
+"date": "2026-12-28T22:18Z",
+"return": "2026-12-31",
 "type": "Groin",
-"note": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
+"note": "White (groin) won't play Tuesday against the Magic."
 },
 {
 "name": "Naz Reid",
 "team": "Charlotte Hornets",
 "status": "Day-To-Day",
-"date": "2026-12-28T15:18Z",
+"date": "2026-12-28T22:15Z",
 "return": "2026-12-29",
 "type": "Knee",
-"note": "Reid (knee) has been ruled out for Sunday's game against the Heat."
-},
-{
-"name": "Moussa Diabate",
-"team": "Charlotte Hornets",
-"status": "Out",
-"date": "2026-12-27T18:08Z",
-"return": "2026-12-29",
-"type": "Concussion",
-"note": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami."
+"note": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando."
 },
 {
 "name": "Kon Knueppel",
@@ -327,31 +327,22 @@
 "note": "Porzingis announced on his social media that he's stepping away from basketball."
 },
 {
+"name": "Jarace Walker",
+"team": "Indiana Pacers",
+"status": "Day-To-Day",
+"date": "2026-12-28T22:38Z",
+"return": "2026-12-29",
+"type": "Illness",
+"note": "Walker (illness) is listed as questionable for Tuesday's game against the Clippers."
+},
+{
 "name": "Pascal Siakam",
 "team": "Indiana Pacers",
 "status": "Day-To-Day",
-"date": "2026-12-28T15:28Z",
+"date": "2026-12-28T22:19Z",
 "return": "2026-12-29",
 "type": "Personal",
-"note": "Siakam (personal) has been ruled out for Sunday's game at Denver."
-},
-{
-"name": "Aaron Nesmith",
-"team": "Indiana Pacers",
-"status": "Day-To-Day",
-"date": "2026-12-28T15:28Z",
-"return": "2026-12-29",
-"type": "Ankle",
-"note": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets."
-},
-{
-"name": "Johnny Furphy",
-"team": "Indiana Pacers",
-"status": "Day-To-Day",
-"date": "2026-12-28T15:28Z",
-"return": "2026-12-29",
-"type": "Knee",
-"note": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports."
+"note": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers."
 },
 {
 "name": "Tyrese Haliburton",
@@ -381,40 +372,31 @@
 "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports."
 },
 {
+"name": "Isaiah Jackson",
+"team": "LA Clippers",
+"status": "Out",
+"date": "2026-12-28T22:09Z",
+"return": "2026-12-29",
+"type": "Illness",
+"note": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com."
+},
+{
 "name": "Baba Miller",
 "team": "LA Clippers",
 "status": "Day-To-Day",
-"date": "2026-12-28T15:30Z",
+"date": "2026-12-28T22:07Z",
 "return": "2026-12-29",
 "type": "Foot",
-"note": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports."
-},
-{
-"name": "Brandon Ingram",
-"team": "LA Clippers",
-"status": "Day-To-Day",
-"date": "2026-12-28T15:28Z",
-"return": "2026-12-29",
-"type": "Heel",
-"note": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers."
+"note": "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
 },
 {
 "name": "Darius Garland",
 "team": "LA Clippers",
 "status": "Day-To-Day",
-"date": "2026-12-28T15:28Z",
+"date": "2026-12-28T22:06Z",
 "return": "2026-12-29",
 "type": "Ankle",
-"note": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia."
-},
-{
-"name": "Isaiah Jackson",
-"team": "LA Clippers",
-"status": "Out",
-"date": "2026-12-27T21:23Z",
-"return": "2026-12-29",
-"type": "Illness",
-"note": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia."
+"note": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
 },
 {
 "name": "Bradley Beal",
