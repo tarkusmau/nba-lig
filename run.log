@@ -1,16 +1,11 @@
 Uyari: / HTTP 302 yonlendirme dongusu; 30 sn sonra tekrar denenecek.
 Guncel hafta: 10
-Hafta 9 yazildi: Hafta 9 (21-27 Aralık) | 28 Aralık 2026, 20:01 (final)
-Hafta 10 yazildi: Hafta 10 (28 Aralık-3 Ocak) | 28 Aralık 2026, 20:01 (27 Aralık maçları dahil)
+Hafta 10 yazildi: Hafta 10 (28 Aralık-3 Ocak) | 29 Aralık 2026, 01:01 (28 Aralık maçları dahil)
 Puan durumu: 16 takim hesaplandi.
-Islemler: 7 yeni kayit eklendi.
-  + {"time": "2026-12-28 14:34", "team": "tarkus maurelius", "type": "add", "add": ["W. Richard"], "drop": [], "pos": "SG,SF", "source": "FA"}
-  + {"time": "2026-12-28 12:42", "team": "HobaKumpo", "type": "add", "add": ["J. Walsh"], "drop": [], "pos": "SF,PF", "source": "FA"}
-  + {"time": "2026-12-28 12:28", "team": "Kyojins on Rumbling", "type": "add", "add": ["R. Dunn"], "drop": [], "pos": "SF,PF", "source": "FA"}
-  + {"time": "2026-12-28 12:21", "team": "Bomonti Sınırsız", "type": "add/drop", "add": ["M. Robinson"], "drop": ["A. Wiggins"], "pos": "C / SG,SF,PF", "source": "FA"}
-  + {"time": "2026-12-28 11:56", "team": "Splash Brothers", "type": "add/drop", "add": ["B. Williams"], "drop": ["T. McConnell"], "pos": "PG / PG", "source": "FA"}
-  + {"time": "2026-12-28 11:55", "team": "BÇ", "type": "add", "add": ["B. Scheierman"], "drop": [], "pos": "SG,SF", "faab": 0, "source": "W"}
-  + {"time": "2026-12-28 01:58", "team": "tarkus maurelius", "type": "add/drop", "add": ["D. DeRozan"], "drop": ["C. Anderson Jr."], "pos": "SF,PF / PG", "source": "FA"}
+Islemler: 3 yeni kayit eklendi.
+  + {"time": "2026-12-28 23:36", "team": "Normal MAFIA", "type": "add", "add": ["M. Bagley III"], "drop": [], "pos": "PF,C", "source": "FA"}
+  + {"time": "2026-12-28 23:34", "team": "Normal MAFIA", "type": "drop", "add": [], "drop": ["S. Mamukelashvili"], "pos": "PF,C"}
+  + {"time": "2026-12-28 20:08", "team": "EAH Seniors", "type": "add/drop", "add": ["N. Bittle"], "drop": ["J. Jefferson"], "pos": "C / PF", "source": "FA"}
 Kadrolar: 16 takim bulundu: {15: 'tarkus maurelius', 4: 'EAH Seniors', 1: 'Pickle Men', 9: 'Kyojins on Rumbling', 2: 'Bomonti Sınırsız', 3: 'BÇ', 5: 'HobaKumpo', 12: 'Normal MAFIA', 6: 'Kalidou Koulibaly', 13: 'Splash Brothers', 7: 'Kassablancas', 8: 'Kreuzberg Boys', 10: 'Los Gerseii', 14: 'Suhayy31', 11: 'M. Sucks', 16: 'Yukatel Metin Akdülger'}
 Draft: 208 secim (kayitli dosyadan, tekrar cekilmedi).
 Kadro Pickle Men: 15 oyuncu, IL: ['Rui Hachimura', 'Ty Jerome']
@@ -33,11 +28,11 @@ yoneticiler: 16 satir.
 takim kayitlari: 16 satir.
 takim toplamlari: 16 satir.
 Ayarlar: guncel (haftalik), atlandi.
-Yahoo sakatliklar: 119 kayit.
-Gunluk kadro 2026-12-28: 16 takim, 67 maci olan oyuncu.
-Gunluk kadro 2026-12-29: 16 takim, 146 maci olan oyuncu.
-Gunluk kadro 2026-12-30: 16 takim, 97 maci olan oyuncu.
-Gunluk kadro 2026-12-31: 16 takim, 144 maci olan oyuncu.
+Yahoo sakatliklar: 118 kayit.
+Gunluk kadro 2026-12-28: 16 takim, 69 maci olan oyuncu.
+Gunluk kadro 2026-12-29: 16 takim, 144 maci olan oyuncu.
+Gunluk kadro 2026-12-30: 16 takim, 98 maci olan oyuncu.
+Gunluk kadro 2026-12-31: 16 takim, 143 maci olan oyuncu.
 Fikstur: {'10': 'EAH Seniors', '11': 'Los Gerseii', '12': 'Pickle Men', '13': 'Kalidou Koulibaly'}
 Oyuncular bu_sezon_ort: bugunku maclardan sonra zaten cekildi, atlandi.
 Oyuncular gecen_sezon_ort: guncel (haftalik), atlandi.
@@ -48,10 +43,10 @@ Oyuncular son7_ort: bugunku maclardan sonra zaten cekildi, atlandi.
 Oyuncular projeksiyon_kalan: bugunku maclardan sonra zaten cekildi, atlandi.
 NBA takvimi (tum sezon) guncel, yeniden cekilmedi.
 ESPN aralik sorgusu olmadi (HTTP Error 400: Bad Request), gun gun cekiliyor
-NBA takvimi: yakin 3 hafta ESPN'den tazelendi (177 mac).
+NBA takvimi: yakin 3 hafta ESPN'den tazelendi (172 mac).
 NBA takvimi: 163 gun yazildi (tum sezon: True).
-Gamelog: 68 gun, 520 oyuncu.
-Sakatliklar: 120 kayit.
-de'anthony melton 2.1 -2.33 0.003 24.0 10.0
-bones hyland 3.18 -2.41 0.012 29.0 12.9
-Deger modeli: 441 oyuncu, projeksiyon 441 oyuncu (2026-12-28). Ilk 5: [('Victor Wembanyama', 89), ('Cooper Flagg', 76), ('Nikola Jokić', 76), ('Luka Dončić', 73), ('Jamal Murray', 59)]
+Gamelog: 69 gun, 520 oyuncu (1 eski gun eklendi).
+Sakatliklar: 118 kayit.
+de'anthony melton 2.13 -2.33 0.003 24.0 10.0
+bones hyland 3.14 -2.41 0.012 29.0 12.9
+Deger modeli: 441 oyuncu, projeksiyon 441 oyuncu (2026-12-29). Ilk 5: [('Victor Wembanyama', 89), ('Cooper Flagg', 76), ('Nikola Jokić', 75), ('Luka Dončić', 73), ('Jamal Murray', 58)]

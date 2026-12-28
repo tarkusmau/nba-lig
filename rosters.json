@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 20:01",
+ "updated": "2026-12-29 01:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -194,7 +194,7 @@
     "id": 6171,
     "nba": "DEN",
     "pos": "SF,PF",
-    "status": "Q",
+    "status": "D",
     "draft": 4
    },
    {
@@ -488,20 +488,21 @@
     "draft": "FA"
    },
    {
-    "name": "Zach Edey",
-    "slot": "C",
-    "id": 10287,
-    "nba": "MEM",
-    "pos": "C",
-    "draft": 15
-   },
-   {
     "name": "Oso Ighodaro",
     "slot": "C",
     "id": 10313,
     "nba": "PHX",
     "pos": "C",
     "draft": 1
+   },
+   {
+    "name": "Nate Bittle",
+    "slot": "C",
+    "id": 10677,
+    "nba": "TOR",
+    "pos": "C",
+    "status": "P",
+    "draft": "FA"
    },
    {
     "name": "Tyrese Maxey",
@@ -520,6 +521,14 @@
     "draft": 5
    },
    {
+    "name": "Zach Edey",
+    "slot": "BN",
+    "id": 10287,
+    "nba": "MEM",
+    "pos": "C",
+    "draft": 15
+   },
+   {
     "name": "Jose Alvarado",
     "slot": "BN",
     "id": 6613,
@@ -535,14 +544,6 @@
     "pos": "SF,PF",
     "status": "Q",
     "draft": 27
-   },
-   {
-    "name": "Joshua Jefferson",
-    "slot": "BN",
-    "id": 10587,
-    "nba": "BKN",
-    "pos": "PF",
-    "draft": "FA"
    },
    {
     "name": "De'Anthony Melton",
@@ -865,12 +866,12 @@
     "draft": 1
    },
    {
-    "name": "Ace Bailey",
+    "name": "Zion Williamson",
     "slot": "PF",
-    "id": 10462,
-    "nba": "UTA",
-    "pos": "SF,PF",
-    "draft": 1
+    "id": 6163,
+    "nba": "NOP",
+    "pos": "PF,C",
+    "draft": 17
    },
    {
     "name": "Kyle Kuzma",
@@ -882,15 +883,6 @@
     "draft": 1
    },
    {
-    "name": "Victor Wembanyama",
-    "slot": "C",
-    "id": 10094,
-    "nba": "SAS",
-    "pos": "C",
-    "status": "Q",
-    "draft": 90
-   },
-   {
     "name": "Draymond Green",
     "slot": "C",
     "id": 5069,
@@ -898,6 +890,14 @@
     "pos": "PF,C",
     "status": "O",
     "draft": 1
+   },
+   {
+    "name": "Jakob Poeltl",
+    "slot": "C",
+    "id": 5640,
+    "nba": "TOR",
+    "pos": "C",
+    "draft": 3
    },
    {
     "name": "VJ Edgecombe",
@@ -916,28 +916,29 @@
     "draft": "FA"
    },
    {
+    "name": "Ace Bailey",
+    "slot": "BN",
+    "id": 10462,
+    "nba": "UTA",
+    "pos": "SF,PF",
+    "draft": 1
+   },
+   {
+    "name": "Victor Wembanyama",
+    "slot": "BN",
+    "id": 10094,
+    "nba": "SAS",
+    "pos": "C",
+    "status": "Q",
+    "draft": 90
+   },
+   {
     "name": "Buddy Hield",
     "slot": "BN",
     "id": 5637,
     "nba": "CHI",
     "pos": "SG,SF",
     "draft": "FA"
-   },
-   {
-    "name": "Jakob Poeltl",
-    "slot": "BN",
-    "id": 5640,
-    "nba": "TOR",
-    "pos": "C",
-    "draft": 3
-   },
-   {
-    "name": "Zion Williamson",
-    "slot": "BN",
-    "id": 6163,
-    "nba": "NOP",
-    "pos": "PF,C",
-    "draft": 17
    },
    {
     "name": "Jalen Smith",
@@ -1268,7 +1269,7 @@
     "id": 6549,
     "nba": "MIN",
     "pos": "SF,PF",
-    "status": "D",
+    "status": "O",
     "draft": 2
    },
    {
@@ -1310,7 +1311,7 @@
     "id": 6568,
     "nba": "MIN",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1336,6 +1337,7 @@
     "id": 6219,
     "nba": "CHI",
     "pos": "C",
+    "status": "Q",
     "draft": 4
    },
    {
@@ -1504,11 +1506,11 @@
     "draft": 11
    },
    {
-    "name": "Zuby Ejiofor",
+    "name": "Marvin Bagley III",
     "slot": "PF",
-    "id": 10596,
-    "nba": "ATL",
-    "pos": "PF",
+    "id": 5959,
+    "nba": "DEN",
+    "pos": "PF,C",
     "draft": "FA"
    },
    {
@@ -1552,12 +1554,12 @@
     "draft": 1
    },
    {
-    "name": "Sandro Mamukelashvili",
+    "name": "Zuby Ejiofor",
     "slot": "BN",
-    "id": 6596,
-    "nba": "LAL",
-    "pos": "PF,C",
-    "draft": 1
+    "id": 10596,
+    "nba": "ATL",
+    "pos": "PF",
+    "draft": "FA"
    },
    {
     "name": "Joel Embiid",
@@ -2021,7 +2023,6 @@
     "id": 6028,
     "nba": "MIN",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": 1
    },
    {
