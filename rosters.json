@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 01:01",
+ "updated": "2026-12-29 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -194,7 +194,7 @@
     "id": 6171,
     "nba": "DEN",
     "pos": "SF,PF",
-    "status": "D",
+    "status": "O",
     "draft": 4
    },
    {
@@ -433,7 +433,6 @@
     "id": 5856,
     "nba": "OKC",
     "pos": "PF,C",
-    "status": "Q",
     "draft": 9
    }
   ],
@@ -485,6 +484,7 @@
     "id": 5747,
     "nba": "DEN",
     "pos": "SF,PF",
+    "status": "Q",
     "draft": "FA"
    },
    {
@@ -501,7 +501,6 @@
     "id": 10677,
     "nba": "TOR",
     "pos": "C",
-    "status": "P",
     "draft": "FA"
    },
    {
@@ -684,7 +683,6 @@
     "id": 5601,
     "nba": "LAC",
     "pos": "SG,SF,PF",
-    "status": "Q",
     "draft": 12
    },
    {
@@ -862,7 +860,6 @@
     "id": 5754,
     "nba": "OKC",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -1224,7 +1221,6 @@
     "id": 6038,
     "nba": "POR",
     "pos": "C",
-    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1233,7 +1229,7 @@
     "id": 6169,
     "nba": "CHA",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": 8
    }
   ],
@@ -1286,7 +1282,6 @@
     "id": 6406,
     "nba": "IND",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -1306,15 +1301,6 @@
     "draft": 90
    },
    {
-    "name": "Bones Hyland",
-    "slot": "Util",
-    "id": 6568,
-    "nba": "MIN",
-    "pos": "PG,SG",
-    "status": "O",
-    "draft": "FA"
-   },
-   {
     "name": "Donovan Clingan",
     "slot": "Util",
     "id": 10285,
@@ -1322,6 +1308,14 @@
     "pos": "C",
     "status": "Q",
     "draft": 25
+   },
+   {
+    "name": "Collin Gillespie",
+    "slot": "Util",
+    "id": 6751,
+    "nba": "PHX",
+    "pos": "PG,SG",
+    "draft": 2
    },
    {
     "name": "Julian Champagnie",
@@ -1349,12 +1343,13 @@
     "draft": "FA"
    },
    {
-    "name": "Collin Gillespie",
+    "name": "Bones Hyland",
     "slot": "IL",
-    "id": 6751,
-    "nba": "PHX",
+    "id": 6568,
+    "nba": "MIN",
     "pos": "PG,SG",
-    "draft": 2
+    "status": "O",
+    "draft": "FA"
    }
   ],
   "M. Sucks": [
@@ -1567,15 +1562,15 @@
     "id": 5294,
     "nba": "PHI",
     "pos": "C",
+    "status": "Q",
     "draft": 20
    },
    {
-    "name": "S. Gilgeous-Alexander",
+    "name": "Shai Gilgeous-Alexander",
     "slot": "BN",
     "id": 6022,
     "nba": "OKC",
     "pos": "PG",
-    "status": "Q",
     "draft": 73
    },
    {
@@ -1701,7 +1696,7 @@
     "id": 6253,
     "nba": "CHA",
     "pos": "PF,C",
-    "status": "Q",
+    "status": "P",
     "draft": 18
    },
    {
@@ -1954,6 +1949,7 @@
     "id": 10485,
     "nba": "GSW",
     "pos": "SG,SF",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1987,7 +1983,7 @@
     "id": 4614,
     "nba": "DEN",
     "pos": "SF,PF",
-    "status": "O",
+    "status": "NA",
     "draft": 16
    },
    {
