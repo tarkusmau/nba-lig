@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29 16:55",
+"updated": "2026-12-29 20:01",
 "source": "ESPN",
 "injuries": [
 {
@@ -111,13 +111,22 @@
 "note": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers."
 },
 {
+"name": "Zach Collins",
+"team": "Chicago Bulls",
+"status": "Day-To-Day",
+"date": "2026-12-29T16:21Z",
+"return": "2026-12-29",
+"type": "Illness",
+"note": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta."
+},
+{
 "name": "Nic Claxton",
 "team": "Chicago Bulls",
 "status": "Day-To-Day",
-"date": "2026-12-28T20:13Z",
+"date": "2026-12-29T16:19Z",
 "return": "2026-12-29",
 "type": "Foot",
-"note": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks."
+"note": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta."
 },
 {
 "name": "Jalen Smith",
@@ -195,10 +204,10 @@
 "name": "Derrick Jones Jr.",
 "team": "Denver Nuggets",
 "status": "Day-To-Day",
-"date": "2026-12-29T04:42Z",
+"date": "2026-12-29T15:42Z",
 "return": "2026-12-31",
 "type": "Groin",
-"note": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports."
+"note": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes."
 },
 {
 "name": "Rui Hachimura",
@@ -273,31 +282,40 @@
 "note": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
 },
 {
-"name": "Will Richard",
+"name": "Draymond Green",
 "team": "Golden State Warriors",
-"status": "Out",
-"date": "2026-12-29T03:54Z",
+"status": "Day-To-Day",
+"date": "2026-12-29T15:24Z",
 "return": "2026-12-30",
-"type": "Back",
-"note": "Richard won't return to Monday's game against the Suns due to lower back soreness."
+"type": "Rest",
+"note": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports."
+},
+{
+"name": "Al Horford",
+"team": "Golden State Warriors",
+"status": "Day-To-Day",
+"date": "2026-12-29T15:23Z",
+"return": "2026-12-30",
+"type": "Rest",
+"note": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports."
 },
 {
 "name": "Stephen Curry",
 "team": "Golden State Warriors",
-"status": "Out",
-"date": "2026-12-29T00:40Z",
+"status": "Day-To-Day",
+"date": "2026-12-29T15:23Z",
 "return": "2026-12-30",
 "type": "Knee",
 "note": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day."
 },
 {
-"name": "Draymond Green",
+"name": "Will Richard",
 "team": "Golden State Warriors",
-"status": "Out",
-"date": "2026-12-28T04:58Z",
+"status": "Day-To-Day",
+"date": "2026-12-29T15:08Z",
 "return": "2026-12-30",
-"type": "Rest",
-"note": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports."
+"type": "Back",
+"note": "Richard won't return to Monday's game against the Suns due to lower back soreness."
 },
 {
 "name": "De'Anthony Melton",
@@ -307,15 +325,6 @@
 "return": "2026-12-30",
 "type": "Knee",
 "note": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports."
-},
-{
-"name": "Al Horford",
-"team": "Golden State Warriors",
-"status": "Out",
-"date": "2026-12-28T04:38Z",
-"return": "2026-12-30",
-"type": "Rest",
-"note": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports."
 },
 {
 "name": "Moses Moody",
@@ -457,7 +466,7 @@
 "team": "Memphis Grizzlies",
 "status": "Out",
 "date": "2026-12-28T23:28Z",
-"return": "2027-01-03",
+"return": "2027-01-05",
 "type": "Ankle",
 "note": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
 },
@@ -475,7 +484,7 @@
 "team": "Memphis Grizzlies",
 "status": "Out",
 "date": "2026-12-21T19:11Z",
-"return": "2027-01-02",
+"return": "2027-01-05",
 "type": "Hamstring",
 "note": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans."
 },
@@ -543,6 +552,15 @@
 "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks."
 },
 {
+"name": "Jaylen Clark",
+"team": "Minnesota Timberwolves",
+"status": "Day-To-Day",
+"date": "2026-12-29T15:28Z",
+"return": "2026-12-31",
+"type": "Hamstring",
+"note": "Clark (hamstring) has been ruled out for Monday's game at Denver."
+},
+{
 "name": "Jonathan Kuminga",
 "team": "Minnesota Timberwolves",
 "status": "Out",
@@ -559,15 +577,6 @@
 "return": "2027-01-05",
 "type": "Knee",
 "note": "Beringer (knee) has been ruled out for Monday's game at Denver."
-},
-{
-"name": "Jaylen Clark",
-"team": "Minnesota Timberwolves",
-"status": "Out",
-"date": "2026-12-28T20:11Z",
-"return": "2026-12-31",
-"type": "Hamstring",
-"note": "Clark (hamstring) has been ruled out for Monday's game at Denver."
 },
 {
 "name": "Terrence Shannon Jr.",
@@ -925,7 +934,7 @@
 "team": "Toronto Raptors",
 "status": "Out",
 "date": "2026-12-27T21:19Z",
-"return": "2026-12-30",
+"return": "2027-01-05",
 "type": "Ankle",
 "note": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports."
 },
