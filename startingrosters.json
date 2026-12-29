@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 08:01",
+ "updated": "2026-12-29 10:01",
  "note": "Yahoo tarihleri (ABD saati)",
  "days": {
   "2026-12-29": {
@@ -745,9 +745,10 @@
     },
     {
      "slot": "SG",
-     "name": "Jalen Green",
-     "nba": "NOP",
-     "pos": "SG,SF"
+     "name": "Stephon Castle",
+     "nba": "SAS",
+     "pos": "PG,SG,SF",
+     "game": "@ MEM 8:00 pm"
     },
     {
      "slot": "G",
@@ -786,9 +787,11 @@
     },
     {
      "slot": "C",
-     "name": "Charles Bassey",
-     "nba": "GSW",
-     "pos": "C"
+     "name": "Moussa Diabaté",
+     "nba": "CHA",
+     "pos": "PF,C",
+     "game": "vs ORL 7:00 pm",
+     "status": "O"
     },
     {
      "slot": "Util",
@@ -806,18 +809,15 @@
     },
     {
      "slot": "BN",
-     "name": "Stephon Castle",
-     "nba": "SAS",
-     "pos": "PG,SG,SF",
-     "game": "@ MEM 8:00 pm"
+     "name": "Charles Bassey",
+     "nba": "GSW",
+     "pos": "C"
     },
     {
      "slot": "BN",
-     "name": "Moussa Diabaté",
-     "nba": "CHA",
-     "pos": "PF,C",
-     "game": "vs ORL 7:00 pm",
-     "status": "O"
+     "name": "Jalen Green",
+     "nba": "NOP",
+     "pos": "SG,SF"
     },
     {
      "slot": "BN",
@@ -2466,16 +2466,18 @@
     },
     {
      "slot": "C",
-     "name": "Giannis Antetokounmpo",
-     "nba": "MIA",
-     "pos": "PF,C"
-    },
-    {
-     "slot": "C",
      "name": "Charles Bassey",
      "nba": "GSW",
      "pos": "C",
      "game": "vs HOU 10:00 pm"
+    },
+    {
+     "slot": "C",
+     "name": "Jusuf Nurkić",
+     "nba": "UTA",
+     "pos": "C",
+     "game": "vs NYK 9:00 pm",
+     "status": "Q"
     },
     {
      "slot": "Util",
@@ -2497,18 +2499,16 @@
     },
     {
      "slot": "BN",
+     "name": "Giannis Antetokounmpo",
+     "nba": "MIA",
+     "pos": "PF,C"
+    },
+    {
+     "slot": "BN",
      "name": "Moussa Diabaté",
      "nba": "CHA",
      "pos": "PF,C",
      "status": "O"
-    },
-    {
-     "slot": "BN",
-     "name": "Jusuf Nurkić",
-     "nba": "UTA",
-     "pos": "C",
-     "game": "vs NYK 9:00 pm",
-     "status": "Q"
     },
     {
      "slot": "IL",
@@ -4116,9 +4116,10 @@
     },
     {
      "slot": "SF",
-     "name": "Dean Wade",
-     "nba": "PHI",
-     "pos": "SF,PF"
+     "name": "Stephon Castle",
+     "nba": "SAS",
+     "pos": "PG,SG,SF",
+     "game": "@ CHA 1:00 pm"
     },
     {
      "slot": "PF",
@@ -4144,9 +4145,11 @@
     },
     {
      "slot": "C",
-     "name": "Charles Bassey",
-     "nba": "GSW",
-     "pos": "C"
+     "name": "Moussa Diabaté",
+     "nba": "CHA",
+     "pos": "PF,C",
+     "game": "vs SAS 1:00 pm",
+     "status": "O"
     },
     {
      "slot": "Util",
@@ -4164,25 +4167,22 @@
     },
     {
      "slot": "BN",
-     "name": "Stephon Castle",
-     "nba": "SAS",
-     "pos": "PG,SG,SF",
-     "game": "@ CHA 1:00 pm"
-    },
-    {
-     "slot": "BN",
-     "name": "Moussa Diabaté",
-     "nba": "CHA",
-     "pos": "PF,C",
-     "game": "vs SAS 1:00 pm",
-     "status": "O"
-    },
-    {
-     "slot": "BN",
      "name": "Jusuf Nurkić",
      "nba": "UTA",
      "pos": "C",
      "status": "Q"
+    },
+    {
+     "slot": "BN",
+     "name": "Dean Wade",
+     "nba": "PHI",
+     "pos": "SF,PF"
+    },
+    {
+     "slot": "BN",
+     "name": "Charles Bassey",
+     "nba": "GSW",
+     "pos": "C"
     },
     {
      "slot": "IL",
@@ -5800,16 +5800,17 @@
     },
     {
      "slot": "SF",
+     "name": "Stephon Castle",
+     "nba": "SAS",
+     "pos": "PG,SG,SF",
+     "game": "@ WAS 5:00 pm"
+    },
+    {
+     "slot": "PF",
      "name": "Dean Wade",
      "nba": "PHI",
      "pos": "SF,PF",
      "game": "@ MIL 8:00 pm"
-    },
-    {
-     "slot": "PF",
-     "name": "Tyler Bilodeau",
-     "nba": "BKN",
-     "pos": "PF"
     },
     {
      "slot": "F",
@@ -5821,15 +5822,18 @@
     },
     {
      "slot": "C",
-     "name": "Giannis Antetokounmpo",
-     "nba": "MIA",
-     "pos": "PF,C"
+     "name": "Moussa Diabaté",
+     "nba": "CHA",
+     "pos": "PF,C",
+     "status": "O"
     },
     {
      "slot": "C",
-     "name": "Charles Bassey",
-     "nba": "GSW",
-     "pos": "C"
+     "name": "Jusuf Nurkić",
+     "nba": "UTA",
+     "pos": "C",
+     "game": "vs BOS 9:30 pm",
+     "status": "Q"
     },
     {
      "slot": "Util",
@@ -5846,25 +5850,21 @@
     },
     {
      "slot": "BN",
-     "name": "Stephon Castle",
-     "nba": "SAS",
-     "pos": "PG,SG,SF",
-     "game": "@ WAS 5:00 pm"
+     "name": "Tyler Bilodeau",
+     "nba": "BKN",
+     "pos": "PF"
     },
     {
      "slot": "BN",
-     "name": "Moussa Diabaté",
-     "nba": "CHA",
-     "pos": "PF,C",
-     "status": "O"
+     "name": "Giannis Antetokounmpo",
+     "nba": "MIA",
+     "pos": "PF,C"
     },
     {
      "slot": "BN",
-     "name": "Jusuf Nurkić",
-     "nba": "UTA",
-     "pos": "C",
-     "game": "vs BOS 9:30 pm",
-     "status": "Q"
+     "name": "Charles Bassey",
+     "nba": "GSW",
+     "pos": "C"
     },
     {
      "slot": "IL",
