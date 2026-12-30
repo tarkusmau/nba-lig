@@ -1,16 +1,7 @@
 {
-"updated": "2026-12-30 01:01",
+"updated": "2026-12-30 05:12",
 "source": "ESPN",
 "injuries": [
-{
-"name": "CJ McCollum",
-"team": "Atlanta Hawks",
-"status": "Out",
-"date": "2026-12-29T17:06Z",
-"return": "2026-12-29",
-"type": "Calf",
-"note": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports."
-},
 {
 "name": "Mouhamed Gueye",
 "team": "Atlanta Hawks",
@@ -37,15 +28,6 @@
 "return": "2027-01-07",
 "type": "Ankle",
 "note": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports."
-},
-{
-"name": "Corey Kispert",
-"team": "Atlanta Hawks",
-"status": "Day-To-Day",
-"date": "2026-12-28T22:20Z",
-"return": "2026-12-29",
-"type": "Personal",
-"note": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago."
 },
 {
 "name": "Asa Newell",
@@ -100,42 +82,6 @@
 "return": "2027-01-07",
 "type": "Groin",
 "note": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte."
-},
-{
-"name": "Moussa Diabate",
-"team": "Charlotte Hornets",
-"status": "Out",
-"date": "2026-12-28T22:34Z",
-"return": "2026-12-29",
-"type": "Concussion",
-"note": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando."
-},
-{
-"name": "Naz Reid",
-"team": "Charlotte Hornets",
-"status": "Day-To-Day",
-"date": "2026-12-28T22:15Z",
-"return": "2026-12-29",
-"type": "Knee",
-"note": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando."
-},
-{
-"name": "Zach Collins",
-"team": "Chicago Bulls",
-"status": "Day-To-Day",
-"date": "2026-12-29T16:21Z",
-"return": "2026-12-29",
-"type": "Illness",
-"note": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta."
-},
-{
-"name": "Nic Claxton",
-"team": "Chicago Bulls",
-"status": "Day-To-Day",
-"date": "2026-12-29T16:19Z",
-"return": "2026-12-29",
-"type": "Foot",
-"note": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta."
 },
 {
 "name": "Jalen Smith",
@@ -291,49 +237,40 @@
 "note": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
 },
 {
-"name": "Anthony Davis",
-"team": "Golden State Warriors",
-"status": "Day-To-Day",
-"date": "2026-12-29T18:41Z",
-"return": "2026-12-30",
-"type": "Not Injury Related",
-"note": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, Shams Charania of ESPN reports."
-},
-{
-"name": "Al Horford",
-"team": "Golden State Warriors",
-"status": "Day-To-Day",
-"date": "2026-12-29T15:23Z",
-"return": "2026-12-30",
-"type": "Rest",
-"note": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports."
-},
-{
-"name": "Stephen Curry",
-"team": "Golden State Warriors",
-"status": "Day-To-Day",
-"date": "2026-12-29T15:23Z",
-"return": "2026-12-30",
-"type": "Knee",
-"note": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day."
-},
-{
 "name": "Will Richard",
 "team": "Golden State Warriors",
 "status": "Day-To-Day",
-"date": "2026-12-29T15:08Z",
+"date": "2026-12-30T00:48Z",
 "return": "2026-12-30",
 "type": "Back",
-"note": "Richard won't return to Monday's game against the Suns due to lower back soreness."
+"note": "Richard (back) is listed as questionable for Wednesday's game against the Rockets."
 },
 {
 "name": "De'Anthony Melton",
 "team": "Golden State Warriors",
 "status": "Out",
-"date": "2026-12-28T04:40Z",
-"return": "2026-12-30",
+"date": "2026-12-30T00:37Z",
+"return": "2027-01-02",
 "type": "Knee",
-"note": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports."
+"note": "Melton (knee) has been ruled out for Wednesday's game against the Rockets."
+},
+{
+"name": "Stephen Curry",
+"team": "Golden State Warriors",
+"status": "Out",
+"date": "2026-12-30T00:36Z",
+"return": "2027-01-02",
+"type": "Knee",
+"note": "Curry (knee) has been ruled out for Wednesday's game against Houston."
+},
+{
+"name": "Anthony Davis",
+"team": "Golden State Warriors",
+"status": "Out",
+"date": "2026-12-29T23:25Z",
+"return": "2027-01-02",
+"type": "Not Injury Related",
+"note": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
 },
 {
 "name": "Jimmy Butler III",
@@ -347,29 +284,11 @@
 {
 "name": "Tari Eason",
 "team": "Houston Rockets",
-"status": "Day-To-Day",
-"date": "2026-12-29T20:34Z",
-"return": "2026-12-29",
+"status": "Out",
+"date": "2026-12-30T02:06Z",
+"return": "2026-12-30",
 "type": "Thigh",
 "note": "Eason (thigh) is questionable for Tuesday's game against the Lakers."
-},
-{
-"name": "Jarace Walker",
-"team": "Indiana Pacers",
-"status": "Day-To-Day",
-"date": "2026-12-28T22:38Z",
-"return": "2026-12-29",
-"type": "Illness",
-"note": "Walker (illness) is listed as questionable for Tuesday's game against the Clippers."
-},
-{
-"name": "Pascal Siakam",
-"team": "Indiana Pacers",
-"status": "Day-To-Day",
-"date": "2026-12-28T22:19Z",
-"return": "2026-12-29",
-"type": "Personal",
-"note": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers."
 },
 {
 "name": "Tyrese Haliburton",
@@ -399,31 +318,13 @@
 "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports."
 },
 {
-"name": "Baba Miller",
-"team": "LA Clippers",
-"status": "Day-To-Day",
-"date": "2026-12-29T17:51Z",
-"return": "2026-12-29",
-"type": "Foot",
-"note": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana."
-},
-{
-"name": "Isaiah Jackson",
-"team": "LA Clippers",
-"status": "Out",
-"date": "2026-12-29T17:47Z",
-"return": "2026-12-29",
-"type": "Illness",
-"note": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report."
-},
-{
 "name": "Darius Garland",
 "team": "LA Clippers",
-"status": "Day-To-Day",
-"date": "2026-12-29T17:43Z",
-"return": "2026-12-29",
+"status": "Out",
+"date": "2026-12-29T22:50Z",
+"return": "2026-12-31",
 "type": "Ankle",
-"note": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report."
+"note": "Garland (ankle) has been ruled out for Tuesday's game at Indiana."
 },
 {
 "name": "Bradley Beal",
@@ -462,6 +363,15 @@
 "note": "Carr (hip) is out for Tuesday's game against the Rockets."
 },
 {
+"name": "Kris Murray",
+"team": "Memphis Grizzlies",
+"status": "Out",
+"date": "2026-12-30T00:14Z",
+"return": "2027-01-03",
+"type": "Back",
+"note": "Murray (back) has been ruled out for Tuesday's game against the Spurs."
+},
+{
 "name": "Quinten Post",
 "team": "Memphis Grizzlies",
 "status": "Out",
@@ -469,15 +379,6 @@
 "return": "2027-01-05",
 "type": "Ankle",
 "note": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
-},
-{
-"name": "Kris Murray",
-"team": "Memphis Grizzlies",
-"status": "Day-To-Day",
-"date": "2026-12-28T23:21Z",
-"return": "2026-12-29",
-"type": "Back",
-"note": "Murray (back) is questionable for Tuesday's game versus the Spurs."
 },
 {
 "name": "Karim Lopez",
@@ -624,6 +525,24 @@
 "note": "Bey (illness) is questionable for Wednesday's game against the Pistons."
 },
 {
+"name": "Landry Shamet",
+"team": "New York Knicks",
+"status": "Day-To-Day",
+"date": "2026-12-29T22:38Z",
+"return": "2026-12-30",
+"type": "Calf",
+"note": "Shamet (calf) is listed as probable for Wednesday's game against the Jazz."
+},
+{
+"name": "Miles McBride",
+"team": "New York Knicks",
+"status": "Out",
+"date": "2026-12-29T22:34Z",
+"return": "2027-01-06",
+"type": "Groin",
+"note": "McBride (groin) is out for Wednesday's game against the Jazz."
+},
+{
 "name": "Tyler Nickel",
 "team": "New York Knicks",
 "status": "Day-To-Day",
@@ -640,15 +559,6 @@
 "return": "2027-01-02",
 "type": "Calf",
 "note": "Diawara (calf) has been ruled out for Sunday's game against the Nets."
-},
-{
-"name": "Miles McBride",
-"team": "New York Knicks",
-"status": "Out",
-"date": "2026-12-26T21:36Z",
-"return": "2026-12-30",
-"type": "Groin",
-"note": "McBride (groin) has been ruled out for Sunday's game against Brooklyn."
 },
 {
 "name": "Jaylin Williams",
@@ -822,15 +732,6 @@
 "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
 },
 {
-"name": "Donovan Clingan",
-"team": "Portland Trail Blazers",
-"status": "Day-To-Day",
-"date": "2026-12-29T01:29Z",
-"return": "2026-12-29",
-"type": "Ankle",
-"note": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets."
-},
-{
 "name": "Vit Krejci",
 "team": "Portland Trail Blazers",
 "status": "Out",
@@ -876,24 +777,6 @@
 "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
 },
 {
-"name": "Jordan McLaughlin",
-"team": "San Antonio Spurs",
-"status": "Day-To-Day",
-"date": "2026-12-28T23:05Z",
-"return": "2026-12-29",
-"type": "Illness",
-"note": "McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies."
-},
-{
-"name": "Victor Wembanyama",
-"team": "San Antonio Spurs",
-"status": "Day-To-Day",
-"date": "2026-12-28T23:03Z",
-"return": "2026-12-29",
-"type": "Ankle",
-"note": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies."
-},
-{
 "name": "Maliq Brown",
 "team": "San Antonio Spurs",
 "status": "Day-To-Day",
@@ -933,10 +816,10 @@
 "name": "Nate Bittle",
 "team": "Toronto Raptors",
 "status": "Day-To-Day",
-"date": "2026-12-29T21:59Z",
+"date": "2026-12-29T22:06Z",
 "return": "2026-12-30",
 "type": "Lower Leg",
-"note": "Bittle (shin) is available for Monday's game against the Pelicans."
+"note": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards."
 },
 {
 "name": "Immanuel Quickley",
@@ -977,20 +860,11 @@
 {
 "name": "Jusuf Nurkic",
 "team": "Utah Jazz",
-"status": "Day-To-Day",
-"date": "2026-12-28T15:24Z",
-"return": "2026-12-30",
+"status": "Out",
+"date": "2026-12-30T00:05Z",
+"return": "2027-01-01",
 "type": "Foot",
-"note": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
-},
-{
-"name": "Josh Okogie",
-"team": "Utah Jazz",
-"status": "Day-To-Day",
-"date": "2026-12-28T00:34Z",
-"return": "2026-12-30",
-"type": "Back",
-"note": "Okogie will not return to Sunday's game against the Kings due to a back injury."
+"note": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
 },
 {
 "name": "Josh Green",
@@ -1009,6 +883,24 @@
 "return": "2027-01-04",
 "type": "Groin",
 "note": "Peterson (adductor) will be re-evaluated in one week."
+},
+{
+"name": "Kyshawn George",
+"team": "Washington Wizards",
+"status": "Day-To-Day",
+"date": "2026-12-29T22:08Z",
+"return": "2026-12-30",
+"type": "Groin",
+"note": "George (groin) is questionable for Wednesday's game against Toronto."
+},
+{
+"name": "Will Riley",
+"team": "Washington Wizards",
+"status": "Day-To-Day",
+"date": "2026-12-29T22:06Z",
+"return": "2026-12-30",
+"type": "Head",
+"note": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto."
 },
 {
 "name": "Kristaps Porzingis",
@@ -1036,24 +928,6 @@
 "return": "2026-12-30",
 "type": "Not Injury Related",
 "note": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
-},
-{
-"name": "Kyshawn George",
-"team": "Washington Wizards",
-"status": "Day-To-Day",
-"date": "2026-12-28T15:18Z",
-"return": "2026-12-30",
-"type": "Groin",
-"note": "George (groin) has been ruled out for Sunday's game at Cleveland."
-},
-{
-"name": "Will Riley",
-"team": "Washington Wizards",
-"status": "Day-To-Day",
-"date": "2026-12-28T01:02Z",
-"return": "2026-12-30",
-"type": "Head",
-"note": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports."
 },
 {
 "name": "Tristan Vukcevic",
