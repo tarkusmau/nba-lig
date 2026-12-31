@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 20:01",
+ "updated": "2027-01-01 01:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -162,6 +162,7 @@
     "id": 6712,
     "nba": "LAL",
     "pos": "C",
+    "status": "Q",
     "draft": 29
    },
    {
@@ -194,7 +195,7 @@
     "id": 4244,
     "nba": "HOU",
     "pos": "SG,SF,PF",
-    "status": "Q",
+    "status": "P",
     "draft": 48
    },
    {
@@ -282,20 +283,28 @@
     "draft": "FA"
    },
    {
-    "name": "Ziaire Williams",
-    "slot": "Util",
-    "id": 6552,
-    "nba": "LAL",
-    "pos": "SG,SF",
-    "draft": "FA"
-   },
-   {
     "name": "Luka Dončić",
     "slot": "Util",
     "id": 6014,
     "nba": "LAL",
     "pos": "PG,SG",
     "draft": 73
+   },
+   {
+    "name": "James Harden",
+    "slot": "Util",
+    "id": 4563,
+    "nba": "CLE",
+    "pos": "PG,SG",
+    "draft": 37
+   },
+   {
+    "name": "Ziaire Williams",
+    "slot": "BN",
+    "id": 6552,
+    "nba": "LAL",
+    "pos": "SG,SF",
+    "draft": "FA"
    },
    {
     "name": "Jamal Shead",
@@ -313,14 +322,6 @@
     "pos": "C",
     "status": "Q",
     "draft": "FA"
-   },
-   {
-    "name": "James Harden",
-    "slot": "BN",
-    "id": 4563,
-    "nba": "CLE",
-    "pos": "PG,SG",
-    "draft": 37
    }
   ],
   "BÇ": [
@@ -456,13 +457,12 @@
     "draft": "FA"
    },
    {
-    "name": "LeBron James",
+    "name": "Jaden McDaniels",
     "slot": "SF",
-    "id": 3704,
-    "nba": "PHI",
-    "pos": "SF,PF",
-    "status": "Q",
-    "draft": 27
+    "id": 6420,
+    "nba": "MIN",
+    "pos": "SF",
+    "draft": 8
    },
    {
     "name": "Toumani Camara",
@@ -498,12 +498,13 @@
     "draft": "FA"
    },
    {
-    "name": "Tyrese Maxey",
+    "name": "LeBron James",
     "slot": "Util",
-    "id": 6413,
+    "id": 3704,
     "nba": "PHI",
-    "pos": "PG",
-    "draft": 56
+    "pos": "SF,PF",
+    "status": "P",
+    "draft": 27
    },
    {
     "name": "Kevin Porter Jr.",
@@ -512,6 +513,14 @@
     "nba": "ORL",
     "pos": "PG,SG",
     "draft": 5
+   },
+   {
+    "name": "Tyrese Maxey",
+    "slot": "BN",
+    "id": 6413,
+    "nba": "PHI",
+    "pos": "PG",
+    "draft": 56
    },
    {
     "name": "Zach Edey",
@@ -528,14 +537,6 @@
     "nba": "MEM",
     "pos": "SG,SF",
     "draft": "FA"
-   },
-   {
-    "name": "Jaden McDaniels",
-    "slot": "BN",
-    "id": 6420,
-    "nba": "MIN",
-    "pos": "SF",
-    "draft": 8
    },
    {
     "name": "De'Anthony Melton",
@@ -636,6 +637,7 @@
     "id": 6044,
     "nba": "NYK",
     "pos": "PG",
+    "status": "Q",
     "draft": 41
    },
    {
@@ -653,7 +655,7 @@
     "id": 10115,
     "nba": "GSW",
     "pos": "PG,SG",
-    "status": "Q",
+    "status": "O",
     "draft": 4
    },
    {
@@ -717,13 +719,12 @@
     "draft": 1
    },
    {
-    "name": "De'Andre Hunter",
+    "name": "Amen Thompson",
     "slot": "SF",
-    "id": 6166,
-    "nba": "SAC",
-    "pos": "SF,PF",
-    "status": "Q",
-    "draft": "FA"
+    "id": 10108,
+    "nba": "HOU",
+    "pos": "PG,SG,SF",
+    "draft": 39
    },
    {
     "name": "Derik Queen",
@@ -774,12 +775,13 @@
     "draft": "FA"
    },
    {
-    "name": "Amen Thompson",
+    "name": "De'Andre Hunter",
     "slot": "BN",
-    "id": 10108,
-    "nba": "HOU",
-    "pos": "PG,SG,SF",
-    "draft": 39
+    "id": 6166,
+    "nba": "SAC",
+    "pos": "SF,PF",
+    "status": "O",
+    "draft": "FA"
    },
    {
     "name": "Fred VanVleet",
@@ -787,7 +789,7 @@
     "id": 5727,
     "nba": "HOU",
     "pos": "PG",
-    "status": "Q",
+    "status": "P",
     "draft": 6
    },
    {
@@ -865,6 +867,7 @@
     "id": 6163,
     "nba": "NOP",
     "pos": "PF,C",
+    "status": "O",
     "draft": 17
    },
    {
@@ -932,6 +935,7 @@
     "id": 5640,
     "nba": "TOR",
     "pos": "C",
+    "status": "Q",
     "draft": 3
    },
    {
@@ -1009,7 +1013,7 @@
     "id": 10623,
     "nba": "LAC",
     "pos": "PF",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -1200,6 +1204,7 @@
     "id": 10294,
     "nba": "WAS",
     "pos": "C",
+    "status": "Q",
     "draft": 19
    },
    {
@@ -1409,7 +1414,6 @@
     "id": 10585,
     "nba": "LAC",
     "pos": "SG",
-    "status": "Q",
     "draft": 1
    },
    {
@@ -1565,7 +1569,7 @@
     "id": 5294,
     "nba": "PHI",
     "pos": "C",
-    "status": "Q",
+    "status": "P",
     "draft": 20
    },
    {
@@ -1774,7 +1778,6 @@
     "id": 6167,
     "nba": "LAC",
     "pos": "PG",
-    "status": "O",
     "draft": 23
    },
    {
@@ -1847,12 +1850,12 @@
     "draft": 26
    },
    {
-    "name": "Bilal Coulibaly",
+    "name": "Bennedict Mathurin",
     "slot": "SG",
-    "id": 10099,
-    "nba": "WAS",
+    "id": 6696,
+    "nba": "NOP",
     "pos": "SG,SF",
-    "draft": "FA"
+    "draft": 1
    },
    {
     "name": "Matisse Thybulle",
@@ -1863,12 +1866,13 @@
     "draft": "FA"
    },
    {
-    "name": "OG Anunoby",
+    "name": "Will Riley",
     "slot": "SF",
-    "id": 5836,
-    "nba": "NYK",
+    "id": 10449,
+    "nba": "WAS",
     "pos": "SF,PF",
-    "draft": 20
+    "status": "Q",
+    "draft": "FA"
    },
    {
     "name": "Cooper Flagg",
@@ -1878,14 +1882,6 @@
     "pos": "SG,SF,PF",
     "status": "D",
     "draft": 55
-   },
-   {
-    "name": "Will Richard",
-    "slot": "F",
-    "id": 10485,
-    "nba": "GSW",
-    "pos": "SG,SF",
-    "draft": "FA"
    },
    {
     "name": "Brook Lopez",
@@ -1947,22 +1943,22 @@
     "draft": 16
    },
    {
-    "name": "Will Riley",
-    "slot": "IL",
-    "id": 10449,
-    "nba": "WAS",
-    "pos": "SF,PF",
-    "status": "Q",
-    "draft": "FA"
-   },
-   {
     "name": "Anthony Davis",
-    "slot": "IL",
+    "slot": "BN",
     "id": 5007,
     "nba": "GSW",
     "pos": "PF,C",
     "status": "Q",
     "draft": 30
+   },
+   {
+    "name": "OG Anunoby",
+    "slot": "IL",
+    "id": 5836,
+    "nba": "NYK",
+    "pos": "SF,PF",
+    "status": "O",
+    "draft": 20
    },
    {
     "name": "Kyrie Irving",
@@ -1997,6 +1993,7 @@
     "id": 6037,
     "nba": "NYK",
     "pos": "SG,SF",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -2013,7 +2010,6 @@
     "id": 6694,
     "nba": "SAC",
     "pos": "SF,PF",
-    "status": "O",
     "draft": 4
    },
    {
