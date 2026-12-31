@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 01:01",
+ "updated": "2026-12-31 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -279,7 +279,7 @@
     "id": 6170,
     "nba": "UTA",
     "pos": "C",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    },
    {
@@ -397,12 +397,12 @@
     "draft": 1
    },
    {
-    "name": "Santi Aldama",
+    "name": "Jaylen Brown",
     "slot": "Util",
-    "id": 6572,
-    "nba": "DAL",
-    "pos": "PF",
-    "draft": "FA"
+    "id": 5602,
+    "nba": "PHI",
+    "pos": "SG,SF,PF",
+    "draft": 31
    },
    {
     "name": "Cedric Coward",
@@ -427,14 +427,6 @@
     "nba": "CLE",
     "pos": "PG,SG",
     "draft": 49
-   },
-   {
-    "name": "Jaylen Brown",
-    "slot": "IL",
-    "id": 5602,
-    "nba": "PHI",
-    "pos": "SG,SF,PF",
-    "draft": 31
    }
   ],
   "EAH Seniors": [
@@ -503,7 +495,6 @@
     "id": 10677,
     "nba": "TOR",
     "pos": "C",
-    "status": "Q",
     "draft": "FA"
    },
    {
@@ -795,6 +786,7 @@
     "id": 6166,
     "nba": "SAC",
     "pos": "SF,PF",
+    "status": "Q",
     "draft": "FA"
    },
    {
@@ -914,6 +906,7 @@
     "id": 10454,
     "nba": "PHI",
     "pos": "PG,SG",
+    "status": "Q",
     "draft": 13
    },
    {
@@ -1023,6 +1016,7 @@
     "id": 10623,
     "nba": "LAC",
     "pos": "PF",
+    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1157,7 +1151,6 @@
     "id": 6558,
     "nba": "HOU",
     "pos": "PF,C",
-    "status": "Q",
     "draft": 45
    },
    {
@@ -1291,7 +1284,6 @@
     "id": 6219,
     "nba": "CHI",
     "pos": "C",
-    "status": "P",
     "draft": 4
    },
    {
@@ -1432,6 +1424,7 @@
     "id": 10585,
     "nba": "LAC",
     "pos": "SG",
+    "status": "Q",
     "draft": 1
    },
    {
@@ -1531,7 +1524,6 @@
     "id": 6703,
     "nba": "DET",
     "pos": "C",
-    "status": "O",
     "draft": 29
    },
    {
@@ -1748,7 +1740,7 @@
     "id": 6025,
     "nba": "NOP",
     "pos": "SG,SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 25
    },
    {
@@ -1875,7 +1867,7 @@
     "id": 6707,
     "nba": "HOU",
     "pos": "SG,SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 2
    },
    {
@@ -1901,7 +1893,6 @@
     "id": 10485,
     "nba": "GSW",
     "pos": "SG,SF",
-    "status": "Q",
     "draft": "FA"
    },
    {
@@ -1921,17 +1912,8 @@
     "draft": 21
    },
    {
-    "name": "Immanuel Quickley",
-    "slot": "Util",
-    "id": 6417,
-    "nba": "TOR",
-    "pos": "PG,SG",
-    "status": "Q",
-    "draft": 8
-   },
-   {
     "name": "Julian Strawther",
-    "slot": "BN",
+    "slot": "Util",
     "id": 10112,
     "nba": "DEN",
     "pos": "SG,SF",
@@ -1939,7 +1921,7 @@
    },
    {
     "name": "Grayson Allen",
-    "slot": "BN",
+    "slot": "Util",
     "id": 6032,
     "nba": "CHA",
     "pos": "SG,SF",
@@ -1952,6 +1934,15 @@
     "nba": "LAL",
     "pos": "SG,SF",
     "draft": "FA"
+   },
+   {
+    "name": "Immanuel Quickley",
+    "slot": "BN",
+    "id": 6417,
+    "nba": "TOR",
+    "pos": "PG,SG",
+    "status": "O",
+    "draft": 8
    },
    {
     "name": "DeMar DeRozan",
