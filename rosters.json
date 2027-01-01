@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 01:01",
+ "updated": "2027-01-01 08:01",
  "team_info": {
   "Pickle Men": {
    "id": 1,
@@ -157,13 +157,12 @@
     "draft": "FA"
    },
    {
-    "name": "Walker Kessler",
+    "name": "Kevin Durant",
     "slot": "Util",
-    "id": 6712,
-    "nba": "LAL",
-    "pos": "C",
-    "status": "Q",
-    "draft": 29
+    "id": 4244,
+    "nba": "HOU",
+    "pos": "SG,SF,PF",
+    "draft": 48
    },
    {
     "name": "Caleb Martin",
@@ -171,6 +170,7 @@
     "id": 6275,
     "nba": "DAL",
     "pos": "SF,PF",
+    "status": "D",
     "draft": "FA"
    },
    {
@@ -190,13 +190,13 @@
     "draft": 1
    },
    {
-    "name": "Kevin Durant",
+    "name": "Walker Kessler",
     "slot": "IL",
-    "id": 4244,
-    "nba": "HOU",
-    "pos": "SG,SF,PF",
-    "status": "P",
-    "draft": 48
+    "id": 6712,
+    "nba": "LAL",
+    "pos": "C",
+    "status": "O",
+    "draft": 29
    },
    {
     "name": "Rui Hachimura",
@@ -232,6 +232,7 @@
     "id": 5660,
     "nba": "PHX",
     "pos": "PG,SG",
+    "status": "O",
     "draft": 20
    },
    {
@@ -320,7 +321,7 @@
     "id": 6170,
     "nba": "UTA",
     "pos": "C",
-    "status": "Q",
+    "status": "O",
     "draft": "FA"
    }
   ],
@@ -503,7 +504,6 @@
     "id": 3704,
     "nba": "PHI",
     "pos": "SF,PF",
-    "status": "P",
     "draft": 27
    },
    {
@@ -584,12 +584,12 @@
     "draft": 12
    },
    {
-    "name": "RJ Barrett",
+    "name": "Jalen Brunson",
     "slot": "G",
-    "id": 6165,
-    "nba": "TOR",
-    "pos": "SG,SF,PF",
-    "draft": 6
+    "id": 6044,
+    "nba": "NYK",
+    "pos": "PG",
+    "draft": 41
    },
    {
     "name": "Carter Bryant",
@@ -632,13 +632,12 @@
     "draft": 34
    },
    {
-    "name": "Jalen Brunson",
+    "name": "Luke Kennard",
     "slot": "Util",
-    "id": 6044,
-    "nba": "NYK",
-    "pos": "PG",
-    "status": "Q",
-    "draft": 41
+    "id": 5825,
+    "nba": "PHX",
+    "pos": "SG,SF",
+    "draft": "FA"
    },
    {
     "name": "Saddiq Bey",
@@ -646,17 +645,15 @@
     "id": 6411,
     "nba": "NOP",
     "pos": "SF,PF",
-    "status": "Q",
     "draft": 3
    },
    {
-    "name": "Brandin Podziemski",
+    "name": "RJ Barrett",
     "slot": "BN",
-    "id": 10115,
-    "nba": "GSW",
-    "pos": "PG,SG",
-    "status": "O",
-    "draft": 4
+    "id": 6165,
+    "nba": "TOR",
+    "pos": "SG,SF,PF",
+    "draft": 6
    },
    {
     "name": "Brice Sensabaugh",
@@ -672,6 +669,15 @@
     "id": 6581,
     "nba": "BOS",
     "pos": "C",
+    "draft": 4
+   },
+   {
+    "name": "Brandin Podziemski",
+    "slot": "IL",
+    "id": 10115,
+    "nba": "GSW",
+    "pos": "PG,SG",
+    "status": "O",
     "draft": 4
    },
    {
@@ -789,7 +795,6 @@
     "id": 5727,
     "nba": "HOU",
     "pos": "PG",
-    "status": "P",
     "draft": 6
    },
    {
@@ -859,6 +864,7 @@
     "id": 10462,
     "nba": "UTA",
     "pos": "SF,PF",
+    "status": "O",
     "draft": 1
    },
    {
@@ -1398,6 +1404,7 @@
     "id": 6226,
     "nba": "DAL",
     "pos": "C",
+    "status": "D",
     "draft": 3
    },
    {
@@ -1569,7 +1576,6 @@
     "id": 5294,
     "nba": "PHI",
     "pos": "C",
-    "status": "P",
     "draft": 20
    },
    {
@@ -1737,7 +1743,7 @@
     "id": 6025,
     "nba": "NOP",
     "pos": "SG,SF,PF",
-    "status": "Q",
+    "status": "O",
     "draft": 25
    },
    {
@@ -1988,13 +1994,12 @@
     "draft": 1
    },
    {
-    "name": "Landry Shamet",
+    "name": "Derrick White",
     "slot": "G",
-    "id": 6037,
-    "nba": "NYK",
-    "pos": "SG,SF",
-    "status": "O",
-    "draft": "FA"
+    "id": 5842,
+    "nba": "BOS",
+    "pos": "PG,SG",
+    "draft": 33
    },
    {
     "name": "Cameron Johnson",
@@ -2037,14 +2042,6 @@
     "draft": "FA"
    },
    {
-    "name": "Yaxel Lendeborg",
-    "slot": "Util",
-    "id": 10571,
-    "nba": "GSW",
-    "pos": "SF,PF",
-    "draft": 5
-   },
-   {
     "name": "Maxime Raynaud",
     "slot": "Util",
     "id": 10496,
@@ -2053,12 +2050,20 @@
     "draft": 2
    },
    {
-    "name": "Derrick White",
+    "name": "Jake LaRavia",
+    "slot": "Util",
+    "id": 6709,
+    "nba": "LAL",
+    "pos": "SF,PF",
+    "draft": 1
+   },
+   {
+    "name": "Yaxel Lendeborg",
     "slot": "BN",
-    "id": 5842,
-    "nba": "BOS",
-    "pos": "PG,SG",
-    "draft": 33
+    "id": 10571,
+    "nba": "GSW",
+    "pos": "SF,PF",
+    "draft": 5
    },
    {
     "name": "Jayson Tatum",
@@ -2066,6 +2071,7 @@
     "id": 5765,
     "nba": "BOS",
     "pos": "SF,PF",
+    "status": "Q",
     "draft": 61
    },
    {
