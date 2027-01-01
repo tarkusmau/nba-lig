@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01 08:01",
+"updated": "2027-01-01 10:01",
 "source": "ESPN",
 "injuries": [
 {
@@ -228,6 +228,15 @@
 "note": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
 },
 {
+"name": "Derrick Jones Jr.",
+"team": "Denver Nuggets",
+"status": "Day-To-Day",
+"date": "2027-01-01T05:22Z",
+"return": "2027-01-02",
+"type": "Groin",
+"note": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com."
+},
+{
 "name": "Rui Hachimura",
 "team": "Denver Nuggets",
 "status": "Out",
@@ -235,15 +244,6 @@
 "return": "2027-01-02",
 "type": "Illness",
 "note": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com."
-},
-{
-"name": "Derrick Jones Jr.",
-"team": "Denver Nuggets",
-"status": "Out",
-"date": "2026-12-30T19:45Z",
-"return": "2027-01-02",
-"type": "Groin",
-"note": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com."
 },
 {
 "name": "Trevon Brazile",
@@ -509,8 +509,8 @@
 {
 "name": "Tim Hardaway Jr.",
 "team": "Miami Heat",
-"status": "Out",
-"date": "2026-12-31T23:37Z",
+"status": "Day-To-Day",
+"date": "2027-01-01T05:24Z",
 "return": "2027-01-02",
 "type": "Illness",
 "note": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder."
@@ -606,58 +606,58 @@
 "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
 },
 {
-"name": "Herbert Jones",
-"team": "New Orleans Pelicans",
-"status": "Out",
-"date": "2027-01-01T00:23Z",
-"return": "2027-01-02",
-"type": "Ankle",
-"note": "Jones (ankle) has been ruled out for Thursday's game against the Lakers."
-},
-{
-"name": "Michael Porter Jr.",
-"team": "New Orleans Pelicans",
-"status": "Out",
-"date": "2027-01-01T00:19Z",
-"return": "2027-01-02",
-"type": "Illness",
-"note": "Porter (illness) has been ruled out for Thursday's game against the Lakers."
-},
-{
 "name": "Zion Williamson",
 "team": "New Orleans Pelicans",
-"status": "Out",
-"date": "2026-12-31T19:09Z",
+"status": "Day-To-Day",
+"date": "2027-01-01T05:24Z",
 "return": "2027-01-02",
 "type": "Back",
 "note": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
 },
 {
-"name": "Jordan Clarkson",
-"team": "New York Knicks",
-"status": "Out",
-"date": "2027-01-01T03:52Z",
+"name": "Michael Porter Jr.",
+"team": "New Orleans Pelicans",
+"status": "Day-To-Day",
+"date": "2027-01-01T05:24Z",
 "return": "2027-01-02",
-"type": "Foot",
-"note": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes."
+"type": "Illness",
+"note": "Porter (illness) has been ruled out for Thursday's game against the Lakers."
+},
+{
+"name": "Herbert Jones",
+"team": "New Orleans Pelicans",
+"status": "Day-To-Day",
+"date": "2027-01-01T05:24Z",
+"return": "2027-01-02",
+"type": "Ankle",
+"note": "Jones (ankle) has been ruled out for Thursday's game against the Lakers."
+},
+{
+"name": "OG Anunoby",
+"team": "New York Knicks",
+"status": "Day-To-Day",
+"date": "2027-01-01T05:25Z",
+"return": "2027-01-02",
+"type": "Toe",
+"note": "Anunoby (left toe sprain) is out for Thursday's game against the Suns."
 },
 {
 "name": "Landry Shamet",
 "team": "New York Knicks",
-"status": "Out",
-"date": "2026-12-31T20:07Z",
+"status": "Day-To-Day",
+"date": "2027-01-01T05:24Z",
 "return": "2027-01-02",
 "type": "Calf",
 "note": "Shamet (calf) has been ruled out for Thursday's game at Phoenix."
 },
 {
-"name": "OG Anunoby",
+"name": "Jordan Clarkson",
 "team": "New York Knicks",
-"status": "Out",
-"date": "2026-12-31T20:04Z",
+"status": "Day-To-Day",
+"date": "2027-01-01T05:24Z",
 "return": "2027-01-02",
-"type": "Toe",
-"note": "Anunoby (left toe sprain) is out for Thursday's game against the Suns."
+"type": "Foot",
+"note": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes."
 },
 {
 "name": "Miles McBride",
@@ -815,8 +815,8 @@
 {
 "name": "Dejounte Murray",
 "team": "Phoenix Suns",
-"status": "Out",
-"date": "2027-01-01T01:13Z",
+"status": "Day-To-Day",
+"date": "2027-01-01T05:25Z",
 "return": "2027-01-02",
 "type": "Illness",
 "note": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports."
@@ -878,8 +878,8 @@
 {
 "name": "De'Andre Hunter",
 "team": "Sacramento Kings",
-"status": "Out",
-"date": "2026-12-31T18:19Z",
+"status": "Day-To-Day",
+"date": "2027-01-01T05:23Z",
 "return": "2027-01-02",
 "type": "Hip",
 "note": "Hunter (right hip soreness) is out for Thursday's game against the Nets."
