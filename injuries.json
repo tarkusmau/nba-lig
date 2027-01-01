@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01 20:01",
+"updated": "2027-01-01 23:27",
 "source": "ESPN",
 "injuries": [
 {
@@ -57,31 +57,31 @@
 "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
 },
 {
-"name": "Mitchell Robinson",
-"team": "Boston Celtics",
-"status": "Day-To-Day",
-"date": "2027-01-01T00:18Z",
-"return": "2027-01-01",
-"type": "Rest",
-"note": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
-},
-{
 "name": "Devin Carter",
 "team": "Boston Celtics",
-"status": "Day-To-Day",
-"date": "2027-01-01T00:16Z",
-"return": "2027-01-01",
+"status": "Out",
+"date": "2027-01-01T19:15Z",
+"return": "2027-01-02",
 "type": "Wrist",
-"note": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+"note": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports."
+},
+{
+"name": "Mitchell Robinson",
+"team": "Boston Celtics",
+"status": "Out",
+"date": "2027-01-01T19:13Z",
+"return": "2027-01-02",
+"type": "Rest",
+"note": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
 },
 {
 "name": "Jayson Tatum",
 "team": "Boston Celtics",
-"status": "Day-To-Day",
-"date": "2027-01-01T00:13Z",
-"return": "2027-01-01",
+"status": "Out",
+"date": "2027-01-01T19:11Z",
+"return": "2027-01-02",
 "type": "Rest",
-"note": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports."
+"note": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
 },
 {
 "name": "Nolan Traore",
@@ -144,7 +144,7 @@
 "date": "2027-01-01T15:43Z",
 "return": "2027-01-02",
 "type": "Personal",
-"note": null
+"note": ""
 },
 {
 "name": "Jaylon Tyson",
@@ -354,6 +354,15 @@
 "note": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
 },
 {
+"name": "Marcus Smart",
+"team": "Houston Rockets",
+"status": "Day-To-Day",
+"date": "2027-01-01T17:40Z",
+"return": "2027-01-01",
+"type": "Illness",
+"note": "Smart is questionable for Friday's game against the Mavericks due to an illness."
+},
+{
 "name": "Tari Eason",
 "team": "Houston Rockets",
 "status": "Day-To-Day",
@@ -401,11 +410,20 @@
 {
 "name": "Baba Miller",
 "team": "LA Clippers",
-"status": "Day-To-Day",
-"date": "2026-12-31T22:32Z",
-"return": "2027-01-01",
+"status": "Out",
+"date": "2027-01-01T18:08Z",
+"return": "2027-01-03",
 "type": "Foot",
-"note": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
+"note": "Miller (foot) is out for Friday's game against Toronto."
+},
+{
+"name": "Darius Garland",
+"team": "LA Clippers",
+"status": "Out",
+"date": "2027-01-01T18:07Z",
+"return": "2027-01-03",
+"type": "Ankle",
+"note": "Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports."
 },
 {
 "name": "Bradley Beal",
@@ -502,7 +520,7 @@
 "team": "Memphis Grizzlies",
 "status": "Out",
 "date": "2026-11-07T17:24Z",
-"return": "2027-01-18",
+"return": "2027-01-02",
 "type": "Knee",
 "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
 },
@@ -519,19 +537,19 @@
 "name": "Ryan Rollins",
 "team": "Milwaukee Bucks",
 "status": "Day-To-Day",
-"date": "2026-12-31T22:31Z",
+"date": "2027-01-01T19:08Z",
 "return": "2027-01-01",
 "type": "Back",
-"note": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
+"note": "Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers."
 },
 {
 "name": "Kyle Kuzma",
 "team": "Milwaukee Bucks",
 "status": "Out",
-"date": "2026-12-30T21:51Z",
-"return": "2027-01-01",
+"date": "2027-01-01T19:05Z",
+"return": "2027-01-03",
 "type": "Abdomen",
-"note": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks."
+"note": "Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers."
 },
 {
 "name": "Jaime Jaquez Jr.",
@@ -912,6 +930,33 @@
 "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
 },
 {
+"name": "Julian Champagnie",
+"team": "San Antonio Spurs",
+"status": "Out",
+"date": "2027-01-01T17:32Z",
+"return": "2027-01-03",
+"type": "Rest",
+"note": "Champagnie is out for Friday's game against the Wizards due to rest."
+},
+{
+"name": "Keldon Johnson",
+"team": "San Antonio Spurs",
+"status": "Out",
+"date": "2027-01-01T17:25Z",
+"return": "2027-01-06",
+"type": "Hamstring",
+"note": "Johnson (hamstring) is out for Friday's game against the Wizards."
+},
+{
+"name": "Stephon Castle",
+"team": "San Antonio Spurs",
+"status": "Out",
+"date": "2027-01-01T17:23Z",
+"return": "2027-01-03",
+"type": "Rest",
+"note": "Castle is out for Friday's game against the Wizards due to rest."
+},
+{
 "name": "Jayden Quaintance",
 "team": "San Antonio Spurs",
 "status": "Out",
@@ -919,15 +964,6 @@
 "return": "2027-01-07",
 "type": "Knee",
 "note": "Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets."
-},
-{
-"name": "Keldon Johnson",
-"team": "San Antonio Spurs",
-"status": "Out",
-"date": "2026-12-30T23:23Z",
-"return": "2027-01-06",
-"type": "Hamstring",
-"note": "Johnson (hamstring) won't play Thursday against the Hornets."
 },
 {
 "name": "Maliq Brown",
