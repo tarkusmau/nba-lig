@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02 08:01",
+"updated": "2027-01-02 10:01",
 "source": "ESPN",
 "injuries": [
 {
@@ -57,31 +57,40 @@
 "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
 },
 {
-"name": "Devin Carter",
+"name": "Paul George",
 "team": "Boston Celtics",
-"status": "Out",
-"date": "2027-01-01T19:15Z",
+"status": "Day-To-Day",
+"date": "2027-01-02T06:01Z",
 "return": "2027-01-02",
-"type": "Wrist",
-"note": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports."
+"type": "Arm",
+"note": "George stated his arm feels \"fine\" after exiting Friday's 121-107 win over Utah, Bobby Krivitsky of Forbes.com reports."
+},
+{
+"name": "Jayson Tatum",
+"team": "Boston Celtics",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:25Z",
+"return": "2027-01-02",
+"type": "Rest",
+"note": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
 },
 {
 "name": "Mitchell Robinson",
 "team": "Boston Celtics",
-"status": "Out",
-"date": "2027-01-01T19:13Z",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:25Z",
 "return": "2027-01-02",
 "type": "Rest",
 "note": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
 },
 {
-"name": "Jayson Tatum",
+"name": "Devin Carter",
 "team": "Boston Celtics",
-"status": "Out",
-"date": "2027-01-01T19:11Z",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:25Z",
 "return": "2027-01-02",
-"type": "Rest",
-"note": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+"type": "Wrist",
+"note": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports."
 },
 {
 "name": "Nolan Traore",
@@ -174,28 +183,28 @@
 "note": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs."
 },
 {
-"name": "Caleb Martin",
-"team": "Dallas Mavericks",
-"status": "Out",
-"date": "2027-01-02T00:05Z",
-"return": "2027-01-02",
-"type": "Ankle",
-"note": "Martin (ankle) has been ruled out for Friday's game against Houston."
-},
-{
 "name": "Daniel Gafford",
 "team": "Dallas Mavericks",
-"status": "Out",
-"date": "2027-01-02T00:03Z",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:24Z",
 "return": "2027-01-02",
 "type": "Knee",
 "note": "Gafford (knee) is listed as out for Friday's game against the Rockets."
 },
 {
+"name": "Caleb Martin",
+"team": "Dallas Mavericks",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:23Z",
+"return": "2027-01-02",
+"type": "Ankle",
+"note": "Martin (ankle) has been ruled out for Friday's game against Houston."
+},
+{
 "name": "Cooper Flagg",
 "team": "Dallas Mavericks",
-"status": "Out",
-"date": "2027-01-01T23:59Z",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:23Z",
 "return": "2027-01-02",
 "type": "Arm",
 "note": "Flagg (arm) won't play in Friday's game against Houston."
@@ -374,8 +383,8 @@
 {
 "name": "Marcus Smart",
 "team": "Houston Rockets",
-"status": "Out",
-"date": "2027-01-02T00:10Z",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:24Z",
 "return": "2027-01-03",
 "type": "Illness",
 "note": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com."
@@ -417,6 +426,15 @@
 "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports."
 },
 {
+"name": "Baba Miller",
+"team": "LA Clippers",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:21Z",
+"return": "2027-01-03",
+"type": "Foot",
+"note": "Miller (foot) is out for Friday's game against Toronto."
+},
+{
 "name": "Jalen Pickett",
 "team": "LA Clippers",
 "status": "Day-To-Day",
@@ -424,15 +442,6 @@
 "return": "2027-01-03",
 "type": "Calf",
 "note": "Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo."
-},
-{
-"name": "Baba Miller",
-"team": "LA Clippers",
-"status": "Out",
-"date": "2027-01-01T18:08Z",
-"return": "2027-01-03",
-"type": "Foot",
-"note": "Miller (foot) is out for Friday's game against Toronto."
 },
 {
 "name": "Darius Garland",
@@ -840,22 +849,22 @@
 "note": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports."
 },
 {
-"name": "Kentavious Caldwell-Pope",
-"team": "Philadelphia 76ers",
-"status": "Out",
-"date": "2027-01-01T23:37Z",
-"return": "2027-01-04",
-"type": "Toe",
-"note": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports."
-},
-{
 "name": "VJ Edgecombe",
 "team": "Philadelphia 76ers",
-"status": "Out",
-"date": "2027-01-01T23:36Z",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:22Z",
 "return": "2027-01-04",
 "type": "Back",
 "note": "Edgecombe (back) is listed as out for Friday's game in Milwaukee."
+},
+{
+"name": "Kentavious Caldwell-Pope",
+"team": "Philadelphia 76ers",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:22Z",
+"return": "2027-01-04",
+"type": "Toe",
+"note": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports."
 },
 {
 "name": "Ariel Hukporti",
@@ -1022,8 +1031,8 @@
 {
 "name": "Jakob Poeltl",
 "team": "Toronto Raptors",
-"status": "Out",
-"date": "2027-01-01T22:54Z",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:22Z",
 "return": "2027-01-03",
 "type": "Ribs",
 "note": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
@@ -1056,6 +1065,24 @@
 "note": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports."
 },
 {
+"name": "Jaxson Hayes",
+"team": "Utah Jazz",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:27Z",
+"return": "2027-01-02",
+"type": "Knee",
+"note": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
+},
+{
+"name": "Ace Bailey",
+"team": "Utah Jazz",
+"status": "Day-To-Day",
+"date": "2027-01-02T05:26Z",
+"return": "2027-01-02",
+"type": "Hip",
+"note": "Bailey (hip) won't play in Friday's game against the Celtics."
+},
+{
 "name": "Josh Green",
 "team": "Utah Jazz",
 "status": "Out",
@@ -1063,24 +1090,6 @@
 "return": "2027-01-04",
 "type": "Ankle",
 "note": "Green (ankle) has been ruled out for Friday's game against the Celtics."
-},
-{
-"name": "Ace Bailey",
-"team": "Utah Jazz",
-"status": "Out",
-"date": "2027-01-01T00:09Z",
-"return": "2027-01-02",
-"type": "Hip",
-"note": "Bailey (hip) won't play in Friday's game against the Celtics."
-},
-{
-"name": "Jaxson Hayes",
-"team": "Utah Jazz",
-"status": "Out",
-"date": "2027-01-01T00:06Z",
-"return": "2027-01-02",
-"type": "Knee",
-"note": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
 },
 {
 "name": "Jusuf Nurkic",
@@ -1135,15 +1144,6 @@
 "return": "2027-01-05",
 "type": "Not Injury Related",
 "note": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports."
-},
-{
-"name": "Tristan Vukcevic",
-"team": "Washington Wizards",
-"status": "Out",
-"date": "2026-12-31T23:11Z",
-"return": "2027-01-05",
-"type": "Hip",
-"note": "Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic."
 },
 {
 "name": "Kristaps Porzingis",
